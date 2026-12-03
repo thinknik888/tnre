@@ -1,0 +1,26 @@
+{
+ "source_dir": "/private/tmp/claude-501/-Users-nik-Library-Application-Support-Claude-scratch-workspaces-cada0131-15aa-4196-aaf7-3f1f33f2b580-4863c309-3ee0-4f00-bfed-c1ab6b32fea6-scratch-2026-12-03-5f23a7/7ed9587c-e5f2-4f6c-90f4-29fe5a066a2c/scratchpad/fp/TheBedford/RENDERINGS",
+ "images": [
+  {"name": "the-bedford-hero", "file": "Entrance.jpg", "widths": "hero", "crop": [0.0, 0.04, 1.0, 0.96]},
+  {"name": "the-bedford-tower", "file": "FullTower.jpg"},
+  {"name": "the-bedford-evening", "file": "Hero Shot Evening MIR.jpeg"},
+  {"name": "the-bedford-streetscape", "file": "Streetscape.jpg"},
+  {"name": "the-bedford-portico", "file": "Portico.jpg"},
+  {"name": "the-bedford-townhomes", "file": "Townhome.jpg"},
+  {"name": "the-bedford-lobby", "file": "Lobby Davenport.jpg"},
+  {"name": "the-bedford-lobby-lounge", "file": "Lobby Lounge.jpg"},
+  {"name": "the-bedford-staircase", "file": "Grand Staircase.jpg"},
+  {"name": "the-bedford-lounge", "file": "Lounge.jpg"},
+  {"name": "the-bedford-dining-lounge", "file": "Dining Room.jpg"},
+  {"name": "the-bedford-kids", "file": "Kids-Room.jpg"},
+  {"name": "the-bedford-gym", "file": "Gym.jpg"},
+  {"name": "the-bedford-living", "file": "Living Dining.jpg"},
+  {"name": "the-bedford-kitchen", "file": "SuiteKitchen.jpg"},
+  {"name": "the-bedford-suite-dining", "file": "Suite Dining.jpg"},
+  {"name": "the-bedford-bedroom", "file": "PrimaryBedroom.jpg"},
+  {"name": "the-bedford-ensuite", "file": "Ensuite Tub Vignette.jpg"},
+  {"name": "the-bedford-terrace", "file": "Terrace.jpg"},
+  {"name": "the-bedford-view", "file": "Hummingbird.jpg"},
+  {"name": "the-bedford-amenity-plan", "file": "Second Level Amenity Plan.jpg", "widths": [480, 800, 1280, 1920]}
+ ]
+}

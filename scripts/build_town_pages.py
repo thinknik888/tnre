@@ -2364,6 +2364,212 @@ PROJECTS = {
         "cta_line": "Let&rsquo;s talk suites.",
         "source": "Tridel Aqualuna suite listings (April 2026), floor plans and renderings.",
     },
+    "the-bedford": {
+        "name": "The Bedford",
+        "builder": "ByBurnac",
+        "hub": {"name": "Yorkville", "href": "../neighbourhoods/yorkville.html",
+                "extra_label": "All Yorkville plans",
+                "extra_href": "../neighbourhoods/yorkville.html"},
+        "status": "Pre-construction &middot; Occupancy fall 2028",
+        "status_kind": "live",
+        "tagline": "A 13-storey, 56-suite Haussmann-inspired residence at Bedford &amp; Davenport, from $2,499,900.",
+        "address": "287 Davenport Road, Toronto &middot; Bedford Rd &amp; Davenport Rd, Yorkville-Annex",
+        "area": "Yorkville",
+        "hero": "the-bedford-hero",
+        "hero_alt": "The Bedford entrance on Davenport Road at night",
+        "meta": "The Bedford by ByBurnac: a 13-storey, 56-suite boutique residence at Bedford and Davenport in "
+                "Yorkville-Annex, architecture by Audax and interiors by Studio Paolo Ferrari. 16 floor plans from "
+                "1,295 to 7,783 sq ft, two bedrooms to a four-bedroom penthouse, from $2,499,900. Occupancy fall 2028.",
+        "facts": [
+            ("From", "$2,499,900"),
+            ("Size", "1,295 &ndash; 7,783 sq ft"),
+            ("Bedrooms", "2 &ndash; 4"),
+            ("Suites", "56 &middot; 13 storeys"),
+            ("Deposit", "$20K, then 25% total"),
+            ("Occupancy", "Fall 2028"),
+        ],
+        "intro": [
+            "The Bedford is a 13-storey, 56-suite residence by ByBurnac at Bedford Road and Davenport Road, "
+            "inspired by the Haussmann architecture of Paris.",
+        ],
+        "logos": [
+            ("the-bedford-logo.png", "The Bedford", 20),
+            ("the-bedford-burnac-logo.png", "ByBurnac", 26),
+        ],
+        "about_rows": [
+            ("Developer", "ByBurnac"),
+            ("Architect", "Audax"),
+            ("Interiors", "Studio Paolo Ferrari &middot; landscape by Ron Holbrook"),
+            ("Building", "13 storeys &middot; only 56 suites &middot; 3 high-speed elevators"),
+            ("Ceilings", "10&rsquo; throughout, no bulkheads"),
+            ("Service", "24-hour concierge, valet &amp; porter &middot; managed by The Forest Hill Group"),
+            ("Arrival", "Porte-coch&egrave;re off Davenport Rd &middot; separate porter lobby"),
+            ("Kitchens", "Studio Paolo Ferrari kitchens &middot; Miele six-piece appliance package"),
+            ("Locker", "One included with every suite"),
+            ("Occupancy", "Fall 2028"),
+        ],
+        "plans": "scripts/manifests/the-bedford-plans.json",
+        "plans_only_priced": False,
+        "plans_gate": False,
+        "plans_ratio": "4 / 3",
+        "plans_title": "16 suites in the <em>floor plan book</em>",
+        "plans_intro": "From the 1,295 sq ft two bedroom with a 283 sq ft terrace to the 7,783 sq ft four-bedroom "
+                       "penthouse with a mezzanine across floors 13 and 14.",
+        "plans_price_label": "From",
+        "plans_unpriced_label": "Price on request &middot; ask Nikhil",
+        "plans_note": "Plans from The Bedford floor plan book; occupancy, deposit and fees from the 2026 project "
+                      "details. Starting-from prices are from the earlier Bedford price list (the 2026 project "
+                      "details do not list prices); floor and exterior space premiums apply. Suites without a "
+                      "price are priced on request. Layouts and dimensions are approximate and subject to change "
+                      "without notice. E.&amp;O.E.",
+        "order": ["plans", "overview", "incentives", "gallery", "pricing", "register", "setting",
+                  "site_plan", "nearby"],
+        "register": {
+            "title": "Interested in <em>The Bedford?</em>",
+            "text": "Leave your number and Nikhil will confirm current pricing and availability, and arrange a "
+                    "private appointment at the presentation gallery. No pressure, no spam.",
+            "button": "Check availability",
+            "hero_button": "See floor plans &amp; prices",
+            "hero_href": "#floor-plans",
+            "done_title": "Got it.",
+            "done_text": "Nikhil will be in touch shortly. Sooner? Call or text "
+                         "<a href=\"tel:6479240848\">647-924-0848</a>.",
+        },
+        "pricing_title": "Suites &amp; <em>prices</em>",
+        "tables": [
+            {
+                "title": "All 16 suites",
+                "note": "Starting-from prices from the earlier Bedford price list; the 2026 project details do not "
+                        "list prices, so suites without one are priced on request. Floor and exterior space "
+                        "premiums apply. Subject to change without notice. E.&amp;O.E.",
+                "cols": ["Model", "Type", "Floors", "Sq ft", "Outdoor", "Views", "From"],
+                "plan_cols": {"model": 0, "sqft": 3, "price": 6},
+                "groups": [
+                    ("Two bedroom", [
+                        ["Suite 1295", "2 bed", "8", "1,295", "283 sq ft terrace", "North", "$2,849,900"],
+                        ["Suite 1333", "2 bed", "3&ndash;6", "1,333", "134 sq ft", "North", "$2,499,900"],
+                        ["Suite 1607", "2 bed", "9", "1,607", "70 sq ft", "North / East", "$3,449,900"],
+                    ]),
+                    ("Two bedroom + den", [
+                        ["Suite 1535", "2 bed + den", "3&ndash;6", "1,535", "64 sq ft", "North", "$2,869,900"],
+                        ["Suite 1605", "2 bed + den", "5", "1,605", "146 sq ft", "North / East", "$3,059,900"],
+                        ["Suite 1658", "2 bed + den", "3&ndash;4", "1,658", "104 sq ft", "North", "On request"],
+                        ["Suite 1903", "2 bed + den", "4", "1,903", "66 sq ft", "North / West / South", "On request"],
+                        ["Suite 1954", "2 bed + den", "3", "1,954", "66 sq ft", "North / West", "On request"],
+                        ["Suite 2208", "2 bed + den", "7", "2,208", "721 sq ft", "North / East", "On request"],
+                    ]),
+                    ("Three bedroom", [
+                        ["Suite 2749", "3 bed", "5", "2,749", "214 sq ft", "South / West", "$6,799,900"],
+                        ["Suite 2868", "3 bed", "5", "2,868", "198 sq ft", "North", "On request"],
+                        ["Suite 2890", "3 bed + den", "3&ndash;5", "2,890", "214 sq ft", "South", "On request"],
+                        ["Suite 3679", "3 bed + den &middot; two levels", "13&ndash;14", "3,679", "925 sq ft", "North / West / South", "On request"],
+                        ["Suite 4563", "3 bed", "5", "4,563", "361 sq ft", "North / East / South", "On request"],
+                        ["Suite 5633", "3 bed", "5", "5,633", "420 sq ft", "South / West", "On request"],
+                    ]),
+                    ("Penthouse", [
+                        ["Penthouse 7783", "4 bed &middot; main floor + mezzanine", "13&ndash;14", "7,783", "1,876 sq ft", "All four", "On request"],
+                    ]),
+                ],
+            },
+            {
+                "title": "Fees, parking &amp; charges",
+                "compact": True,
+                "note": "From The Bedford project details, 2026.",
+                "cols": ["Item", "Detail"],
+                "groups": [("", [
+                    ["Maintenance fees", "$1.15 per sq ft per month; hydro &amp; water individually metered"],
+                    ["Parking", "$150,000, EV ready &middot; available for all suites &middot; $165 / month"],
+                    ["Locker", "One included with every suite &middot; $40 / month"],
+                    ["Development charges", "$30,000 plus HST (two bedroom and larger)"],
+                    ["Occupancy", "Fall 2028"],
+                ])],
+            },
+        ],
+        "incentives_title": "Deposit &amp; <em>inclusions</em>",
+        "incentives": [
+            "One storage locker included with every suite",
+            "EV-ready parking available for every suite",
+            "10&rsquo; ceilings without bulkheads throughout",
+            "24-hour concierge, valet and porter service",
+        ],
+        "deposit": {
+            "title": "Deposit structure",
+            "rows": [
+                ("On signing", "$20,000"),
+                ("30 days", "Balance to 5%"),
+                ("180 days", "5%"),
+                ("540 days", "5%"),
+                ("750 days", "5%"),
+                ("Occupancy", "5%"),
+                ("Total", "25%"),
+            ],
+            "foot": "From The Bedford project details, 2026. Subject to change without notice.",
+        },
+        "commute": [
+            ("At the door", "Yorkville Village &amp; the Annex"),
+            ("Short walk", "Bloor Street&rsquo;s Mink Mile, Holt Renfrew &amp; Hazelton Avenue"),
+            ("Short walk", "Royal Ontario Museum, Gardiner Museum &amp; Royal Conservatory"),
+            ("Nearby", "St. George, Bay &amp; Dupont stations"),
+            ("Nearby", "Eataly, Pusateri&rsquo;s &amp; Whole Foods"),
+            ("Nearby", "University of Toronto"),
+        ],
+        "setting": {
+            "image": "the-bedford-staircase",
+            "image_alt": "Grand staircase at The Bedford",
+            "eyebrow": "Amenities",
+            "title": "Five-star service, <em>every day</em>",
+            "text": [
+                "A porte-coch&egrave;re arrival with 24-hour valet, a grand Davenport lobby with 24-hour concierge, "
+                "a second porter lobby, a pet spa and an executive meeting room on the ground floor.",
+                "A grand lounge with a private dining room and catering kitchen, media and children&rsquo;s lounges "
+                "and an outdoor lounge, plus a wellness centre with private training rooms, a treatment room and "
+                "steam room.",
+            ],
+        },
+        "site_plan": {
+            "image": "the-bedford-amenity-plan",
+            "ratio": "3800 / 2600",
+            "alt": "The Bedford second-level amenity plan",
+            "title": "The grand <em>residence</em> level",
+            "side_title": "Amenities by level",
+            "rows": [
+                ("Level 1", "Porte-coch&egrave;re, Davenport &amp; porter lobbies, pet spa, executive meeting room"),
+                ("Level 2", "Grand lounge, private dining lounge, catering kitchen, children&rsquo;s lounge, outdoor lounge"),
+                ("Level 3", "Wellness centre: gym, private training rooms, personal services room, steam room"),
+            ],
+        },
+        "gallery_title": "Renderings &amp; <em>interiors</em>",
+        "gallery": [
+            ("the-bedford-tower", "The Bedford at Bedford &amp; Davenport"),
+            ("the-bedford-evening", "The Bedford at night"),
+            ("the-bedford-streetscape", "Bedford Road streetscape"),
+            ("the-bedford-portico", "Porte-coch&egrave;re"),
+            ("the-bedford-townhomes", "Townhomes on Bedford Road"),
+            ("the-bedford-lobby", "Davenport lobby"),
+            ("the-bedford-lobby-lounge", "Lobby lounge"),
+            ("the-bedford-lounge", "Grand lounge"),
+            ("the-bedford-dining-lounge", "Private dining lounge"),
+            ("the-bedford-kids", "Children&rsquo;s lounge"),
+            ("the-bedford-gym", "Gym"),
+            ("the-bedford-living", "Living and dining room"),
+            ("the-bedford-kitchen", "Suite kitchen"),
+            ("the-bedford-suite-dining", "Dining room"),
+            ("the-bedford-bedroom", "Primary bedroom"),
+            ("the-bedford-ensuite", "Primary ensuite"),
+            ("the-bedford-terrace", "Terrace"),
+            ("the-bedford-view", "View over the neighbourhood"),
+        ],
+        "nearby_title": "More in <em>Yorkville</em>",
+        "nearby": [
+            {"href": "../neighbourhoods/yorkville.html", "image": "the-bedford-tower",
+             "alt": "Yorkville", "label": "The neighbourhood", "name": "All Yorkville plans"},
+        ],
+        "cta_line": "Let&rsquo;s talk suites.",
+        "source": "ByBurnac floor plan book, 2026 project details, features and finishes and brochure for The "
+                  "Bedford; starting-from prices from the earlier Bedford price list.",
+        "plan_aliases": {"bedford-1295t": "1295", "bedford-1333": "1333", "bedford-1535": "1535",
+                         "bedford-1605": "1605", "bedford-1607": "1607", "bedford-2749": "2749"},
+    },
 }
 
 # Condo towers in this neighbourhood. Their suites live on their own building page;
@@ -2395,7 +2601,7 @@ SIBLINGS = {slug: PROJECTS[slug]["name"] for slug in ORDER}
 # rest, but kept out of the Dixie & Lakeshore cards, compare table and counts.
 # Built but hidden from the site for now (no listings, links or homepage cards; noindex).
 HIDDEN = {"50-scollard", "xo2"}
-EXTRA_PAGES = ["8-temple", "exhale", "50-scollard", "101-spadina", "akra", "xo2", "south-forest-hill", "aqualuna"]
+EXTRA_PAGES = ["8-temple", "exhale", "50-scollard", "101-spadina", "akra", "xo2", "south-forest-hill", "aqualuna", "the-bedford"]
 DEFAULT_HUB = {"name": "Dixie &amp; Lakeshore", "href": "../neighbourhoods/dixie-lakeshore.html#townhomes",
                "extra_label": "Compare townhomes", "extra_href": "../neighbourhoods/dixie-lakeshore.html#compare"}
 
@@ -2773,7 +2979,8 @@ def plans_section(p, plans, plans_dir, register_html="", featured=False):
                     "From " if several else "", _money(e["min"]),
                     '<span class="plan-blocks">%s</span>' % blocks if blocks else "")
         else:
-            price = '<div class="plan-price muted">Not on the current price list &middot; ask about availability</div>'
+            price = '<div class="plan-price muted">%s</div>' % p.get(
+                "plans_unpriced_label", "Not on the current price list &middot; ask about availability")
         if pl["slug"] in preview:
             card_w = [w for w in widths if w <= 800] or widths[:1]     # a card is ~330px wide; 800 covers 2x screens
             media = ('<picture><source type="image/avif" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="%s">'
@@ -2841,13 +3048,14 @@ def plans_section(p, plans, plans_dir, register_html="", featured=False):
                 group = by_key[b]
                 lo, hi = min(x["sqft"] for x in group), max(x["sqft"] for x in group)
                 nets = [prices[x["slug"]]["net"] for x in group if x["slug"] in prices and prices[x["slug"]].get("net")]
-                cheapest = min(nets) if nets else min(prices[x["slug"]]["min"] for x in group if x["slug"] in prices)
+                listed = [prices[x["slug"]]["min"] for x in group if x["slug"] in prices]
+                cheapest = min(nets) if nets else (min(listed) if listed else None)
                 from_lbl = "from %s net of HST*" if nets else "from %s"
                 size = "{:,}".format(lo) if lo == hi else "%s &ndash; %s" % ("{:,}".format(lo), "{:,}".format(hi))
                 rows.append('    <div class="plan-group" data-key="%s" id="%s"><span>%s</span>'
                             '<small>%d plan%s &middot; %s sq ft &middot; %s</small></div>'
                             % (b, group_id(b), heading(b), len(group), "" if len(group) == 1 else "s",
-                               size, from_lbl % _money(cheapest)))
+                               size, from_lbl % _money(cheapest) if cheapest else "price on request"))
             rows.append(card)
         grid = '<div class="plan-grid">\n%s\n  </div>' % "\n".join(rows)
     title = p.get("plans_title", "%d plans on the <em>current price list</em>" % len(plans))

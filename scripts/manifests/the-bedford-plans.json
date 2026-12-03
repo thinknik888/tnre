@@ -1,0 +1,212 @@
+{
+ "pdf": "/private/tmp/claude-501/-Users-nik-Library-Application-Support-Claude-scratch-workspaces-cada0131-15aa-4196-aaf7-3f1f33f2b580-4863c309-3ee0-4f00-bfed-c1ab6b32fea6-scratch-2026-12-03-5f23a7/7ed9587c-e5f2-4f6c-90f4-29fe5a066a2c/scratchpad/fp/TheBedford/FLOOR PLANS/The Bedford Floor Plans.pdf",
+ "out": "buildings/images/plans/the-bedford",
+ "whiten": true,
+ "crop": {
+  "top": 0.0,
+  "bottom": 0.985,
+  "left": 0.28,
+  "right": 1.0
+ },
+ "mask": [
+  [
+   0.0,
+   0.885,
+   0.49,
+   1.0
+  ]
+ ],
+ "plans": [
+  {
+   "slug": "1295",
+   "type": "Suite",
+   "name": "Suite 1295",
+   "sqft": 1295,
+   "beds": "2",
+   "level": "Floor 8 &middot; North &middot; 283 sq ft terrace",
+   "page": 1,
+   "half": "F"
+  },
+  {
+   "slug": "1333",
+   "type": "Suite",
+   "name": "Suite 1333",
+   "sqft": 1333,
+   "beds": "2",
+   "level": "Floors 3&ndash;6 &middot; North &middot; 134 sq ft balcony",
+   "page": 2,
+   "half": "F"
+  },
+  {
+   "slug": "1607",
+   "type": "Suite",
+   "name": "Suite 1607",
+   "sqft": 1607,
+   "beds": "2",
+   "level": "Floor 9 &middot; North / East &middot; 70 sq ft balcony",
+   "page": 3,
+   "half": "F"
+  },
+  {
+   "slug": "1535",
+   "type": "Suite",
+   "name": "Suite 1535",
+   "sqft": 1535,
+   "beds": "2 + den",
+   "level": "Floors 3&ndash;6 &middot; North &middot; 64 sq ft balcony",
+   "page": 4,
+   "half": "F"
+  },
+  {
+   "slug": "1605",
+   "type": "Suite",
+   "name": "Suite 1605",
+   "sqft": 1605,
+   "beds": "2 + den",
+   "level": "Floor 5 &middot; North / East &middot; 146 sq ft balcony",
+   "page": 5,
+   "half": "F"
+  },
+  {
+   "slug": "1658",
+   "type": "Suite",
+   "name": "Suite 1658",
+   "sqft": 1658,
+   "beds": "2 + den",
+   "level": "Floors 3 &amp; 4 &middot; North &middot; 104 sq ft balcony",
+   "page": 6,
+   "half": "F"
+  },
+  {
+   "slug": "1903",
+   "type": "Suite",
+   "name": "Suite 1903",
+   "sqft": 1903,
+   "beds": "2 + den",
+   "level": "Floor 4 &middot; North / West / South &middot; 66 sq ft terrace",
+   "page": 7,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.985,
+    "left": 0.3,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "1954",
+   "type": "Suite",
+   "name": "Suite 1954",
+   "sqft": 1954,
+   "beds": "2 + den",
+   "level": "Floor 3 &middot; North / West &middot; 66 sq ft terrace",
+   "page": 8,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.985,
+    "left": 0.3,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "2208",
+   "type": "Suite",
+   "name": "Suite 2208",
+   "sqft": 2208,
+   "beds": "2 + den",
+   "level": "Floor 7 &middot; North / East &middot; 721 sq ft terrace &amp; balcony",
+   "page": 9,
+   "half": "F"
+  },
+  {
+   "slug": "2749",
+   "type": "Suite",
+   "name": "Suite 2749",
+   "sqft": 2749,
+   "beds": "3",
+   "level": "Floor 5 &middot; South / West &middot; 214 sq ft balcony",
+   "page": 10,
+   "half": "F"
+  },
+  {
+   "slug": "2868",
+   "type": "Suite",
+   "name": "Suite 2868",
+   "sqft": 2868,
+   "beds": "3",
+   "level": "Floor 5 &middot; North &middot; 198 sq ft balcony",
+   "page": 11,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.985,
+    "left": 0.24,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "2890",
+   "type": "Suite",
+   "name": "Suite 2890",
+   "sqft": 2890,
+   "beds": "3 + den",
+   "level": "Floors 3&ndash;5 &middot; South &middot; 214 sq ft balcony",
+   "page": 13,
+   "half": "F"
+  },
+  {
+   "slug": "3679",
+   "type": "Suite",
+   "name": "Suite 3679",
+   "sqft": 3679,
+   "beds": "3 + den",
+   "level": "Floors 13 &amp; 14 (two levels) &middot; North / West / South &middot; 925 sq ft terraces",
+   "page": 14,
+   "half": "F"
+  },
+  {
+   "slug": "4563",
+   "type": "Suite",
+   "name": "Suite 4563",
+   "sqft": 4563,
+   "beds": "3",
+   "level": "Floor 5 &middot; North / East / South &middot; 361 sq ft balcony &amp; terrace",
+   "page": 12,
+   "half": "F"
+  },
+  {
+   "slug": "5633",
+   "type": "Suite",
+   "name": "Suite 5633",
+   "sqft": 5633,
+   "beds": "3",
+   "level": "Floor 5 &middot; South / West &middot; 420 sq ft terraces",
+   "page": 15,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.985,
+    "left": 0.27,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "ph-7783",
+   "type": "Penthouse",
+   "name": "Penthouse 7783",
+   "sqft": 7783,
+   "beds": "4",
+   "level": "Floors 13 &amp; 14 (main floor + mezzanine) &middot; all four views &middot; 1,876 sq ft terraces",
+   "page": 16,
+   "half": "F",
+   "mask": [],
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 1.0,
+    "left": 0.2,
+    "right": 1.0
+   }
+  }
+ ]
+}
