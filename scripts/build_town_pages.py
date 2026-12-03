@@ -2461,6 +2461,7 @@ PROJECTS = {
                       "premiums apply. Suites without a price are priced on request. Layouts and dimensions are approximate and subject to change "
                       "without notice. E.&amp;O.E.",
         "showcase": True,
+        "showcase_first": ["2208", "1903", "1954", "2749", "2868", "2890"],
         "order": ["showcase", "plans", "overview", "incentives", "gallery", "pricing", "register", "setting",
                   "site_plan", "nearby"],
         "register": {
@@ -2481,32 +2482,32 @@ PROJECTS = {
                 "note": "Starting-from prices from the builder's broker portal, December 2026. Suites without a "
                         "price are not currently listed and are priced on request. Floor and exterior space "
                         "premiums apply. Subject to change without notice. E.&amp;O.E.",
-                "cols": ["Model", "Type", "Floors", "Sq ft", "Outdoor", "Views", "From"],
+                "cols": ["Plan", "Type", "Floors", "Sq ft", "Outdoor", "Views", "From"],
                 "plan_cols": {"model": 0, "sqft": 3, "price": 6},
                 "groups": [
                     ("Two bedroom", [
-                        ["Suite 1295", "2 bed", "8", "1,295", "283 sq ft terrace", "North", "$2,849,900"],
-                        ["Suite 1333", "2 bed", "3&ndash;4", "1,333", "134 sq ft", "North", "$2,499,900"],
-                        ["Suite 1607", "2 bed", "9", "1,607", "70 sq ft", "North / East", "$3,449,900"],
+                        ["1,295 sq ft", "2 bed", "8", "1,295", "283 sq ft terrace", "North", "$2,849,900"],
+                        ["1,333 sq ft", "2 bed", "3&ndash;4", "1,333", "134 sq ft", "North", "$2,499,900"],
+                        ["1,607 sq ft", "2 bed", "9", "1,607", "70 sq ft", "North / East", "$3,449,900"],
                     ]),
                     ("Two bedroom + den", [
-                        ["Suite 1535", "2 bed + den", "5", "1,535", "64 sq ft", "North", "$2,869,900"],
-                        ["Suite 1605", "2 bed + den", "5", "1,605", "146 sq ft", "North / East", "$3,059,900"],
-                        ["Suite 1658", "2 bed + den", "4", "1,658", "104 sq ft", "North", "$3,124,900"],
-                        ["Suite 1903", "2 bed + den", "4", "1,903", "66 sq ft", "North / West / South", "$4,109,900"],
-                        ["Suite 1954", "2 bed + den", "3", "1,954", "66 sq ft", "North / South / West", "$4,009,900"],
-                        ["Suite 2208", "2 bed + den", "7", "2,208", "721 sq ft", "North / East", "$4,999,900"],
+                        ["1,535 sq ft", "2 bed + den", "5", "1,535", "64 sq ft", "North", "$2,869,900"],
+                        ["1,605 sq ft", "2 bed + den", "5", "1,605", "146 sq ft", "North / East", "$3,059,900"],
+                        ["1,658 sq ft", "2 bed + den", "4", "1,658", "104 sq ft", "North", "$3,124,900"],
+                        ["1,903 sq ft", "2 bed + den", "4", "1,903", "66 sq ft", "North / West / South", "$4,109,900"],
+                        ["1,954 sq ft", "2 bed + den", "3", "1,954", "66 sq ft", "North / South / West", "$4,009,900"],
+                        ["2,208 sq ft", "2 bed + den", "7", "2,208", "721 sq ft", "North / East", "$4,999,900"],
                     ]),
                     ("Three bedroom", [
-                        ["Suite 2749", "3 bed", "5", "2,749", "214 sq ft", "South / West", "$6,799,900"],
-                        ["Suite 2868", "3 bed", "5", "2,868", "198 sq ft", "North", "On request"],
-                        ["Suite 2890", "3 bed + den", "4", "2,890", "214 sq ft", "South", "$6,524,900"],
-                        ["Suite 3679", "3 bed + den &middot; two levels", "13&ndash;14", "3,679", "925 sq ft", "North / West / South", "$23,999,900"],
-                        ["Suite 4563", "3 bed", "5", "4,563", "361 sq ft", "North / East / South", "On request"],
-                        ["Suite 5633", "3 bed", "5", "5,633", "420 sq ft", "South / West", "On request"],
+                        ["2,749 sq ft", "3 bed", "5", "2,749", "214 sq ft", "South / West", "$6,799,900"],
+                        ["2,868 sq ft", "3 bed", "5", "2,868", "198 sq ft", "North", "On request"],
+                        ["2,890 sq ft", "3 bed + den", "4", "2,890", "214 sq ft", "South", "$6,524,900"],
+                        ["3,679 sq ft", "3 bed + den &middot; two levels", "13&ndash;14", "3,679", "925 sq ft", "North / West / South", "$23,999,900"],
+                        ["4,563 sq ft", "3 bed", "5", "4,563", "361 sq ft", "North / East / South", "On request"],
+                        ["5,633 sq ft", "3 bed", "5", "5,633", "420 sq ft", "South / West", "On request"],
                     ]),
                     ("Penthouse", [
-                        ["Penthouse 7783", "4 bed &middot; main floor + mezzanine", "13&ndash;14", "7,783", "1,876 sq ft", "All four", "On request"],
+                        ["Penthouse &middot; 7,783 sq ft", "4 bed &middot; main floor + mezzanine", "13&ndash;14", "7,783", "1,876 sq ft", "All four", "On request"],
                     ]),
                 ],
             },
@@ -3182,7 +3183,7 @@ def plans_section(p, plans, plans_dir, register_html="", featured=False):
         beds_lbl = ("Bachelor" if beds.lower().startswith("bach")
                     else "%s bed + den" % beds.split("+")[0].strip() if "den" in beds else "%s bed" % beds)
         spec = " &middot; ".join(x for x in [beds_lbl, ("%s bath" % pl["baths"]) if pl.get("baths") else "",
-                                              "%s sq ft" % "{:,}".format(pl["sqft"])] if x)
+                                              "" if "sq ft" in pl["name"] else "%s sq ft" % "{:,}".format(pl["sqft"])] if x)
         if pl["slug"] in prices:
             e = prices[pl["slug"]]
             blocks = block_prices_html(e["blocks"]) if any(g for g, _, _ in e["blocks"]) else ""
@@ -3575,7 +3576,9 @@ def showcase_html(p, plans, plans_dir):
         for n, a in p["gallery"])
     prices = price_index(p["tables"], plans) if plans else {}
     slides = []
-    for pl in sorted(plans, key=lambda x: (x["sqft"], x["slug"])):
+    first = p.get("showcase_first", [])
+    rank = lambda x: (first.index(x["slug"]) if x["slug"] in first else len(first), x["sqft"], x["slug"])
+    for pl in sorted(plans, key=rank):
         base = "%s/%s" % (plans_dir, pl.get("file", pl["slug"]))
         widths = [w for w in (pl.get("_widths") or [480, 800, 1280]) if w <= 1280]
         beds = str(pl["beds"])
@@ -3587,12 +3590,13 @@ def showcase_html(p, plans, plans_dir):
             '<source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="%s">'
             '<source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="%s">'
             '<img src="%s.jpg" alt="%s floor plan" loading="lazy" decoding="async"></picture>'
-            '<div class="sc-cap"><b>%s</b><span>%s &middot; %s sq ft</span><i>%s</i></div></a>' % (
+            '<div class="sc-cap"><b>%s</b><span>%s</span><i>%s</i></div></a>' % (
                 pl["slug"],
                 ", ".join("%s-%d.avif %dw" % (base, w, w) for w in widths),
                 ", ".join("%s-%d.webp %dw" % (base, w, w) for w in widths),
-                base, html.escape(pl["name"], quote=True), pl["name"], beds_lbl,
-                "{:,}".format(pl["sqft"]), price))
+                base, html.escape(pl["name"], quote=True), pl["name"],
+                beds_lbl if "sq ft" in pl["name"] else "%s &middot; %s sq ft" % (beds_lbl, "{:,}".format(pl["sqft"])),
+                price))
     box = ('    <div class="sc-box %s">\n      <div class="sc-tag">%s</div><div class="sc-count">1 / %d</div>\n'
            '      <div class="sc-track">\n%s\n      </div>\n'
            '      <button type="button" class="sc-nav sc-prev" aria-label="Previous">&lsaquo;</button>'
@@ -4661,6 +4665,9 @@ def main():
             fh.write(page)
         print("  wrote buildings/%s.html  (%.1f KB)" % (slug, os.path.getsize(path) / 1024))
     update_neighbourhood()
+    # neighbourhood and collection pages carry copies of the plan cards: refresh them too
+    import sync_listings
+    sync_listings.main()
 
 
 if __name__ == "__main__":

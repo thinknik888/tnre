@@ -131,7 +131,7 @@ for slug, hood in TOWNS.items():
     year = re.search(r'(20\d\d)', occ.group(1)) if occ else None
     for m in FIG.finditer(html):
         spec = unesc(m.group('spec'))
-        sq = re.search(r'([\d,]+) sq ft', spec)
+        sq = re.search(r'([\d,]+) sq ft', spec) or re.search(r'([\d,]+) sq ft', unesc(m.group('name')))
         price = re.search(r'class="plan-net">(?:[Ff]rom )?\$([\d,]+)', m.group('body'))
         if not sq or not price:
             continue

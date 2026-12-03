@@ -112,6 +112,22 @@
     .fp-meta:has(.fp-rebate) .fp-price,
     .fp-meta:has(.fp-rebate) .fp-price-promo { font-family: inherit !important; font-weight: 400 !important; font-size: 0.82rem !important; color: var(--text-mid, #4a4a46) !important; }
     /* price-emphasis:end */
+
+    /* compact-top: the floor plans start near the top of the screen */
+    .page-header { padding: 1.5rem 3rem 1.25rem; display: grid; grid-template-columns: 1fr auto; column-gap: 3rem; align-items: end; }
+    .page-header > *:not(.page-stats) { grid-column: 1; }
+    .page-header .page-eyebrow { margin-bottom: 0.4rem; }
+    .page-header .page-title { font-size: clamp(1.9rem, 3vw, 2.6rem); margin-bottom: 0.4rem; }
+    .page-header .page-desc { font-size: 0.88rem; line-height: 1.55; max-width: 640px; }
+    .page-header .page-stats { grid-column: 2; grid-row: 1 / span 4; margin-top: 0; gap: 2rem; }
+    .sqft-section { padding-top: 1.5rem; }
+    .sqft-header { margin-bottom: 1rem; padding-bottom: 0.75rem; }
+    @media (max-width: 900px) {
+      .page-header { grid-template-columns: 1fr; padding: 1.25rem 1.25rem 1rem; }
+      .page-header .page-stats { grid-column: 1; grid-row: auto; margin-top: 0.9rem; gap: 1.5rem; }
+      .sqft-section { padding-top: 1.25rem; }
+    }
+    /* end compact-top */
   </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -144,8 +160,8 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
   <h1 class="page-title">Condos Around <em>CN Tower</em></h1>
   <p class="page-desc">One of Toronto's most iconic addresses — steps from the CN Tower, Harbourfront, and The Well. Large-format suites in a neighbourhood built for people who want to be at the centre of it all.</p>
   <div class="page-stats">
-    <div class="stat-item"><div class="stat-val">4</div><div class="stat-lbl">Buildings listed</div></div>
-    <div class="stat-item"><div class="stat-val">52</div><div class="stat-lbl">Floor plans</div></div>
+    <div class="stat-item"><div class="stat-val">6</div><div class="stat-lbl">Buildings listed</div></div>
+    <div class="stat-item"><div class="stat-val">66</div><div class="stat-lbl">Floor plans</div></div>
     <div class="stat-item"><div class="stat-val">$467K+</div><div class="stat-lbl">Starting from</div></div>
   </div>
 </div>
@@ -188,7 +204,7 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 <div class="sqft-section">
   <div class="sqft-header">
     <div class="sqft-title">Floor <em>Plans</em></div>
-    <div class="sqft-count">52 floor plans</div>
+    <div class="sqft-count">66 floor plans</div>
   </div>
 
   <div class="filter-row">
@@ -248,27 +264,183 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
       </div>
     </div>
 
-    <div class="fp-card" data-closing="2029" data-building="101-spadina" data-sqft="2448" data-price="4896000" onclick="openModal('sp-5')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-fp-5-600.avif 600w, images/spadina-fp-5-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-fp-5-600.webp 600w, images/spadina-fp-5-1200.webp 1200w"><img src="images/spadina-fp-5.jpg" alt="Suite D2448 Floor Plan" loading="lazy" decoding="async"></picture></div>
+    <div class="fp-card" data-building="101-spadina" data-closing="2029" data-sqft="592" data-price="775000" id="101-spadina-d592" onclick="openModal('101-spadina-d592')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d592-480.avif 480w, ../buildings/images/plans/101-spadina/d592-800.avif 800w, ../buildings/images/plans/101-spadina/d592-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d592-480.webp 480w, ../buildings/images/plans/101-spadina/d592-800.webp 800w, ../buildings/images/plans/101-spadina/d592-1280.webp 1280w"><img src="../buildings/images/plans/101-spadina/d592.jpg" alt="101 Spadina Suite D592 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">101 Spadina</div>
-        <div class="fp-suite">Suite D2448 &middot; 2 Bedroom</div>
+        <div class="fp-suite">Suite D592</div>
         <div class="fp-type">2 Bedroom</div>
-        <div class="fp-meta"><span class="fp-sqft">2,448 sq ft</span><span class="fp-price" style="font-size:0.82rem;">$4,896,000 &ndash; $6,120,000</span></div>
-          <div style="font-size:0.68rem; color:var(--text-muted); font-style: normal; margin-top:0.3rem;">No HST rebate applicable</div>
-        <a href="../buildings/101-spadina.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <div class="fp-exposure">8-suite floors · North East</div>
+        <div class="fp-meta"><span class="fp-sqft">592 sq ft</span><span class="fp-price">$775,000</span></div>
+        <a href="../buildings/101-spadina.html?plan=d592" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
 
-    <div class="fp-card" data-closing="2029" data-building="101-spadina" data-sqft="2322" data-price="4644000" onclick="openModal('sp-4')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-fp-4-600.avif 600w, images/spadina-fp-4-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-fp-4-600.webp 600w, images/spadina-fp-4-1200.webp 1200w"><img src="images/spadina-fp-4.jpg" alt="Suite D2322 Floor Plan" loading="lazy" decoding="async"></picture></div>
+    <div class="fp-card" data-building="101-spadina" data-closing="2029" data-sqft="753" data-price="995000" id="101-spadina-d753" onclick="openModal('101-spadina-d753')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d753-480.avif 480w, ../buildings/images/plans/101-spadina/d753-800.avif 800w, ../buildings/images/plans/101-spadina/d753-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d753-480.webp 480w, ../buildings/images/plans/101-spadina/d753-800.webp 800w, ../buildings/images/plans/101-spadina/d753-1280.webp 1280w"><img src="../buildings/images/plans/101-spadina/d753.jpg" alt="101 Spadina Suite D753 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">101 Spadina</div>
-        <div class="fp-suite">Suite D2322 &middot; 2 Bedroom</div>
+        <div class="fp-suite">Suite D753</div>
         <div class="fp-type">2 Bedroom</div>
-        <div class="fp-meta"><span class="fp-sqft">2,322 sq ft</span><span class="fp-price" style="font-size:0.82rem;">$4,644,000 &ndash; $5,805,000</span></div>
-          <div style="font-size:0.68rem; color:var(--text-muted); font-style: normal; margin-top:0.3rem;">No HST rebate applicable</div>
-        <a href="../buildings/101-spadina.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <div class="fp-exposure">8-suite floors · South East</div>
+        <div class="fp-meta"><span class="fp-sqft">753 sq ft</span><span class="fp-price">$995,000</span></div>
+        <a href="../buildings/101-spadina.html?plan=d753" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="101-spadina" data-closing="2029" data-sqft="762" data-price="1099000" id="101-spadina-d762" onclick="openModal('101-spadina-d762')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d762-480.avif 480w, ../buildings/images/plans/101-spadina/d762-800.avif 800w, ../buildings/images/plans/101-spadina/d762-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d762-480.webp 480w, ../buildings/images/plans/101-spadina/d762-800.webp 800w, ../buildings/images/plans/101-spadina/d762-1280.webp 1280w"><img src="../buildings/images/plans/101-spadina/d762.jpg" alt="101 Spadina Suite D762 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">101 Spadina</div>
+        <div class="fp-suite">Suite D762 · Floors 26–30 &amp; 33–36</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">North East</div>
+        <div class="fp-meta"><span class="fp-sqft">762 sq ft</span><span class="fp-price">$1,099,000</span></div>
+        <a href="../buildings/101-spadina.html?plan=d762" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="101-spadina" data-closing="2029" data-sqft="818" data-price="1045000" id="101-spadina-d818" onclick="openModal('101-spadina-d818')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d818-480.avif 480w, ../buildings/images/plans/101-spadina/d818-800.avif 800w, ../buildings/images/plans/101-spadina/d818-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d818-480.webp 480w, ../buildings/images/plans/101-spadina/d818-800.webp 800w, ../buildings/images/plans/101-spadina/d818-1280.webp 1280w"><img src="../buildings/images/plans/101-spadina/d818.jpg" alt="101 Spadina Suite D818 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">101 Spadina</div>
+        <div class="fp-suite">Suite D818</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">8-suite floors · South</div>
+        <div class="fp-meta"><span class="fp-sqft">818 sq ft</span><span class="fp-price">$1,045,000</span></div>
+        <a href="../buildings/101-spadina.html?plan=d818" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="101-spadina" data-closing="2029" data-sqft="832" data-price="1130000" id="101-spadina-d830" onclick="openModal('101-spadina-d830')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d830-480.avif 480w, ../buildings/images/plans/101-spadina/d830-800.avif 800w, ../buildings/images/plans/101-spadina/d830-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d830-480.webp 480w, ../buildings/images/plans/101-spadina/d830-800.webp 800w, ../buildings/images/plans/101-spadina/d830-1280.webp 1280w"><img src="../buildings/images/plans/101-spadina/d830.jpg" alt="101 Spadina Suite D830 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">101 Spadina</div>
+        <div class="fp-suite">Suite D830</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">8-suite floors · South</div>
+        <div class="fp-meta"><span class="fp-sqft">832 sq ft</span><span class="fp-price">$1,130,000</span></div>
+        <a href="../buildings/101-spadina.html?plan=d830" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="101-spadina" data-closing="2029" data-sqft="928" data-price="1856000" id="101-spadina-d928" onclick="openModal('101-spadina-d928')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d928-480.avif 480w, ../buildings/images/plans/101-spadina/d928-800.avif 800w, ../buildings/images/plans/101-spadina/d928-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d928-480.webp 480w, ../buildings/images/plans/101-spadina/d928-800.webp 800w, ../buildings/images/plans/101-spadina/d928-1280.webp 1280w"><img src="../buildings/images/plans/101-spadina/d928.jpg" alt="101 Spadina Suite D928 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">101 Spadina</div>
+        <div class="fp-suite">Suite D928 · Floor 15</div>
+        <div class="fp-type">2 Bedroom + Den</div>
+        <div class="fp-exposure">South East · 993 sq ft terrace</div>
+        <div class="fp-meta"><span class="fp-sqft">928 sq ft</span><span class="fp-price">$1,856,000</span></div>
+        <a href="../buildings/101-spadina.html?plan=d928" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="101-spadina" data-closing="2029" data-sqft="993" data-price="1986000" id="101-spadina-d993" onclick="openModal('101-spadina-d993')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d993-480.avif 480w, ../buildings/images/plans/101-spadina/d993-800.avif 800w, ../buildings/images/plans/101-spadina/d993-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d993-480.webp 480w, ../buildings/images/plans/101-spadina/d993-800.webp 800w, ../buildings/images/plans/101-spadina/d993-1280.webp 1280w"><img src="../buildings/images/plans/101-spadina/d993.jpg" alt="101 Spadina Suite D993 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">101 Spadina</div>
+        <div class="fp-suite">Suite D993 · Penthouse levels</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">North East</div>
+        <div class="fp-meta"><span class="fp-sqft">993 sq ft</span><span class="fp-price">$1,986,000</span></div>
+        <a href="../buildings/101-spadina.html?plan=d993" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="101-spadina" data-closing="2029" data-sqft="1100" data-price="2200000" id="101-spadina-e1100" onclick="openModal('101-spadina-e1100')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/e1100-480.avif 480w, ../buildings/images/plans/101-spadina/e1100-800.avif 800w, ../buildings/images/plans/101-spadina/e1100-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/e1100-480.webp 480w, ../buildings/images/plans/101-spadina/e1100-800.webp 800w, ../buildings/images/plans/101-spadina/e1100-1280.webp 1280w"><img src="../buildings/images/plans/101-spadina/e1100.jpg" alt="101 Spadina Suite E1100 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">101 Spadina</div>
+        <div class="fp-suite">Suite E1100 · Penthouse levels</div>
+        <div class="fp-type">3 Bedroom</div>
+        <div class="fp-exposure">South</div>
+        <div class="fp-meta"><span class="fp-sqft">1,100 sq ft</span><span class="fp-price">$2,200,000</span></div>
+        <a href="../buildings/101-spadina.html?plan=e1100" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="101-spadina" data-closing="2029" data-sqft="1169" data-price="2338000" id="101-spadina-e1169" onclick="openModal('101-spadina-e1169')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/e1169-480.avif 480w, ../buildings/images/plans/101-spadina/e1169-800.avif 800w, ../buildings/images/plans/101-spadina/e1169-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/e1169-480.webp 480w, ../buildings/images/plans/101-spadina/e1169-800.webp 800w, ../buildings/images/plans/101-spadina/e1169-1280.webp 1280w"><img src="../buildings/images/plans/101-spadina/e1169.jpg" alt="101 Spadina Suite E1169 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">101 Spadina</div>
+        <div class="fp-suite">Suite E1169 · Penthouse levels</div>
+        <div class="fp-type">3 Bedroom</div>
+        <div class="fp-exposure">North West</div>
+        <div class="fp-meta"><span class="fp-sqft">1,169 sq ft</span><span class="fp-price">$2,338,000</span></div>
+        <a href="../buildings/101-spadina.html?plan=e1169" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="101-spadina" data-closing="2029" data-sqft="1396" data-price="2792000" id="101-spadina-d1396" onclick="openModal('101-spadina-d1396')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d1396-480.avif 480w, ../buildings/images/plans/101-spadina/d1396-800.avif 800w, ../buildings/images/plans/101-spadina/d1396-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d1396-480.webp 480w, ../buildings/images/plans/101-spadina/d1396-800.webp 800w, ../buildings/images/plans/101-spadina/d1396-1280.webp 1280w"><img src="../buildings/images/plans/101-spadina/d1396.jpg" alt="101 Spadina Suite D1396 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">101 Spadina</div>
+        <div class="fp-suite">Suite D1396</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">3-suite floors · North East</div>
+        <div class="fp-meta"><span class="fp-sqft">1,396 sq ft</span><span class="fp-price">$2,792,000</span></div>
+        <a href="../buildings/101-spadina.html?plan=d1396" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="101-spadina" data-closing="2029" data-sqft="1446" data-price="2892000" id="101-spadina-e1446" onclick="openModal('101-spadina-e1446')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/e1446-480.avif 480w, ../buildings/images/plans/101-spadina/e1446-800.avif 800w, ../buildings/images/plans/101-spadina/e1446-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/e1446-480.webp 480w, ../buildings/images/plans/101-spadina/e1446-800.webp 800w, ../buildings/images/plans/101-spadina/e1446-1280.webp 1280w"><img src="../buildings/images/plans/101-spadina/e1446.jpg" alt="101 Spadina Suite E1446 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">101 Spadina</div>
+        <div class="fp-suite">Suite E1446 · Penthouse levels</div>
+        <div class="fp-type">3 Bedroom</div>
+        <div class="fp-exposure">North East South</div>
+        <div class="fp-meta"><span class="fp-sqft">1,446 sq ft</span><span class="fp-price">$2,892,000</span></div>
+        <a href="../buildings/101-spadina.html?plan=e1446" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="101-spadina" data-closing="2029" data-sqft="1465" data-price="2930000" id="101-spadina-e1465" onclick="openModal('101-spadina-e1465')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/e1465-480.avif 480w, ../buildings/images/plans/101-spadina/e1465-800.avif 800w, ../buildings/images/plans/101-spadina/e1465-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/e1465-480.webp 480w, ../buildings/images/plans/101-spadina/e1465-800.webp 800w, ../buildings/images/plans/101-spadina/e1465-1280.webp 1280w"><img src="../buildings/images/plans/101-spadina/e1465.jpg" alt="101 Spadina Suite E1465 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">101 Spadina</div>
+        <div class="fp-suite">Suite E1465 · Floor 15</div>
+        <div class="fp-type">3 Bedroom</div>
+        <div class="fp-exposure">South West · 1,024 sq ft terrace</div>
+        <div class="fp-meta"><span class="fp-sqft">1,465 sq ft</span><span class="fp-price">$2,930,000</span></div>
+        <a href="../buildings/101-spadina.html?plan=e1465" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="101-spadina" data-closing="2029" data-sqft="1466" data-price="2932000" id="101-spadina-e1466" onclick="openModal('101-spadina-e1466')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/e1466-480.avif 480w, ../buildings/images/plans/101-spadina/e1466-800.avif 800w, ../buildings/images/plans/101-spadina/e1466-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/e1466-480.webp 480w, ../buildings/images/plans/101-spadina/e1466-800.webp 800w, ../buildings/images/plans/101-spadina/e1466-1280.webp 1280w"><img src="../buildings/images/plans/101-spadina/e1466.jpg" alt="101 Spadina Suite E1466 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">101 Spadina</div>
+        <div class="fp-suite">Suite E1466 · Penthouse levels</div>
+        <div class="fp-type">3 Bedroom</div>
+        <div class="fp-exposure">South West</div>
+        <div class="fp-meta"><span class="fp-sqft">1,466 sq ft</span><span class="fp-price">$2,932,000</span></div>
+        <a href="../buildings/101-spadina.html?plan=e1466" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="101-spadina" data-closing="2029" data-sqft="2322" data-price="4644000" id="101-spadina-d2322" onclick="openModal('101-spadina-d2322')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d2322-480.avif 480w, ../buildings/images/plans/101-spadina/d2322-800.avif 800w, ../buildings/images/plans/101-spadina/d2322-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d2322-480.webp 480w, ../buildings/images/plans/101-spadina/d2322-800.webp 800w, ../buildings/images/plans/101-spadina/d2322-1280.webp 1280w"><img src="../buildings/images/plans/101-spadina/d2322.jpg" alt="101 Spadina Suite D2322 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">101 Spadina</div>
+        <div class="fp-suite">Suite D2322</div>
+        <div class="fp-type">2 Bedroom + Den</div>
+        <div class="fp-exposure">3-suite floors · North South West</div>
+        <div class="fp-meta"><span class="fp-sqft">2,322 sq ft</span><span class="fp-price">$4,644,000</span></div>
+        <a href="../buildings/101-spadina.html?plan=d2322" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="101-spadina" data-closing="2029" data-sqft="2448" data-price="4896000" id="101-spadina-d2448" onclick="openModal('101-spadina-d2448')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d2448-480.avif 480w, ../buildings/images/plans/101-spadina/d2448-800.avif 800w, ../buildings/images/plans/101-spadina/d2448-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d2448-480.webp 480w, ../buildings/images/plans/101-spadina/d2448-800.webp 800w, ../buildings/images/plans/101-spadina/d2448-1280.webp 1280w"><img src="../buildings/images/plans/101-spadina/d2448.jpg" alt="101 Spadina Suite D2448 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">101 Spadina</div>
+        <div class="fp-suite">Suite D2448</div>
+        <div class="fp-type">2 Bedroom + Den</div>
+        <div class="fp-exposure">3-suite floors · South East</div>
+        <div class="fp-meta"><span class="fp-sqft">2,448 sq ft</span><span class="fp-price">$4,896,000</span></div>
+        <a href="../buildings/101-spadina.html?plan=d2448" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
 
@@ -318,7 +490,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
       </div>
     </div>
 
-
     <div class="fp-card" data-closing="2026" data-building="canada-house" data-sqft="1500" data-price="0" onclick="openModal('cch-loft5703')">
       <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/Loft 5703-600.avif 600w, images/Loft 5703-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/Loft 5703-600.webp 600w, images/Loft 5703-1200.webp 1200w"><img src="images/Loft 5703.jpg" alt="Loft 5703 Floor Plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
@@ -330,55 +501,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         <a href="../buildings/concord-canada-house.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-
-    <div class="fp-card" data-closing="2029" data-building="101-spadina" data-sqft="1466" data-price="2932000" onclick="openModal('sp-10')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-fp-10-600.avif 600w, images/spadina-fp-10-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-fp-10-600.webp 600w, images/spadina-fp-10-1200.webp 1200w"><img src="images/spadina-fp-10.jpg" alt="Suite E1466 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">101 Spadina</div>
-        <div class="fp-suite">Suite E1466 &middot; 3 Bedroom</div>
-        <div class="fp-type">3 Bedroom</div>
-        <div class="fp-meta"><span class="fp-sqft">1,466 sq ft</span><span class="fp-price" style="font-size:0.82rem;">$2,932,000 &ndash; $3,665,000</span></div>
-          <div style="font-size:0.68rem; color:var(--text-muted); font-style: normal; margin-top:0.3rem;">No HST rebate applicable</div>
-        <a href="../buildings/101-spadina.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
-      </div>
-    </div>
-
-    <div class="fp-card" data-closing="2029" data-building="101-spadina" data-sqft="1465" data-price="2930000" onclick="openModal('sp-9')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-fp-9-600.avif 600w, images/spadina-fp-9-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-fp-9-600.webp 600w, images/spadina-fp-9-1200.webp 1200w"><img src="images/spadina-fp-9.jpg" alt="Suite E1465 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">101 Spadina</div>
-        <div class="fp-suite">Suite E1465 &middot; 3 Bedroom</div>
-        <div class="fp-type">3 Bedroom</div>
-        <div class="fp-meta"><span class="fp-sqft">1,465 sq ft</span><span class="fp-price" style="font-size:0.82rem;">$2,930,000 &ndash; $3,662,500</span></div>
-          <div style="font-size:0.68rem; color:var(--text-muted); font-style: normal; margin-top:0.3rem;">No HST rebate applicable</div>
-        <a href="../buildings/101-spadina.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
-      </div>
-    </div>
-
-    <div class="fp-card" data-closing="2029" data-building="101-spadina" data-sqft="1446" data-price="2892000" onclick="openModal('sp-8')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-fp-8-600.avif 600w, images/spadina-fp-8-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-fp-8-600.webp 600w, images/spadina-fp-8-1200.webp 1200w"><img src="images/spadina-fp-8.jpg" alt="Suite E1446 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">101 Spadina</div>
-        <div class="fp-suite">Suite E1446 &middot; 3 Bedroom</div>
-        <div class="fp-type">3 Bedroom</div>
-        <div class="fp-meta"><span class="fp-sqft">1,446 sq ft</span><span class="fp-price" style="font-size:0.82rem;">$2,892,000 &ndash; $3,615,000</span></div>
-          <div style="font-size:0.68rem; color:var(--text-muted); font-style: normal; margin-top:0.3rem;">No HST rebate applicable</div>
-        <a href="../buildings/101-spadina.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
-      </div>
-    </div>
-
-    <div class="fp-card" data-closing="2029" data-building="101-spadina" data-sqft="1396" data-price="2792000" onclick="openModal('sp-3')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-fp-3-600.avif 600w, images/spadina-fp-3-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-fp-3-600.webp 600w, images/spadina-fp-3-1200.webp 1200w"><img src="images/spadina-fp-3.jpg" alt="Suite D1396 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">101 Spadina</div>
-        <div class="fp-suite">Suite D1396 &middot; 2 Bedroom</div>
-        <div class="fp-type">2 Bedroom</div>
-        <div class="fp-meta"><span class="fp-sqft">1,396 sq ft</span><span class="fp-price" style="font-size:0.82rem;">$2,792,000 &ndash; $3,490,000</span></div>
-          <div style="font-size:0.68rem; color:var(--text-muted); font-style: normal; margin-top:0.3rem;">No HST rebate applicable</div>
-        <a href="../buildings/101-spadina.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
-      </div>
-    </div>
-
 
     <div class="fp-card" data-closing="2026" data-building="king-toronto" data-sqft="1796" data-price="3436990" onclick="openModal('kt-w2')">
       <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/king-fp-west-8-600.avif 600w, images/king-fp-west-8-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/king-fp-west-8-600.webp 600w, images/king-fp-west-8-1200.webp 1200w"><img src="images/king-fp-west-8.jpg" alt="Home 1105 W" loading="lazy" decoding="async"></picture></div>
@@ -402,7 +524,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         <div class="fp-meta"><span class="fp-sqft">1,313 sq ft</span><span class="fp-price">$1,650,000</span></div>
       </div>
     </div>
-
 
     <div class="fp-card" data-closing="2026" data-building="the-well" data-sqft="1260" data-price="1695000" onclick="openModal('well-2305')">
       <div class="fp-image"><img src="images/suite-2305.webp" alt="The Well Suite 2305" loading="lazy" /></div>
@@ -428,18 +549,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
       </div>
     </div>
 
-    <div class="fp-card" data-closing="2029" data-building="101-spadina" data-sqft="1169" data-price="2338000" onclick="openModal('sp-7')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-fp-7-600.avif 600w, images/spadina-fp-7-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-fp-7-600.webp 600w, images/spadina-fp-7-1200.webp 1200w"><img src="images/spadina-fp-7.jpg" alt="Suite E1169 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">101 Spadina</div>
-        <div class="fp-suite">Suite E1169 &middot; 3 Bedroom</div>
-        <div class="fp-type">3 Bedroom</div>
-        <div class="fp-meta"><span class="fp-sqft">1,169 sq ft</span><span class="fp-price" style="font-size:0.82rem;">$2,338,000 &ndash; $2,922,500</span></div>
-          <div style="font-size:0.68rem; color:var(--text-muted); font-style: normal; margin-top:0.3rem;">No HST rebate applicable</div>
-        <a href="../buildings/101-spadina.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
-      </div>
-    </div>
-
     <div class="fp-card" data-closing="2026" data-building="king-toronto" data-sqft="1348" data-price="2476990" onclick="openModal('kt-s1')">
       <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/king-fp-south-1-600.avif 600w, images/king-fp-south-1-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/king-fp-south-1-600.webp 600w, images/king-fp-south-1-1200.webp 1200w"><img src="images/king-fp-south-1.jpg" alt="Home 709 S" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
@@ -448,18 +557,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         <div class="fp-type">2 Bed 2 Bath</div>
         <div class="fp-meta"><span class="fp-sqft">1,348 sq ft</span><span class="fp-price">$2,476,990</span></div>
         <a href="../buildings/king-toronto.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
-      </div>
-    </div>
-
-    <div class="fp-card" data-closing="2029" data-building="101-spadina" data-sqft="1100" data-price="2200000" onclick="openModal('sp-6')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-fp-6-600.avif 600w, images/spadina-fp-6-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-fp-6-600.webp 600w, images/spadina-fp-6-1200.webp 1200w"><img src="images/spadina-fp-6.jpg" alt="Suite E1100 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">101 Spadina</div>
-        <div class="fp-suite">Suite E1100 &middot; 3 Bedroom</div>
-        <div class="fp-type">3 Bedroom</div>
-        <div class="fp-meta"><span class="fp-sqft">1,100 sq ft</span><span class="fp-price" style="font-size:0.82rem;">$2,200,000 &ndash; $2,750,000</span></div>
-          <div style="font-size:0.68rem; color:var(--text-muted); font-style: normal; margin-top:0.3rem;">No HST rebate applicable</div>
-        <a href="../buildings/101-spadina.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
 
@@ -534,30 +631,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
       </div>
     </div>
 
-    <div class="fp-card" data-closing="2029" data-building="101-spadina" data-sqft="993" data-price="1986000" onclick="openModal('sp-2')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-fp-2-600.avif 600w, images/spadina-fp-2-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-fp-2-600.webp 600w, images/spadina-fp-2-1200.webp 1200w"><img src="images/spadina-fp-2.jpg" alt="Suite D993 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">101 Spadina</div>
-        <div class="fp-suite">Suite D993 &middot; 2 Bedroom</div>
-        <div class="fp-type">2 Bedroom</div>
-        <div class="fp-meta"><span class="fp-sqft">993 sq ft</span><span class="fp-price" style="font-size:0.82rem;">$1,986,000 &ndash; $2,482,500</span></div>
-          <div style="font-size:0.68rem; color:var(--text-muted); font-style: normal; margin-top:0.3rem;">No HST rebate applicable</div>
-        <a href="../buildings/101-spadina.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
-      </div>
-    </div>
-
-    <div class="fp-card" data-closing="2029" data-building="101-spadina" data-sqft="928" data-price="1856000" onclick="openModal('sp-1')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-fp-1-600.avif 600w, images/spadina-fp-1-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-fp-1-600.webp 600w, images/spadina-fp-1-1200.webp 1200w"><img src="images/spadina-fp-1.jpg" alt="Suite D928 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">101 Spadina</div>
-        <div class="fp-suite">Suite D928 &middot; 2 Bedroom</div>
-        <div class="fp-type">2 Bedroom</div>
-        <div class="fp-meta"><span class="fp-sqft">928 sq ft</span><span class="fp-price" style="font-size:0.82rem;">$1,856,000 &ndash; $2,320,000</span></div>
-          <div style="font-size:0.68rem; color:var(--text-muted); font-style: normal; margin-top:0.3rem;">No HST rebate applicable</div>
-        <a href="../buildings/101-spadina.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
-      </div>
-    </div>
-
     <div class="fp-card" data-closing="2026" data-building="king-toronto" data-sqft="965" data-price="2079990" onclick="openModal('kt-e1')">
       <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/king-fp-east-4-600.avif 600w, images/king-fp-east-4-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/king-fp-east-4-600.webp 600w, images/king-fp-east-4-1200.webp 1200w"><img src="images/king-fp-east-4.jpg" alt="Home 1602 E" loading="lazy" style="object-fit:cover; object-position:left;" decoding="async"></picture></div>
       <div class="fp-info">
@@ -566,42 +639,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         <div class="fp-type">2 Bed 2 Bath</div>
         <div class="fp-meta"><span class="fp-sqft">965 sq ft</span><span class="fp-price">$2,079,990</span></div>
         <a href="../buildings/king-toronto.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
-      </div>
-    </div>
-
-    <div class="fp-card" data-closing="2029" data-building="101-spadina" data-sqft="832" data-price="1130000" onclick="openModal('sp-s5')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-std-d830-600.avif 600w, images/spadina-std-d830-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-std-d830-600.webp 600w, images/spadina-std-d830-1200.webp 1200w"><img src="images/spadina-std-d830.jpg" alt="Suite D830 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">101 Spadina</div>
-        <div class="fp-suite">Suite D830 &middot; 2 Bedroom</div>
-        <div class="fp-type">2 Bedroom &middot; 2 Bath</div>
-        <div class="fp-meta"><span class="fp-sqft">832 sq ft</span><span class="fp-price">$1,130,000</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,017,000</span>
-        <a href="../buildings/101-spadina.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
-      </div>
-    </div>
-
-    <div class="fp-card" data-closing="2029" data-building="101-spadina" data-sqft="816" data-price="1045000" onclick="openModal('sp-s4')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-std-d816-600.avif 600w, images/spadina-std-d816-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-std-d816-600.webp 600w, images/spadina-std-d816-1200.webp 1200w"><img src="images/spadina-std-d816.jpg" alt="Suite D816 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">101 Spadina</div>
-        <div class="fp-suite">Suite D816 &middot; 2 Bedroom</div>
-        <div class="fp-type">2 Bedroom &middot; 2 Bath</div>
-        <div class="fp-meta"><span class="fp-sqft">816 sq ft</span><span class="fp-price">$1,045,000</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$940,500</span>
-        <a href="../buildings/101-spadina.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
-      </div>
-    </div>
-
-    <div class="fp-card" data-closing="2029" data-building="101-spadina" data-sqft="762" data-price="1359000" onclick="openModal('sp-s3')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-std-d762-600.avif 600w, images/spadina-std-d762-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-std-d762-600.webp 600w, images/spadina-std-d762-1200.webp 1200w"><img src="images/spadina-std-d762.jpg" alt="Suite D762 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">101 Spadina</div>
-        <div class="fp-suite">Suite D762 &middot; 2 Bedroom</div>
-        <div class="fp-type">2 Bedroom &middot; 2 Bath</div>
-        <div class="fp-meta"><span class="fp-sqft">762 sq ft</span><span class="fp-price">$1,359,000</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,223,100</span>
-        <a href="../buildings/101-spadina.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
 
@@ -627,18 +664,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         <div class="fp-exposure">Balcony 208 sq ft</div>
         <div class="fp-meta"><span class="fp-sqft">760 sq ft</span><span class="fp-price">Contact for pricing</span></div>
         <a href="../buildings/concord-canada-house.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
-      </div>
-    </div>
-
-    <div class="fp-card" data-closing="2029" data-building="101-spadina" data-sqft="753" data-price="995000" onclick="openModal('sp-s2')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-std-d753-600.avif 600w, images/spadina-std-d753-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-std-d753-600.webp 600w, images/spadina-std-d753-1200.webp 1200w"><img src="images/spadina-std-d753.jpg" alt="Suite D753 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">101 Spadina</div>
-        <div class="fp-suite">Suite D753 &middot; 2 Bedroom</div>
-        <div class="fp-type">2 Bedroom &middot; 2 Bath</div>
-        <div class="fp-meta"><span class="fp-sqft">753 sq ft</span><span class="fp-price">$995,000</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$895,500</span>
-        <a href="../buildings/101-spadina.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
 
@@ -765,19 +790,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
       </div>
     </div>
 
-    <div class="fp-card" data-closing="2029" data-building="101-spadina" data-sqft="592" data-price="775000" onclick="openModal('sp-s1')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-std-d592-600.avif 600w, images/spadina-std-d592-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/spadina-std-d592-600.webp 600w, images/spadina-std-d592-1200.webp 1200w"><img src="images/spadina-std-d592.jpg" alt="Suite D592 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">101 Spadina</div>
-        <div class="fp-suite">Suite D592 &middot; 2 Bedroom</div>
-        <div class="fp-type">2 Bedroom &middot; 1 Bath</div>
-        <div class="fp-meta"><span class="fp-sqft">592 sq ft</span><span class="fp-price">$775,000</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$697,500</span>
-        <a href="../buildings/101-spadina.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
-      </div>
-    </div>
-
-
     <div class="fp-card" data-closing="2026" data-building="king-toronto" data-sqft="560" data-price="1243990" onclick="openModal('kt-w7')">
       <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/king-fp-west-2-600.avif 600w, images/king-fp-west-2-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/king-fp-west-2-600.webp 600w, images/king-fp-west-2-1200.webp 1200w"><img src="images/king-fp-west-2.jpg" alt="Home 502 W" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
@@ -863,6 +875,188 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         <a href="../buildings/concord-canada-house.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
+    <div class="fp-card" data-building="canada-house" data-closing="2026" data-sqft="562" data-price="645900" id="q-tower-q562" onclick="openModal('q-tower-q562')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q562-480.avif 480w, ../buildings/images/plans/q-tower/q562-800.avif 800w, ../buildings/images/plans/q-tower/q562-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q562-480.webp 480w, ../buildings/images/plans/q-tower/q562-800.webp 800w, ../buildings/images/plans/q-tower/q562-1280.webp 1280w"><img src="../buildings/images/plans/q-tower/q562.jpg" alt="Q Tower Q562 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">Q Tower</div>
+        <div class="fp-suite">Q562</div>
+        <div class="fp-type">1 Bedroom</div>
+        <div class="fp-exposure">1 bed + study · Suite 516 · Level 5 · North · 40 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">562 sq ft</span><span class="fp-price">$645,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$571,593</span>
+        <a href="../buildings/q-tower.html?plan=q562" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="canada-house" data-closing="2026" data-sqft="612" data-price="691900" id="q-tower-q612" onclick="openModal('q-tower-q612')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q612-480.avif 480w, ../buildings/images/plans/q-tower/q612-800.avif 800w, ../buildings/images/plans/q-tower/q612-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q612-480.webp 480w, ../buildings/images/plans/q-tower/q612-800.webp 800w, ../buildings/images/plans/q-tower/q612-1280.webp 1280w"><img src="../buildings/images/plans/q-tower/q612.jpg" alt="Q Tower Q612 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">Q Tower</div>
+        <div class="fp-suite">Q612</div>
+        <div class="fp-type">1 Bedroom + Den</div>
+        <div class="fp-exposure">Suite 522 · Level 5 · East · 75 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">612 sq ft</span><span class="fp-price">$691,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$612,301</span>
+        <a href="../buildings/q-tower.html?plan=q612" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="canada-house" data-closing="2026" data-sqft="626" data-price="735900" id="q-tower-q626" onclick="openModal('q-tower-q626')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q626-480.avif 480w, ../buildings/images/plans/q-tower/q626-800.avif 800w, ../buildings/images/plans/q-tower/q626-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q626-480.webp 480w, ../buildings/images/plans/q-tower/q626-800.webp 800w, ../buildings/images/plans/q-tower/q626-1280.webp 1280w"><img src="../buildings/images/plans/q-tower/q626.jpg" alt="Q Tower Q626 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">Q Tower</div>
+        <div class="fp-suite">Q626</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">Suite 513 · Level 5 · North · 63 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">626 sq ft</span><span class="fp-price">$735,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$651,239</span>
+        <a href="../buildings/q-tower.html?plan=q626" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="canada-house" data-closing="2026" data-sqft="635" data-price="777900" id="q-tower-q635" onclick="openModal('q-tower-q635')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q635-480.avif 480w, ../buildings/images/plans/q-tower/q635-800.avif 800w, ../buildings/images/plans/q-tower/q635-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q635-480.webp 480w, ../buildings/images/plans/q-tower/q635-800.webp 800w, ../buildings/images/plans/q-tower/q635-1280.webp 1280w"><img src="../buildings/images/plans/q-tower/q635.jpg" alt="Q Tower Q635 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">Q Tower</div>
+        <div class="fp-suite">Q635</div>
+        <div class="fp-type">1 Bedroom + Den</div>
+        <div class="fp-exposure">Suite 503 · Level 5 · South · 34 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">635 sq ft</span><span class="fp-price">$777,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$688,407</span>
+        <a href="../buildings/q-tower.html?plan=q635" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="canada-house" data-closing="2026" data-sqft="647" data-price="759900" id="q-tower-q647" onclick="openModal('q-tower-q647')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q647-480.avif 480w, ../buildings/images/plans/q-tower/q647-800.avif 800w, ../buildings/images/plans/q-tower/q647-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q647-480.webp 480w, ../buildings/images/plans/q-tower/q647-800.webp 800w, ../buildings/images/plans/q-tower/q647-1280.webp 1280w"><img src="../buildings/images/plans/q-tower/q647.jpg" alt="Q Tower Q647 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">Q Tower</div>
+        <div class="fp-suite">Q647</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">Suite 514 · Level 5 · North · 33 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">647 sq ft</span><span class="fp-price">$759,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$672,478</span>
+        <a href="../buildings/q-tower.html?plan=q647" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="canada-house" data-closing="2026" data-sqft="649" data-price="762900" id="q-tower-q649" onclick="openModal('q-tower-q649')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q649-480.avif 480w, ../buildings/images/plans/q-tower/q649-800.avif 800w, ../buildings/images/plans/q-tower/q649-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q649-480.webp 480w, ../buildings/images/plans/q-tower/q649-800.webp 800w, ../buildings/images/plans/q-tower/q649-1280.webp 1280w"><img src="../buildings/images/plans/q-tower/q649.jpg" alt="Q Tower Q649 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">Q Tower</div>
+        <div class="fp-suite">Q649</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">Suite 512 · Level 5 · North · 39 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">649 sq ft</span><span class="fp-price">$762,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$675,133</span>
+        <a href="../buildings/q-tower.html?plan=q649" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="canada-house" data-closing="2026" data-sqft="654" data-price="767900" id="q-tower-q654" onclick="openModal('q-tower-q654')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q654-480.avif 480w, ../buildings/images/plans/q-tower/q654-800.avif 800w, ../buildings/images/plans/q-tower/q654-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q654-480.webp 480w, ../buildings/images/plans/q-tower/q654-800.webp 800w, ../buildings/images/plans/q-tower/q654-1280.webp 1280w"><img src="../buildings/images/plans/q-tower/q654.jpg" alt="Q Tower Q654 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">Q Tower</div>
+        <div class="fp-suite">Q654</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">Suite 511 · Level 5 · North · 65 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">654 sq ft</span><span class="fp-price">$767,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$679,558</span>
+        <a href="../buildings/q-tower.html?plan=q654" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="canada-house" data-closing="2026" data-sqft="668" data-price="851900" id="q-tower-q668" onclick="openModal('q-tower-q668')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q668-480.avif 480w, ../buildings/images/plans/q-tower/q668-800.avif 800w, ../buildings/images/plans/q-tower/q668-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q668-480.webp 480w, ../buildings/images/plans/q-tower/q668-800.webp 800w, ../buildings/images/plans/q-tower/q668-1280.webp 1280w"><img src="../buildings/images/plans/q-tower/q668.jpg" alt="Q Tower Q668 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">Q Tower</div>
+        <div class="fp-suite">Q668</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">Suite 501 · Level 5 · South · 76 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">668 sq ft</span><span class="fp-price">$851,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$753,894</span>
+        <a href="../buildings/q-tower.html?plan=q668" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="canada-house" data-closing="2026" data-sqft="668" data-price="867900" id="q-tower-q668-t" onclick="openModal('q-tower-q668-t')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q668-t-480.avif 480w, ../buildings/images/plans/q-tower/q668-t-800.avif 800w, ../buildings/images/plans/q-tower/q668-t-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q668-t-480.webp 480w, ../buildings/images/plans/q-tower/q668-t-800.webp 800w, ../buildings/images/plans/q-tower/q668-t-1280.webp 1280w"><img src="../buildings/images/plans/q-tower/q668-t.jpg" alt="Q Tower Q668-T floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">Q Tower</div>
+        <div class="fp-suite">Q668-T</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">Suite 601 · Level 6 · South · 117 sq ft terrace</div>
+        <div class="fp-meta"><span class="fp-sqft">668 sq ft</span><span class="fp-price">$867,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$768,053</span>
+        <a href="../buildings/q-tower.html?plan=q668-t" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="canada-house" data-closing="2026" data-sqft="678" data-price="766900" id="q-tower-q678" onclick="openModal('q-tower-q678')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q678-480.avif 480w, ../buildings/images/plans/q-tower/q678-800.avif 800w, ../buildings/images/plans/q-tower/q678-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q678-480.webp 480w, ../buildings/images/plans/q-tower/q678-800.webp 800w, ../buildings/images/plans/q-tower/q678-1280.webp 1280w"><img src="../buildings/images/plans/q-tower/q678.jpg" alt="Q Tower Q678 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">Q Tower</div>
+        <div class="fp-suite">Q678</div>
+        <div class="fp-type">1 Bedroom + Den</div>
+        <div class="fp-exposure">Suite 521 · Level 5 · North · 63 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">678 sq ft</span><span class="fp-price">$766,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$678,673</span>
+        <a href="../buildings/q-tower.html?plan=q678" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="canada-house" data-closing="2026" data-sqft="684" data-price="786900" id="q-tower-q684" onclick="openModal('q-tower-q684')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q684-480.avif 480w, ../buildings/images/plans/q-tower/q684-800.avif 800w, ../buildings/images/plans/q-tower/q684-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q684-480.webp 480w, ../buildings/images/plans/q-tower/q684-800.webp 800w, ../buildings/images/plans/q-tower/q684-1280.webp 1280w"><img src="../buildings/images/plans/q-tower/q684.jpg" alt="Q Tower Q684 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">Q Tower</div>
+        <div class="fp-suite">Q684</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">Suite 518 · Level 5 · North · 32 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">684 sq ft</span><span class="fp-price">$786,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$696,372</span>
+        <a href="../buildings/q-tower.html?plan=q684" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="canada-house" data-closing="2026" data-sqft="701" data-price="858900" id="q-tower-q701" onclick="openModal('q-tower-q701')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q701-480.avif 480w, ../buildings/images/plans/q-tower/q701-800.avif 800w, ../buildings/images/plans/q-tower/q701-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q701-480.webp 480w, ../buildings/images/plans/q-tower/q701-800.webp 800w, ../buildings/images/plans/q-tower/q701-1280.webp 1280w"><img src="../buildings/images/plans/q-tower/q701.jpg" alt="Q Tower Q701 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">Q Tower</div>
+        <div class="fp-suite">Q701</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">Suite 530 · Level 5 · South · 81 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">701 sq ft</span><span class="fp-price">$858,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$760,088</span>
+        <a href="../buildings/q-tower.html?plan=q701" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="canada-house" data-closing="2026" data-sqft="737" data-price="847900" id="q-tower-q737" onclick="openModal('q-tower-q737')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q737-480.avif 480w, ../buildings/images/plans/q-tower/q737-800.avif 800w, ../buildings/images/plans/q-tower/q737-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q737-480.webp 480w, ../buildings/images/plans/q-tower/q737-800.webp 800w, ../buildings/images/plans/q-tower/q737-1280.webp 1280w"><img src="../buildings/images/plans/q-tower/q737.jpg" alt="Q Tower Q737 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">Q Tower</div>
+        <div class="fp-suite">Q737</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">Suite 517 · Level 5 · North · 89 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">737 sq ft</span><span class="fp-price">$847,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$750,354</span>
+        <a href="../buildings/q-tower.html?plan=q737" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="canada-house" data-closing="2026" data-sqft="756" data-price="925900" id="q-tower-q756" onclick="openModal('q-tower-q756')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q756-480.avif 480w, ../buildings/images/plans/q-tower/q756-800.avif 800w, ../buildings/images/plans/q-tower/q756-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/q-tower/q756-480.webp 480w, ../buildings/images/plans/q-tower/q756-800.webp 800w, ../buildings/images/plans/q-tower/q756-1280.webp 1280w"><img src="../buildings/images/plans/q-tower/q756.jpg" alt="Q Tower Q756 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">Q Tower</div>
+        <div class="fp-suite">Q756</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">Suite 502 · Level 5 · South · 69 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">756 sq ft</span><span class="fp-price">$925,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$819,381</span>
+        <a href="../buildings/q-tower.html?plan=q756" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
   </div>
 </div>
 
@@ -916,6 +1110,35 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 
 <script>
   const plans = {
+    '101-spadina-d592': { building: '101 Spadina', suite: 'Suite D592', type: '2 Bedroom', size: '592 sq ft', exposure: '8-suite floors · North East', floors: '', price: '$775,000', promo: null, savings: null, img: '../buildings/images/plans/101-spadina/d592.jpg', buildingUrl: '../buildings/101-spadina.html?plan=d592' },
+    '101-spadina-d753': { building: '101 Spadina', suite: 'Suite D753', type: '2 Bedroom', size: '753 sq ft', exposure: '8-suite floors · South East', floors: '', price: '$995,000', promo: null, savings: null, img: '../buildings/images/plans/101-spadina/d753.jpg', buildingUrl: '../buildings/101-spadina.html?plan=d753' },
+    '101-spadina-d762': { building: '101 Spadina', suite: 'Suite D762', type: '2 Bedroom', size: '762 sq ft', exposure: 'North East', floors: 'Floors 26–30 & 33–36', price: '$1,099,000', promo: null, savings: null, img: '../buildings/images/plans/101-spadina/d762.jpg', buildingUrl: '../buildings/101-spadina.html?plan=d762' },
+    '101-spadina-d818': { building: '101 Spadina', suite: 'Suite D818', type: '2 Bedroom', size: '818 sq ft', exposure: '8-suite floors · South', floors: '', price: '$1,045,000', promo: null, savings: null, img: '../buildings/images/plans/101-spadina/d818.jpg', buildingUrl: '../buildings/101-spadina.html?plan=d818' },
+    '101-spadina-d830': { building: '101 Spadina', suite: 'Suite D830', type: '2 Bedroom', size: '832 sq ft', exposure: '8-suite floors · South', floors: '', price: '$1,130,000', promo: null, savings: null, img: '../buildings/images/plans/101-spadina/d830.jpg', buildingUrl: '../buildings/101-spadina.html?plan=d830' },
+    '101-spadina-d928': { building: '101 Spadina', suite: 'Suite D928', type: '2 Bedroom + Den', size: '928 sq ft', exposure: 'South East · 993 sq ft terrace', floors: 'Floor 15', price: '$1,856,000', promo: null, savings: null, img: '../buildings/images/plans/101-spadina/d928.jpg', buildingUrl: '../buildings/101-spadina.html?plan=d928' },
+    '101-spadina-d993': { building: '101 Spadina', suite: 'Suite D993', type: '2 Bedroom', size: '993 sq ft', exposure: 'North East', floors: 'Penthouse levels', price: '$1,986,000', promo: null, savings: null, img: '../buildings/images/plans/101-spadina/d993.jpg', buildingUrl: '../buildings/101-spadina.html?plan=d993' },
+    '101-spadina-e1100': { building: '101 Spadina', suite: 'Suite E1100', type: '3 Bedroom', size: '1,100 sq ft', exposure: 'South', floors: 'Penthouse levels', price: '$2,200,000', promo: null, savings: null, img: '../buildings/images/plans/101-spadina/e1100.jpg', buildingUrl: '../buildings/101-spadina.html?plan=e1100' },
+    '101-spadina-e1169': { building: '101 Spadina', suite: 'Suite E1169', type: '3 Bedroom', size: '1,169 sq ft', exposure: 'North West', floors: 'Penthouse levels', price: '$2,338,000', promo: null, savings: null, img: '../buildings/images/plans/101-spadina/e1169.jpg', buildingUrl: '../buildings/101-spadina.html?plan=e1169' },
+    '101-spadina-d1396': { building: '101 Spadina', suite: 'Suite D1396', type: '2 Bedroom', size: '1,396 sq ft', exposure: '3-suite floors · North East', floors: '', price: '$2,792,000', promo: null, savings: null, img: '../buildings/images/plans/101-spadina/d1396.jpg', buildingUrl: '../buildings/101-spadina.html?plan=d1396' },
+    '101-spadina-e1446': { building: '101 Spadina', suite: 'Suite E1446', type: '3 Bedroom', size: '1,446 sq ft', exposure: 'North East South', floors: 'Penthouse levels', price: '$2,892,000', promo: null, savings: null, img: '../buildings/images/plans/101-spadina/e1446.jpg', buildingUrl: '../buildings/101-spadina.html?plan=e1446' },
+    '101-spadina-e1465': { building: '101 Spadina', suite: 'Suite E1465', type: '3 Bedroom', size: '1,465 sq ft', exposure: 'South West · 1,024 sq ft terrace', floors: 'Floor 15', price: '$2,930,000', promo: null, savings: null, img: '../buildings/images/plans/101-spadina/e1465.jpg', buildingUrl: '../buildings/101-spadina.html?plan=e1465' },
+    '101-spadina-e1466': { building: '101 Spadina', suite: 'Suite E1466', type: '3 Bedroom', size: '1,466 sq ft', exposure: 'South West', floors: 'Penthouse levels', price: '$2,932,000', promo: null, savings: null, img: '../buildings/images/plans/101-spadina/e1466.jpg', buildingUrl: '../buildings/101-spadina.html?plan=e1466' },
+    '101-spadina-d2322': { building: '101 Spadina', suite: 'Suite D2322', type: '2 Bedroom + Den', size: '2,322 sq ft', exposure: '3-suite floors · North South West', floors: '', price: '$4,644,000', promo: null, savings: null, img: '../buildings/images/plans/101-spadina/d2322.jpg', buildingUrl: '../buildings/101-spadina.html?plan=d2322' },
+    '101-spadina-d2448': { building: '101 Spadina', suite: 'Suite D2448', type: '2 Bedroom + Den', size: '2,448 sq ft', exposure: '3-suite floors · South East', floors: '', price: '$4,896,000', promo: null, savings: null, img: '../buildings/images/plans/101-spadina/d2448.jpg', buildingUrl: '../buildings/101-spadina.html?plan=d2448' },
+    'q-tower-q562': { building: 'Q Tower', suite: 'Q562', type: '1 Bedroom', size: '562 sq ft', exposure: '1 bed + study · Suite 516 · Level 5 · North · 40 sq ft balcony', floors: '', price: '$645,900', promo: null, savings: null, img: '../buildings/images/plans/q-tower/q562.jpg', buildingUrl: '../buildings/q-tower.html?plan=q562' },
+    'q-tower-q612': { building: 'Q Tower', suite: 'Q612', type: '1 Bedroom + Den', size: '612 sq ft', exposure: 'Suite 522 · Level 5 · East · 75 sq ft balcony', floors: '', price: '$691,900', promo: null, savings: null, img: '../buildings/images/plans/q-tower/q612.jpg', buildingUrl: '../buildings/q-tower.html?plan=q612' },
+    'q-tower-q626': { building: 'Q Tower', suite: 'Q626', type: '2 Bedroom', size: '626 sq ft', exposure: 'Suite 513 · Level 5 · North · 63 sq ft balcony', floors: '', price: '$735,900', promo: null, savings: null, img: '../buildings/images/plans/q-tower/q626.jpg', buildingUrl: '../buildings/q-tower.html?plan=q626' },
+    'q-tower-q635': { building: 'Q Tower', suite: 'Q635', type: '1 Bedroom + Den', size: '635 sq ft', exposure: 'Suite 503 · Level 5 · South · 34 sq ft balcony', floors: '', price: '$777,900', promo: null, savings: null, img: '../buildings/images/plans/q-tower/q635.jpg', buildingUrl: '../buildings/q-tower.html?plan=q635' },
+    'q-tower-q647': { building: 'Q Tower', suite: 'Q647', type: '2 Bedroom', size: '647 sq ft', exposure: 'Suite 514 · Level 5 · North · 33 sq ft balcony', floors: '', price: '$759,900', promo: null, savings: null, img: '../buildings/images/plans/q-tower/q647.jpg', buildingUrl: '../buildings/q-tower.html?plan=q647' },
+    'q-tower-q649': { building: 'Q Tower', suite: 'Q649', type: '2 Bedroom', size: '649 sq ft', exposure: 'Suite 512 · Level 5 · North · 39 sq ft balcony', floors: '', price: '$762,900', promo: null, savings: null, img: '../buildings/images/plans/q-tower/q649.jpg', buildingUrl: '../buildings/q-tower.html?plan=q649' },
+    'q-tower-q654': { building: 'Q Tower', suite: 'Q654', type: '2 Bedroom', size: '654 sq ft', exposure: 'Suite 511 · Level 5 · North · 65 sq ft balcony', floors: '', price: '$767,900', promo: null, savings: null, img: '../buildings/images/plans/q-tower/q654.jpg', buildingUrl: '../buildings/q-tower.html?plan=q654' },
+    'q-tower-q668': { building: 'Q Tower', suite: 'Q668', type: '2 Bedroom', size: '668 sq ft', exposure: 'Suite 501 · Level 5 · South · 76 sq ft balcony', floors: '', price: '$851,900', promo: null, savings: null, img: '../buildings/images/plans/q-tower/q668.jpg', buildingUrl: '../buildings/q-tower.html?plan=q668' },
+    'q-tower-q668-t': { building: 'Q Tower', suite: 'Q668-T', type: '2 Bedroom', size: '668 sq ft', exposure: 'Suite 601 · Level 6 · South · 117 sq ft terrace', floors: '', price: '$867,900', promo: null, savings: null, img: '../buildings/images/plans/q-tower/q668-t.jpg', buildingUrl: '../buildings/q-tower.html?plan=q668-t' },
+    'q-tower-q678': { building: 'Q Tower', suite: 'Q678', type: '1 Bedroom + Den', size: '678 sq ft', exposure: 'Suite 521 · Level 5 · North · 63 sq ft balcony', floors: '', price: '$766,900', promo: null, savings: null, img: '../buildings/images/plans/q-tower/q678.jpg', buildingUrl: '../buildings/q-tower.html?plan=q678' },
+    'q-tower-q684': { building: 'Q Tower', suite: 'Q684', type: '2 Bedroom', size: '684 sq ft', exposure: 'Suite 518 · Level 5 · North · 32 sq ft balcony', floors: '', price: '$786,900', promo: null, savings: null, img: '../buildings/images/plans/q-tower/q684.jpg', buildingUrl: '../buildings/q-tower.html?plan=q684' },
+    'q-tower-q701': { building: 'Q Tower', suite: 'Q701', type: '2 Bedroom', size: '701 sq ft', exposure: 'Suite 530 · Level 5 · South · 81 sq ft balcony', floors: '', price: '$858,900', promo: null, savings: null, img: '../buildings/images/plans/q-tower/q701.jpg', buildingUrl: '../buildings/q-tower.html?plan=q701' },
+    'q-tower-q737': { building: 'Q Tower', suite: 'Q737', type: '2 Bedroom', size: '737 sq ft', exposure: 'Suite 517 · Level 5 · North · 89 sq ft balcony', floors: '', price: '$847,900', promo: null, savings: null, img: '../buildings/images/plans/q-tower/q737.jpg', buildingUrl: '../buildings/q-tower.html?plan=q737' },
+    'q-tower-q756': { building: 'Q Tower', suite: 'Q756', type: '2 Bedroom', size: '756 sq ft', exposure: 'Suite 502 · Level 5 · South · 69 sq ft balcony', floors: '', price: '$925,900', promo: null, savings: null, img: '../buildings/images/plans/q-tower/q756.jpg', buildingUrl: '../buildings/q-tower.html?plan=q756' },
     'well-2305': { building: 'The Well', series: 'Classic Series', suite: 'Suite 2305', type: '3 Bedroom', size: '1,260 sq ft', floors: '23rd', view: 'NW', exposure: '95 sq ft', baths: '2', maint: '$1,273 / mo', tax: '$1,065 / yr', price: '$1,695,000', img: 'images/suite-2305.webp', buildingLink: '../buildings/the-well.html' },
     'well-gph9': { building: 'The Well', series: 'Classic Series', suite: 'Suite GPH9', type: '3 Bedroom', size: '1,313 sq ft', floors: 'GPH Only', view: '—', exposure: 'Yes', baths: '3', maint: '$1,628 / mo', tax: '$1,037 / yr', price: '$1,650,000', img: 'images/the well gph9.webp', buildingLink: '../buildings/the-well.html' },
     'well-610':  { building: 'The Well', series: 'Signature Series', suite: 'Suite 610', type: '2 Bedroom', size: '1,515 sq ft', floors: '6th Only', view: 'NW', exposure: '60 sq ft', baths: '2.5', maint: '$1,773 / mo', tax: '$1,367 / yr', price: '$2,175,000', img: 'images/signature 6th .webp', buildingLink: '../buildings/the-well.html' },
@@ -942,21 +1165,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
     'cch-6301':    { building: 'Concord Canada House', series: 'East Tower', suite: 'Plan O1', type: '3 Bedroom', size: '1,038 sq ft', floors: '61\u201368', view: 'Dual exposure', exposure: '88 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: 'Contact for pricing', img: 'images/6301.jpg', buildingLink: '../buildings/concord-canada-house.html' },
     'cch-7805':    { building: 'Concord Canada House', series: 'West Tower Upper', suite: 'Suite 7805', type: '3 Bedroom', size: '1,198 sq ft', floors: '67\u201379', view: 'East', exposure: '277 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$1,549,900', img: 'images/7805.jpg', buildingLink: '../buildings/concord-canada-house.html' },
     'cch-loft5703':{ building: 'Concord Canada House', series: 'East Tower \u2014 Sky Loft', suite: 'Sky 5903 / Loft 5703', type: '3 Bedroom + Family (2-Storey)', size: '1,500 sq ft', floors: '57\u201360', view: '\u2014', exposure: '236 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: 'Contact for pricing', img: 'images/Loft 5703.jpg', buildingLink: '../buildings/concord-canada-house.html' },
-    'sp-s1': { building: '101 Spadina', series: '\u2014', suite: 'Suite D592', type: '2 Bedroom', size: '592 sq ft', floors: '\u2014', view: '\u2014', exposure: '\u2014', baths: '1', maint: '\u2014', tax: '\u2014', price: '$775,000', rebate: '$697,500', img: 'images/spadina-std-d592.jpg', buildingLink: '../buildings/101-spadina.html' },
-    'sp-s2': { building: '101 Spadina', series: '\u2014', suite: 'Suite D753', type: '2 Bedroom', size: '753 sq ft', floors: '\u2014', view: '\u2014', exposure: '\u2014', baths: '2', maint: '\u2014', tax: '\u2014', price: '$995,000', rebate: '$895,500', img: 'images/spadina-std-d753.jpg', buildingLink: '../buildings/101-spadina.html' },
-    'sp-s3': { building: '101 Spadina', series: '\u2014', suite: 'Suite D762', type: '2 Bedroom', size: '762 sq ft', floors: '\u2014', view: '\u2014', exposure: '\u2014', baths: '2', maint: '\u2014', tax: '\u2014', price: '$1,359,000', rebate: '$1,223,100', img: 'images/spadina-std-d762.jpg', buildingLink: '../buildings/101-spadina.html' },
-    'sp-s4': { building: '101 Spadina', series: '\u2014', suite: 'Suite D816', type: '2 Bedroom', size: '816 sq ft', floors: '\u2014', view: '\u2014', exposure: '\u2014', baths: '2', maint: '\u2014', tax: '\u2014', price: '$1,045,000', rebate: '$940,500', img: 'images/spadina-std-d816.jpg', buildingLink: '../buildings/101-spadina.html' },
-    'sp-s5': { building: '101 Spadina', series: '\u2014', suite: 'Suite D830', type: '2 Bedroom', size: '832 sq ft', floors: '\u2014', view: '\u2014', exposure: '\u2014', baths: '2', maint: '\u2014', tax: '\u2014', price: '$1,130,000', rebate: '$1,017,000', img: 'images/spadina-std-d830.jpg', buildingLink: '../buildings/101-spadina.html' },
-    'sp-1':  { building: '101 Spadina', series: '\u2014', suite: 'Suite D928', type: '2 Bedroom', size: '928 sq ft', floors: '\u2014', view: '\u2014', exposure: '\u2014', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$1,856,000 \u2013 $2,320,000', img: 'images/spadina-fp-1.jpg', buildingLink: '../buildings/101-spadina.html' },
-    'sp-2':  { building: '101 Spadina', series: '\u2014', suite: 'Suite D993', type: '2 Bedroom', size: '993 sq ft', floors: '\u2014', view: '\u2014', exposure: '\u2014', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$1,986,000 \u2013 $2,482,500', img: 'images/spadina-fp-2.jpg', buildingLink: '../buildings/101-spadina.html' },
-    'sp-3':  { building: '101 Spadina', series: '\u2014', suite: 'Suite D1396', type: '2 Bedroom', size: '1,396 sq ft', floors: '\u2014', view: '\u2014', exposure: '\u2014', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$2,792,000 \u2013 $3,490,000', img: 'images/spadina-fp-3.jpg', buildingLink: '../buildings/101-spadina.html' },
-    'sp-4':  { building: '101 Spadina', series: '\u2014', suite: 'Suite D2322', type: '2 Bedroom', size: '2,322 sq ft', floors: '\u2014', view: '\u2014', exposure: '\u2014', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$4,644,000 \u2013 $5,805,000', img: 'images/spadina-fp-4.jpg', buildingLink: '../buildings/101-spadina.html' },
-    'sp-5':  { building: '101 Spadina', series: '\u2014', suite: 'Suite D2448', type: '2 Bedroom', size: '2,448 sq ft', floors: '\u2014', view: '\u2014', exposure: '\u2014', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$4,896,000 \u2013 $6,120,000', img: 'images/spadina-fp-5.jpg', buildingLink: '../buildings/101-spadina.html' },
-    'sp-6':  { building: '101 Spadina', series: '\u2014', suite: 'Suite E1100', type: '3 Bedroom', size: '1,100 sq ft', floors: '\u2014', view: '\u2014', exposure: '\u2014', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$2,200,000 \u2013 $2,750,000', img: 'images/spadina-fp-6.jpg', buildingLink: '../buildings/101-spadina.html' },
-    'sp-7':  { building: '101 Spadina', series: '\u2014', suite: 'Suite E1169', type: '3 Bedroom', size: '1,169 sq ft', floors: '\u2014', view: '\u2014', exposure: '\u2014', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$2,338,000 \u2013 $2,922,500', img: 'images/spadina-fp-7.jpg', buildingLink: '../buildings/101-spadina.html' },
-    'sp-8':  { building: '101 Spadina', series: '\u2014', suite: 'Suite E1446', type: '3 Bedroom', size: '1,446 sq ft', floors: '\u2014', view: '\u2014', exposure: '\u2014', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$2,892,000 \u2013 $3,615,000', img: 'images/spadina-fp-8.jpg', buildingLink: '../buildings/101-spadina.html' },
-    'sp-9':  { building: '101 Spadina', series: '\u2014', suite: 'Suite E1465', type: '3 Bedroom', size: '1,465 sq ft', floors: '\u2014', view: '\u2014', exposure: '\u2014', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$2,930,000 \u2013 $3,662,500', img: 'images/spadina-fp-9.jpg', buildingLink: '../buildings/101-spadina.html' },
-    'sp-10': { building: '101 Spadina', series: '\u2014', suite: 'Suite E1466', type: '3 Bedroom', size: '1,466 sq ft', floors: '\u2014', view: '\u2014', exposure: '\u2014', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$2,932,000 \u2013 $3,665,000', img: 'images/spadina-fp-10.jpg', buildingLink: '../buildings/101-spadina.html' },
     'kt-w1': { building: 'King Toronto', series: 'West Mountain', suite: 'Home 1005 W', type: '3 Bed + Atelier 2 Bath', size: '1,973 sq ft', floors: '\u2014', view: 'NW', exposure: '\u2014', baths: '2', maint: '\u2014', tax: '\u2014', price: '$4,183,990', img: 'images/king-fp-west-7.jpg', buildingLink: '../buildings/king-toronto.html' },
     'kt-w2': { building: 'King Toronto', series: 'West Mountain', suite: 'Home 1105 W', type: '3 Bed 2 Bath', size: '1,796 sq ft', floors: '\u2014', view: '\u2014', exposure: '\u2014', baths: '2', maint: '\u2014', tax: '\u2014', price: '$3,436,990', img: 'images/king-fp-west-8.jpg', buildingLink: '../buildings/king-toronto.html' },
 

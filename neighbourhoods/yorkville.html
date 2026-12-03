@@ -119,7 +119,23 @@
       .page-stats { gap: 1.5rem; flex-wrap: wrap; }
     }
       @media(max-width:768px){.nav-logo{display:none!important;}nav a[href*="stats"]{display:none!important;}.nav-link:not([href*="saved"]){display:none!important;}}
-</style>
+
+    /* compact-top: the floor plans start near the top of the screen */
+    .page-header { padding: 1.5rem 3rem 1.25rem; display: grid; grid-template-columns: 1fr auto; column-gap: 3rem; align-items: end; }
+    .page-header > *:not(.page-stats) { grid-column: 1; }
+    .page-header .page-eyebrow { margin-bottom: 0.4rem; }
+    .page-header .page-title { font-size: clamp(1.9rem, 3vw, 2.6rem); margin-bottom: 0.4rem; }
+    .page-header .page-desc { font-size: 0.88rem; line-height: 1.55; max-width: 640px; }
+    .page-header .page-stats { grid-column: 2; grid-row: 1 / span 4; margin-top: 0; gap: 2rem; }
+    .sqft-section { padding-top: 1.5rem; }
+    .sqft-header { margin-bottom: 1rem; padding-bottom: 0.75rem; }
+    @media (max-width: 900px) {
+      .page-header { grid-template-columns: 1fr; padding: 1.25rem 1.25rem 1rem; }
+      .page-header .page-stats { grid-column: 1; grid-row: auto; margin-top: 0.9rem; gap: 1.5rem; }
+      .sqft-section { padding-top: 1.25rem; }
+    }
+    /* end compact-top */
+  </style>
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -140,7 +156,7 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 </head>
 <body>
 <nav>
-  <a href="../index.html" class="nav-logo">CondosAround<span style="color:#002244;"></span>com</a>
+  <a href="../index.html" class="nav-logo">Condos<em>Around</em></a>
   <a href="../index.html" class="nav-back">← All neighbourhoods</a>
   <a href="../about.html" style="font-size:0.68rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--text-muted); text-decoration:none;" onmouseover="this.style.color='#002244'" onmouseout="this.style.color='var(--text-muted)'">About</a>
   <a href="../pages/stats.html" style="font-size:0.68rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--text-muted); text-decoration:none;" onmouseover="this.style.color='#002244'" onmouseout="this.style.color='var(--text-muted)'">Stats</a>
@@ -153,7 +169,7 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
   <p class="page-desc">Toronto's most prestigious neighbourhood — home to world-class dining, luxury boutiques, and some of the city's finest residences. Every floor plan here is hand-curated.</p>
   <div class="page-stats">
     <div class="stat-item"><div class="stat-val">2</div><div class="stat-lbl">Buildings listed</div></div>
-    <div class="stat-item"><div class="stat-val">10</div><div class="stat-lbl">Floor plans</div></div>
+    <div class="stat-item"><div class="stat-val">20</div><div class="stat-lbl">Floor plans</div></div>
     <div class="stat-item"><div class="stat-val">$930K+</div><div class="stat-lbl">Starting from</div></div>
   </div>
 </div>
@@ -161,7 +177,7 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 <div class="sqft-section">
   <div class="sqft-header">
     <div class="sqft-title">Floor <em>Plans</em></div>
-    <div class="sqft-count">24 floor plans</div>
+    <div class="sqft-count">20 floor plans</div>
   </div>
 
   <div class="filter-row">
@@ -194,53 +210,179 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 
   <div class="fp-grid" id="fp-grid">
 
-    
-    
-    <div class="fp-card" data-sqft="2749" data-closing="2028" data-price="6799900" id="bedford-2749" onclick="openModal('bedford-2749')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/the-bedford/suite-2749-600.avif 600w, images/the-bedford/suite-2749-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/the-bedford/suite-2749-600.webp 600w, images/the-bedford/suite-2749-1200.webp 1200w"><img src="images/the-bedford/suite-2749.png" alt="Suite 2749 Floor Plan" loading="lazy" decoding="async"></picture></div>
+    <div class="fp-card" data-closing="2028" data-sqft="1295" data-price="2849900" id="the-bedford-1295" onclick="openModal('the-bedford-1295')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/1295-480.avif 480w, ../buildings/images/plans/the-bedford/1295-800.avif 800w, ../buildings/images/plans/the-bedford/1295-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/1295-480.webp 480w, ../buildings/images/plans/the-bedford/1295-800.webp 800w, ../buildings/images/plans/the-bedford/1295-1280.webp 1280w"><img src="../buildings/images/plans/the-bedford/1295.jpg" alt="The Bedford 1,295 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">The Bedford</div>
-        <div class="fp-suite">Suite 2749 · Floor 5</div>
-        <div class="fp-type">3 Bedroom</div>
-        <div class="fp-exposure">SW exposure · Balcony 214 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">2,749 sq ft</span><span class="fp-price">$6,799,900</span></div>
-      </div>
-    </div>
-
-    
-    
-    
-    
-    <div class="fp-card" data-sqft="1607" data-closing="2028" data-price="3449900" id="bedford-1607" onclick="openModal('bedford-1607')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/the-bedford/suite-1607-600.avif 600w, images/the-bedford/suite-1607-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/the-bedford/suite-1607-600.webp 600w, images/the-bedford/suite-1607-1200.webp 1200w"><img src="images/the-bedford/suite-1607.png" alt="Suite 1607 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">The Bedford</div>
-        <div class="fp-suite">Suite 1607 · Floor 9</div>
+        <div class="fp-suite">1,295 sq ft · Floor 8</div>
         <div class="fp-type">2 Bedroom</div>
-        <div class="fp-exposure">NE exposure · Balcony 70 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">1,607 sq ft</span><span class="fp-price">$3,449,900</span></div>
+        <div class="fp-exposure">North · 283 sq ft terrace</div>
+        <div class="fp-meta"><span class="fp-sqft">1,295 sq ft</span><span class="fp-price">$2,849,900</span></div>
       </div>
     </div>
 
-    <div class="fp-card" data-sqft="1605" data-closing="2028" data-price="3059900" id="bedford-1605" onclick="openModal('bedford-1605')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/the-bedford/suite-1605-600.avif 600w, images/the-bedford/suite-1605-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/the-bedford/suite-1605-600.webp 600w, images/the-bedford/suite-1605-1200.webp 1200w"><img src="images/the-bedford/suite-1605.png" alt="Suite 1605 Floor Plan" loading="lazy" decoding="async"></picture></div>
+    <div class="fp-card" data-closing="2028" data-sqft="1333" data-price="2499900" id="the-bedford-1333" onclick="openModal('the-bedford-1333')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/1333-480.avif 480w, ../buildings/images/plans/the-bedford/1333-800.avif 800w, ../buildings/images/plans/the-bedford/1333-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/1333-480.webp 480w, ../buildings/images/plans/the-bedford/1333-800.webp 800w, ../buildings/images/plans/the-bedford/1333-1280.webp 1280w"><img src="../buildings/images/plans/the-bedford/1333.jpg" alt="The Bedford 1,333 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">The Bedford</div>
-        <div class="fp-suite">Suite 1605 · Floor 5</div>
+        <div class="fp-suite">1,333 sq ft · Floors 3–4</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">North · 134 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">1,333 sq ft</span><span class="fp-price">$2,499,900</span></div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2028" data-sqft="1535" data-price="2869900" id="the-bedford-1535" onclick="openModal('the-bedford-1535')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/1535-480.avif 480w, ../buildings/images/plans/the-bedford/1535-800.avif 800w, ../buildings/images/plans/the-bedford/1535-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/1535-480.webp 480w, ../buildings/images/plans/the-bedford/1535-800.webp 800w, ../buildings/images/plans/the-bedford/1535-1280.webp 1280w"><img src="../buildings/images/plans/the-bedford/1535.jpg" alt="The Bedford 1,535 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">The Bedford</div>
+        <div class="fp-suite">1,535 sq ft · Floor 5</div>
         <div class="fp-type">2 Bedroom + Den</div>
-        <div class="fp-exposure">NE exposure · Balcony 146 sq ft</div>
+        <div class="fp-exposure">North · 64 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">1,535 sq ft</span><span class="fp-price">$2,869,900</span></div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2028" data-sqft="1605" data-price="3059900" id="the-bedford-1605" onclick="openModal('the-bedford-1605')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/1605-480.avif 480w, ../buildings/images/plans/the-bedford/1605-800.avif 800w, ../buildings/images/plans/the-bedford/1605-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/1605-480.webp 480w, ../buildings/images/plans/the-bedford/1605-800.webp 800w, ../buildings/images/plans/the-bedford/1605-1280.webp 1280w"><img src="../buildings/images/plans/the-bedford/1605.jpg" alt="The Bedford 1,605 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">The Bedford</div>
+        <div class="fp-suite">1,605 sq ft · Floor 5</div>
+        <div class="fp-type">2 Bedroom + Den</div>
+        <div class="fp-exposure">North / East · 146 sq ft balcony</div>
         <div class="fp-meta"><span class="fp-sqft">1,605 sq ft</span><span class="fp-price">$3,059,900</span></div>
       </div>
     </div>
 
-    <div class="fp-card" data-sqft="1535" data-closing="2028" data-price="2869900" id="bedford-1535" onclick="openModal('bedford-1535')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/the-bedford/suite-1535-600.avif 600w, images/the-bedford/suite-1535-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/the-bedford/suite-1535-600.webp 600w, images/the-bedford/suite-1535-1200.webp 1200w"><img src="images/the-bedford/suite-1535.png" alt="Suite 1535 Floor Plan" loading="lazy" decoding="async"></picture></div>
+    <div class="fp-card" data-closing="2028" data-sqft="1607" data-price="3449900" id="the-bedford-1607" onclick="openModal('the-bedford-1607')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/1607-480.avif 480w, ../buildings/images/plans/the-bedford/1607-800.avif 800w, ../buildings/images/plans/the-bedford/1607-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/1607-480.webp 480w, ../buildings/images/plans/the-bedford/1607-800.webp 800w, ../buildings/images/plans/the-bedford/1607-1280.webp 1280w"><img src="../buildings/images/plans/the-bedford/1607.jpg" alt="The Bedford 1,607 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">The Bedford</div>
-        <div class="fp-suite">Suite 1535 · Floor 5</div>
+        <div class="fp-suite">1,607 sq ft · Floor 9</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">North / East · 70 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">1,607 sq ft</span><span class="fp-price">$3,449,900</span></div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2028" data-sqft="1658" data-price="3124900" id="the-bedford-1658" onclick="openModal('the-bedford-1658')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/1658-480.avif 480w, ../buildings/images/plans/the-bedford/1658-800.avif 800w, ../buildings/images/plans/the-bedford/1658-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/1658-480.webp 480w, ../buildings/images/plans/the-bedford/1658-800.webp 800w, ../buildings/images/plans/the-bedford/1658-1280.webp 1280w"><img src="../buildings/images/plans/the-bedford/1658.jpg" alt="The Bedford 1,658 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">The Bedford</div>
+        <div class="fp-suite">1,658 sq ft · Floor 4</div>
         <div class="fp-type">2 Bedroom + Den</div>
-        <div class="fp-exposure">North exposure · Balcony 64 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">1,535 sq ft</span><span class="fp-price">$2,869,900</span></div>
+        <div class="fp-exposure">North · 104 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">1,658 sq ft</span><span class="fp-price">$3,124,900</span></div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2028" data-sqft="1903" data-price="4109900" id="the-bedford-1903" onclick="openModal('the-bedford-1903')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/1903-480.avif 480w, ../buildings/images/plans/the-bedford/1903-800.avif 800w, ../buildings/images/plans/the-bedford/1903-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/1903-480.webp 480w, ../buildings/images/plans/the-bedford/1903-800.webp 800w, ../buildings/images/plans/the-bedford/1903-1280.webp 1280w"><img src="../buildings/images/plans/the-bedford/1903.jpg" alt="The Bedford 1,903 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">The Bedford</div>
+        <div class="fp-suite">1,903 sq ft · Floor 4</div>
+        <div class="fp-type">2 Bedroom + Den</div>
+        <div class="fp-exposure">North / West / South · 66 sq ft terrace</div>
+        <div class="fp-meta"><span class="fp-sqft">1,903 sq ft</span><span class="fp-price">$4,109,900</span></div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2028" data-sqft="1954" data-price="4009900" id="the-bedford-1954" onclick="openModal('the-bedford-1954')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/1954-480.avif 480w, ../buildings/images/plans/the-bedford/1954-800.avif 800w, ../buildings/images/plans/the-bedford/1954-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/1954-480.webp 480w, ../buildings/images/plans/the-bedford/1954-800.webp 800w, ../buildings/images/plans/the-bedford/1954-1280.webp 1280w"><img src="../buildings/images/plans/the-bedford/1954.jpg" alt="The Bedford 1,954 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">The Bedford</div>
+        <div class="fp-suite">1,954 sq ft · Floor 3</div>
+        <div class="fp-type">2 Bedroom + Den</div>
+        <div class="fp-exposure">North / West · 66 sq ft terrace</div>
+        <div class="fp-meta"><span class="fp-sqft">1,954 sq ft</span><span class="fp-price">$4,009,900</span></div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2028" data-sqft="2208" data-price="4999900" id="the-bedford-2208" onclick="openModal('the-bedford-2208')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/2208-480.avif 480w, ../buildings/images/plans/the-bedford/2208-800.avif 800w, ../buildings/images/plans/the-bedford/2208-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/2208-480.webp 480w, ../buildings/images/plans/the-bedford/2208-800.webp 800w, ../buildings/images/plans/the-bedford/2208-1280.webp 1280w"><img src="../buildings/images/plans/the-bedford/2208.jpg" alt="The Bedford 2,208 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">The Bedford</div>
+        <div class="fp-suite">2,208 sq ft · Floor 7</div>
+        <div class="fp-type">2 Bedroom + Den</div>
+        <div class="fp-exposure">North / East · 721 sq ft terrace &amp; balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">2,208 sq ft</span><span class="fp-price">$4,999,900</span></div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2028" data-sqft="2749" data-price="6799900" id="the-bedford-2749" onclick="openModal('the-bedford-2749')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/2749-480.avif 480w, ../buildings/images/plans/the-bedford/2749-800.avif 800w, ../buildings/images/plans/the-bedford/2749-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/2749-480.webp 480w, ../buildings/images/plans/the-bedford/2749-800.webp 800w, ../buildings/images/plans/the-bedford/2749-1280.webp 1280w"><img src="../buildings/images/plans/the-bedford/2749.jpg" alt="The Bedford 2,749 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">The Bedford</div>
+        <div class="fp-suite">2,749 sq ft · Floor 5</div>
+        <div class="fp-type">3 Bedroom</div>
+        <div class="fp-exposure">South / West · 214 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">2,749 sq ft</span><span class="fp-price">$6,799,900</span></div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2028" data-sqft="2868" data-price="" id="the-bedford-2868" onclick="openModal('the-bedford-2868')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/2868-480.avif 480w, ../buildings/images/plans/the-bedford/2868-800.avif 800w, ../buildings/images/plans/the-bedford/2868-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/2868-480.webp 480w, ../buildings/images/plans/the-bedford/2868-800.webp 800w, ../buildings/images/plans/the-bedford/2868-1280.webp 1280w"><img src="../buildings/images/plans/the-bedford/2868.jpg" alt="The Bedford 2,868 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">The Bedford</div>
+        <div class="fp-suite">2,868 sq ft · Floor 5</div>
+        <div class="fp-type">3 Bedroom</div>
+        <div class="fp-exposure">North · 198 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">2,868 sq ft</span><span class="fp-price">Price on request</span></div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2028" data-sqft="2890" data-price="6524900" id="the-bedford-2890" onclick="openModal('the-bedford-2890')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/2890-480.avif 480w, ../buildings/images/plans/the-bedford/2890-800.avif 800w, ../buildings/images/plans/the-bedford/2890-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/2890-480.webp 480w, ../buildings/images/plans/the-bedford/2890-800.webp 800w, ../buildings/images/plans/the-bedford/2890-1280.webp 1280w"><img src="../buildings/images/plans/the-bedford/2890.jpg" alt="The Bedford 2,890 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">The Bedford</div>
+        <div class="fp-suite">2,890 sq ft · Floor 4</div>
+        <div class="fp-type">3 Bedroom + Den</div>
+        <div class="fp-exposure">South · 214 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">2,890 sq ft</span><span class="fp-price">$6,524,900</span></div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2028" data-sqft="3679" data-price="23999900" id="the-bedford-3679" onclick="openModal('the-bedford-3679')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/3679-480.avif 480w, ../buildings/images/plans/the-bedford/3679-800.avif 800w, ../buildings/images/plans/the-bedford/3679-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/3679-480.webp 480w, ../buildings/images/plans/the-bedford/3679-800.webp 800w, ../buildings/images/plans/the-bedford/3679-1280.webp 1280w"><img src="../buildings/images/plans/the-bedford/3679.jpg" alt="The Bedford 3,679 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">The Bedford</div>
+        <div class="fp-suite">3,679 sq ft · Floors 13 &amp; 14 (two levels)</div>
+        <div class="fp-type">3 Bedroom + Den</div>
+        <div class="fp-exposure">North / West / South · 925 sq ft terraces</div>
+        <div class="fp-meta"><span class="fp-sqft">3,679 sq ft</span><span class="fp-price">$23,999,900</span></div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2028" data-sqft="4563" data-price="" id="the-bedford-4563" onclick="openModal('the-bedford-4563')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/4563-480.avif 480w, ../buildings/images/plans/the-bedford/4563-800.avif 800w, ../buildings/images/plans/the-bedford/4563-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/4563-480.webp 480w, ../buildings/images/plans/the-bedford/4563-800.webp 800w, ../buildings/images/plans/the-bedford/4563-1280.webp 1280w"><img src="../buildings/images/plans/the-bedford/4563.jpg" alt="The Bedford 4,563 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">The Bedford</div>
+        <div class="fp-suite">4,563 sq ft · Floor 5</div>
+        <div class="fp-type">3 Bedroom</div>
+        <div class="fp-exposure">North / East / South · 361 sq ft balcony &amp; terrace</div>
+        <div class="fp-meta"><span class="fp-sqft">4,563 sq ft</span><span class="fp-price">Price on request</span></div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2028" data-sqft="5633" data-price="" id="the-bedford-5633" onclick="openModal('the-bedford-5633')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/5633-480.avif 480w, ../buildings/images/plans/the-bedford/5633-800.avif 800w, ../buildings/images/plans/the-bedford/5633-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/5633-480.webp 480w, ../buildings/images/plans/the-bedford/5633-800.webp 800w, ../buildings/images/plans/the-bedford/5633-1280.webp 1280w"><img src="../buildings/images/plans/the-bedford/5633.jpg" alt="The Bedford 5,633 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">The Bedford</div>
+        <div class="fp-suite">5,633 sq ft · Floor 5</div>
+        <div class="fp-type">3 Bedroom</div>
+        <div class="fp-exposure">South / West · 420 sq ft terraces</div>
+        <div class="fp-meta"><span class="fp-sqft">5,633 sq ft</span><span class="fp-price">Price on request</span></div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2028" data-sqft="7783" data-price="" id="the-bedford-ph-7783" onclick="openModal('the-bedford-ph-7783')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/ph-7783-480.avif 480w, ../buildings/images/plans/the-bedford/ph-7783-800.avif 800w, ../buildings/images/plans/the-bedford/ph-7783-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/the-bedford/ph-7783-480.webp 480w, ../buildings/images/plans/the-bedford/ph-7783-800.webp 800w, ../buildings/images/plans/the-bedford/ph-7783-1280.webp 1280w"><img src="../buildings/images/plans/the-bedford/ph-7783.jpg" alt="The Bedford Penthouse · 7,783 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">The Bedford</div>
+        <div class="fp-suite">Penthouse · 7,783 sq ft · Floors 13 &amp; 14 (main floor + mezzanine)</div>
+        <div class="fp-type">4 Bedroom</div>
+        <div class="fp-exposure">all four views · 1,876 sq ft terraces</div>
+        <div class="fp-meta"><span class="fp-sqft">7,783 sq ft</span><span class="fp-price">Price on request</span></div>
       </div>
     </div>
 
@@ -255,36 +397,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
       </div>
     </div>
 
-    
-    
-    
-    
-    
-    <div class="fp-card" data-sqft="1333" data-closing="2028" data-price="2499900" id="bedford-1333" onclick="openModal('bedford-1333')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/the-bedford/suite-1333-600.avif 600w, images/the-bedford/suite-1333-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/the-bedford/suite-1333-600.webp 600w, images/the-bedford/suite-1333-1200.webp 1200w"><img src="images/the-bedford/suite-1333.png" alt="Suite 1333 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">The Bedford</div>
-        <div class="fp-suite">Suite 1333 · Floors 3–4</div>
-        <div class="fp-type">2 Bedroom</div>
-        <div class="fp-exposure">North exposure · Balcony 134 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">1,333 sq ft</span><span class="fp-price">$2,499,900 – $2,529,900</span></div>
-      </div>
-    </div>
-
-    
-    <div class="fp-card" data-sqft="1295" data-closing="2028" data-price="2849900" id="bedford-1295t" onclick="openModal('bedford-1295t')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/the-bedford/suite-1295t-600.avif 600w, images/the-bedford/suite-1295t-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/the-bedford/suite-1295t-600.webp 600w, images/the-bedford/suite-1295t-1200.webp 1200w"><img src="images/the-bedford/suite-1295t.png" alt="Suite 1295T Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">The Bedford</div>
-        <div class="fp-suite">Suite 1295T · Floor 8</div>
-        <div class="fp-type">2 Bedroom</div>
-        <div class="fp-exposure">North exposure · Terrace 283 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">1,295 sq ft</span><span class="fp-price">$2,849,900</span></div>
-      </div>
-    </div>
-
-    
-    
     <div class="fp-card" data-sqft="987" data-closing="2026" data-price="1174530" onclick="openModal('yv42b')">
       <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/yorkville-42b-600.avif 600w, images/yorkville-42b-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/yorkville-42b-600.webp 600w, images/yorkville-42b-1200.webp 1200w"><img src="images/yorkville-42b.png" alt="Yorkville 42B" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
@@ -367,30 +479,26 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 
 <script>
   const plans = {
-    '6-7jn':     { building: '50 Scollard', suite: 'Suite 6-7 JN',        type: '1 Bed + Den / 2 Bedroom', size: '1,209 sq ft', exposure: 'West balcony',           floors: '6–7',          price: '$3,341,900',              promo: null, savings: null, img: 'images/50-scollard-fp-1.jpg',     buildingUrl: '../buildings/50-scollard.html' },
-    '20-22bn':   { building: '50 Scollard', suite: 'Suite 20-22 BN',       type: '1 Bedroom + Den',         size: '1,293 sq ft', exposure: 'West balcony',           floors: '20–22',        price: '$3,675,900',              promo: null, savings: null, img: 'images/50-scollard-fp-2.jpg',   buildingUrl: '../buildings/50-scollard.html' },
-    '6hn':       { building: '50 Scollard', suite: 'Suite 6HN',            type: '1 Bedroom + Den',         size: '1,393 sq ft', exposure: 'West balcony',           floors: '6',            price: '$3,659,900',              promo: null, savings: null, img: 'images/50-scollard-fp-3.jpg',        buildingUrl: '../buildings/50-scollard.html' },
-    '13-17fn':   { building: '50 Scollard', suite: 'Suite 13-14 & 17 FN',  type: '2 Bedroom',               size: '1,306 sq ft', exposure: 'East / West',           floors: '13–14, 17',    price: '$3,501,900',              promo: null, savings: null, img: 'images/50-scollard-fp-4.jpg',   buildingUrl: '../buildings/50-scollard.html' },
-    '5an':       { building: '50 Scollard', suite: 'Suite 5AN',            type: '2 Bedroom',               size: '1,793 sq ft', exposure: 'East / West',           floors: '5',            price: '$4,549,900',              promo: null, savings: null, img: 'images/50-scollard-fp-5.jpg',        buildingUrl: '../buildings/50-scollard.html' },
-    '7hn':       { building: '50 Scollard', suite: 'Suite 7HN',            type: '2 Bedroom',               size: '1,393 sq ft', exposure: 'West balcony',           floors: '7',            price: '$3,709,900',              promo: null, savings: null, img: 'images/50-scollard-fp-6.jpg',        buildingUrl: '../buildings/50-scollard.html' },
-    '6-8in':     { building: '50 Scollard', suite: 'Suite 6-8 IN',         type: '2 Bedroom + Den',         size: '1,425 sq ft', exposure: 'East / West',           floors: '6–8',          price: '$3,763,900',              promo: null, savings: null, img: 'images/50-scollard-fp-9.jpg',      buildingUrl: '../buildings/50-scollard.html' },
-    '40an':      { building: '50 Scollard', suite: 'Suite 40AN (Duplex)',   type: '3 Bedroom',               size: '1,453 sq ft', exposure: 'East / West',           floors: '40–41',        price: '$4,796,900',              promo: null, savings: null, img: 'images/50-scollard-fp-8.jpg',       buildingUrl: '../buildings/50-scollard.html' },
-    '23-25an':   { building: '50 Scollard', suite: 'Suite 23-25 AN',       type: '3 Bedroom',               size: '2,166 sq ft', exposure: 'East / West',           floors: '23–25',        price: '$5,620,900',              promo: null, savings: null, img: 'images/50-scollard-fp-10.jpg',    buildingUrl: '../buildings/50-scollard.html' },
-    '23-25an-b': { building: '50 Scollard', suite: 'Suite 28N (Penthouse)', type: '3 Bedroom',               size: '5,190 sq ft', exposure: 'East / West',           floors: '28',           price: '$18,318,900',             promo: null, savings: null, img: 'images/50-scollard/suite-23-25an-b.jpg',  buildingUrl: '../buildings/50-scollard.html' },
-    '35n':       { building: '50 Scollard', suite: 'Suite 35N',            type: '3 Bedroom',               size: '3,810 sq ft', exposure: 'East / West',           floors: '35',           price: '$12,295,900',             promo: null, savings: null, img: 'images/50-scollard-fp-13.jpg',            buildingUrl: '../buildings/50-scollard.html' },
-    '21bn-as':   { building: '50 Scollard', suite: 'Suite 21BN+AS',        type: '3 Bedroom',               size: '2,649 sq ft', exposure: 'West',                  floors: '21–22',        price: '$7,089,900',              promo: null, savings: null, img: 'images/50-scollard-fp-11.jpg',            buildingUrl: '../buildings/50-scollard.html' },
-    '14bf':      { building: '50 Scollard', suite: 'Suite 14BF',           type: '2 Bedroom',               size: '1,393 sq ft', exposure: 'East / West',           floors: '14',           price: '$6,995,900',              promo: null, savings: null, img: 'images/50-scollard-fp-12.jpg',            buildingUrl: '../buildings/50-scollard.html' },
-    '36ds':      { building: '50 Scollard', suite: 'Suite 36 DS',           type: '2 Bedroom + Den',         size: '2,414 sq ft', exposure: 'East / West',           floors: '36',           price: '$7,951,900',              promo: null, savings: null, img: 'images/50-scollard-fp-7.jpg',             buildingUrl: '../buildings/50-scollard.html' },
+    'the-bedford-1295': { building: 'The Bedford', suite: '1,295 sq ft', type: '2 Bedroom', size: '1,295 sq ft', exposure: 'North · 283 sq ft terrace', floors: 'Floor 8', price: '$2,849,900', promo: null, savings: null, img: '../buildings/images/plans/the-bedford/1295.jpg', buildingUrl: '../buildings/the-bedford.html?plan=1295' },
+    'the-bedford-1333': { building: 'The Bedford', suite: '1,333 sq ft', type: '2 Bedroom', size: '1,333 sq ft', exposure: 'North · 134 sq ft balcony', floors: 'Floors 3–4', price: '$2,499,900', promo: null, savings: null, img: '../buildings/images/plans/the-bedford/1333.jpg', buildingUrl: '../buildings/the-bedford.html?plan=1333' },
+    'the-bedford-1535': { building: 'The Bedford', suite: '1,535 sq ft', type: '2 Bedroom + Den', size: '1,535 sq ft', exposure: 'North · 64 sq ft balcony', floors: 'Floor 5', price: '$2,869,900', promo: null, savings: null, img: '../buildings/images/plans/the-bedford/1535.jpg', buildingUrl: '../buildings/the-bedford.html?plan=1535' },
+    'the-bedford-1605': { building: 'The Bedford', suite: '1,605 sq ft', type: '2 Bedroom + Den', size: '1,605 sq ft', exposure: 'North / East · 146 sq ft balcony', floors: 'Floor 5', price: '$3,059,900', promo: null, savings: null, img: '../buildings/images/plans/the-bedford/1605.jpg', buildingUrl: '../buildings/the-bedford.html?plan=1605' },
+    'the-bedford-1607': { building: 'The Bedford', suite: '1,607 sq ft', type: '2 Bedroom', size: '1,607 sq ft', exposure: 'North / East · 70 sq ft balcony', floors: 'Floor 9', price: '$3,449,900', promo: null, savings: null, img: '../buildings/images/plans/the-bedford/1607.jpg', buildingUrl: '../buildings/the-bedford.html?plan=1607' },
+    'the-bedford-1658': { building: 'The Bedford', suite: '1,658 sq ft', type: '2 Bedroom + Den', size: '1,658 sq ft', exposure: 'North · 104 sq ft balcony', floors: 'Floor 4', price: '$3,124,900', promo: null, savings: null, img: '../buildings/images/plans/the-bedford/1658.jpg', buildingUrl: '../buildings/the-bedford.html?plan=1658' },
+    'the-bedford-1903': { building: 'The Bedford', suite: '1,903 sq ft', type: '2 Bedroom + Den', size: '1,903 sq ft', exposure: 'North / West / South · 66 sq ft terrace', floors: 'Floor 4', price: '$4,109,900', promo: null, savings: null, img: '../buildings/images/plans/the-bedford/1903.jpg', buildingUrl: '../buildings/the-bedford.html?plan=1903' },
+    'the-bedford-1954': { building: 'The Bedford', suite: '1,954 sq ft', type: '2 Bedroom + Den', size: '1,954 sq ft', exposure: 'North / West · 66 sq ft terrace', floors: 'Floor 3', price: '$4,009,900', promo: null, savings: null, img: '../buildings/images/plans/the-bedford/1954.jpg', buildingUrl: '../buildings/the-bedford.html?plan=1954' },
+    'the-bedford-2208': { building: 'The Bedford', suite: '2,208 sq ft', type: '2 Bedroom + Den', size: '2,208 sq ft', exposure: 'North / East · 721 sq ft terrace & balcony', floors: 'Floor 7', price: '$4,999,900', promo: null, savings: null, img: '../buildings/images/plans/the-bedford/2208.jpg', buildingUrl: '../buildings/the-bedford.html?plan=2208' },
+    'the-bedford-2749': { building: 'The Bedford', suite: '2,749 sq ft', type: '3 Bedroom', size: '2,749 sq ft', exposure: 'South / West · 214 sq ft balcony', floors: 'Floor 5', price: '$6,799,900', promo: null, savings: null, img: '../buildings/images/plans/the-bedford/2749.jpg', buildingUrl: '../buildings/the-bedford.html?plan=2749' },
+    'the-bedford-2868': { building: 'The Bedford', suite: '2,868 sq ft', type: '3 Bedroom', size: '2,868 sq ft', exposure: 'North · 198 sq ft balcony', floors: 'Floor 5', price: 'Price on request', promo: null, savings: null, img: '../buildings/images/plans/the-bedford/2868.jpg', buildingUrl: '../buildings/the-bedford.html?plan=2868' },
+    'the-bedford-2890': { building: 'The Bedford', suite: '2,890 sq ft', type: '3 Bedroom + Den', size: '2,890 sq ft', exposure: 'South · 214 sq ft balcony', floors: 'Floor 4', price: '$6,524,900', promo: null, savings: null, img: '../buildings/images/plans/the-bedford/2890.jpg', buildingUrl: '../buildings/the-bedford.html?plan=2890' },
+    'the-bedford-3679': { building: 'The Bedford', suite: '3,679 sq ft', type: '3 Bedroom + Den', size: '3,679 sq ft', exposure: 'North / West / South · 925 sq ft terraces', floors: 'Floors 13 & 14 (two levels)', price: '$23,999,900', promo: null, savings: null, img: '../buildings/images/plans/the-bedford/3679.jpg', buildingUrl: '../buildings/the-bedford.html?plan=3679' },
+    'the-bedford-4563': { building: 'The Bedford', suite: '4,563 sq ft', type: '3 Bedroom', size: '4,563 sq ft', exposure: 'North / East / South · 361 sq ft balcony & terrace', floors: 'Floor 5', price: 'Price on request', promo: null, savings: null, img: '../buildings/images/plans/the-bedford/4563.jpg', buildingUrl: '../buildings/the-bedford.html?plan=4563' },
+    'the-bedford-5633': { building: 'The Bedford', suite: '5,633 sq ft', type: '3 Bedroom', size: '5,633 sq ft', exposure: 'South / West · 420 sq ft terraces', floors: 'Floor 5', price: 'Price on request', promo: null, savings: null, img: '../buildings/images/plans/the-bedford/5633.jpg', buildingUrl: '../buildings/the-bedford.html?plan=5633' },
+    'the-bedford-ph-7783': { building: 'The Bedford', suite: 'Penthouse · 7,783 sq ft', type: '4 Bedroom', size: '7,783 sq ft', exposure: 'all four views · 1,876 sq ft terraces', floors: 'Floors 13 & 14 (main floor + mezzanine)', price: 'Price on request', promo: null, savings: null, img: '../buildings/images/plans/the-bedford/ph-7783.jpg', buildingUrl: '../buildings/the-bedford.html?plan=ph-7783' },
     'yv32':      { building: '11 Yorkville', suite: 'Yorkville 32',        type: '2 Bedroom',               size: '782 sq ft',   exposure: 'Balcony 68 sq ft',      floors: '31–43 (Unit 02)', price: '$1,876,800',            promo: '$930,580',   savings: 'Save $946,220',   img: 'images/yorkville-32.png',  buildingUrl: '../buildings/11-yorkville.html' },
     'yv35':      { building: '11 Yorkville', suite: 'Yorkville 35',        type: '2 Bedroom + Media',       size: '792 sq ft',   exposure: 'Balcony 68 sq ft',      floors: '38–62 (Unit 07)', price: '$1,900,800',            promo: '$942,480',   savings: 'Save $958,320',   img: 'images/yorkville-35.png',  buildingUrl: '../buildings/11-yorkville.html' },
     'yv42b':     { building: '11 Yorkville', suite: 'Yorkville 42B',       type: '3 Bedroom + Media',       size: '987 sq ft',   exposure: 'Balcony 68 sq ft',      floors: '31–39 (Unit 09)', price: '$2,368,800',            promo: '$1,174,530', savings: 'Save $1,194,270', img: 'images/yorkville-42b.png', buildingUrl: '../buildings/11-yorkville.html' },
     'yvph07':    { building: '11 Yorkville', suite: 'PH 07',               type: '3 Bed + Flex + 3 Bath',   size: '1,517 sq ft', exposure: 'Balcony 68 sq ft · W.I.C.', floors: '61–62',    price: '$3,640,800',              promo: null, savings: null, img: 'images/ph-07.png',         buildingUrl: '../buildings/11-yorkville.html' },
-    'bedford-1295t': { building: 'The Bedford', suite: 'Suite 1295T', type: '2 Bedroom',        size: '1,295 sq ft', exposure: 'Terrace 283 sq ft',  floors: '8',   price: '$2,849,900',              promo: null, savings: null, img: 'images/the-bedford/suite-1295t.png', buildingUrl: '../buildings/the-bedford.html' },
-    'bedford-1333':  { building: 'The Bedford', suite: 'Suite 1333',  type: '2 Bedroom',        size: '1,333 sq ft', exposure: 'Balcony 134 sq ft',  floors: '3–4', price: '$2,499,900 – $2,529,900', promo: null, savings: null, img: 'images/the-bedford/suite-1333.png',  buildingUrl: '../buildings/the-bedford.html' },
-    'bedford-1535':  { building: 'The Bedford', suite: 'Suite 1535',  type: '2 Bedroom + Den',  size: '1,535 sq ft', exposure: 'Balcony 64 sq ft',   floors: '5',   price: '$2,869,900',              promo: null, savings: null, img: 'images/the-bedford/suite-1535.png',  buildingUrl: '../buildings/the-bedford.html' },
-    'bedford-1605':  { building: 'The Bedford', suite: 'Suite 1605',  type: '2 Bedroom + Den',  size: '1,605 sq ft', exposure: 'Balcony 146 sq ft',  floors: '5',   price: '$3,059,900',              promo: null, savings: null, img: 'images/the-bedford/suite-1605.png',  buildingUrl: '../buildings/the-bedford.html' },
-    'bedford-1607':  { building: 'The Bedford', suite: 'Suite 1607',  type: '2 Bedroom',        size: '1,607 sq ft', exposure: 'Balcony 70 sq ft',   floors: '9',   price: '$3,449,900',              promo: null, savings: null, img: 'images/the-bedford/suite-1607.png',  buildingUrl: '../buildings/the-bedford.html' },
-    'bedford-2749':  { building: 'The Bedford', suite: 'Suite 2749',  type: '3 Bedroom',        size: '2,749 sq ft', exposure: 'Balcony 214 sq ft',  floors: '5',   price: '$6,799,900',              promo: null, savings: null, img: 'images/the-bedford/suite-2749.png',  buildingUrl: '../buildings/the-bedford.html' },
   };
 
   // Build ordered list of plan keys from visible cards

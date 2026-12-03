@@ -99,6 +99,22 @@
     .fp-meta:has(.fp-rebate) .fp-price,
     .fp-meta:has(.fp-rebate) .fp-price-promo { font-family: inherit !important; font-weight: 400 !important; font-size: 0.82rem !important; color: var(--text-mid, #4a4a46) !important; }
     /* price-emphasis:end */
+
+    /* compact-top: the floor plans start near the top of the screen */
+    .page-header { padding: 1.5rem 3rem 1.25rem; display: grid; grid-template-columns: 1fr auto; column-gap: 3rem; align-items: end; }
+    .page-header > *:not(.page-stats) { grid-column: 1; }
+    .page-header .page-eyebrow { margin-bottom: 0.4rem; }
+    .page-header .page-title { font-size: clamp(1.9rem, 3vw, 2.6rem); margin-bottom: 0.4rem; }
+    .page-header .page-desc { font-size: 0.88rem; line-height: 1.55; max-width: 640px; }
+    .page-header .page-stats { grid-column: 2; grid-row: 1 / span 4; margin-top: 0; gap: 2rem; }
+    .sqft-section { padding-top: 1.5rem; }
+    .sqft-header { margin-bottom: 1rem; padding-bottom: 0.75rem; }
+    @media (max-width: 900px) {
+      .page-header { grid-template-columns: 1fr; padding: 1.25rem 1.25rem 1rem; }
+      .page-header .page-stats { grid-column: 1; grid-row: auto; margin-top: 0.9rem; gap: 1.5rem; }
+      .sqft-section { padding-top: 1.25rem; }
+    }
+    /* end compact-top */
   </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -132,8 +148,8 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
   <p class="page-desc">Move-in ready &amp; upcoming — units under $1.8M</p>
   <div class="page-stats">
     <div class="stat-item"><div class="stat-val">7</div><div class="stat-lbl">Buildings</div></div>
-    <div class="stat-item"><div class="stat-val">214</div><div class="stat-lbl">Floor plans</div></div>
-    <div class="stat-item"><div class="stat-val">$409,500+</div><div class="stat-lbl">Starting from</div></div>
+    <div class="stat-item"><div class="stat-val">199</div><div class="stat-lbl">Floor plans</div></div>
+    <div class="stat-item"><div class="stat-val">$409K+</div><div class="stat-lbl">Starting from</div></div>
   </div>
 </div>
 
@@ -234,289 +250,339 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         <div class="fp-closing-tag">2026</div>
       </div>
     </div>
-    <div class="fp-card" data-building="South Forest Hill" data-closing="2026" data-sqft="1148" data-price="1750990">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-10-600.avif 600w, ../neighbourhoods/images/sfh-crown-10-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-10-600.webp 600w, ../neighbourhoods/images/sfh-crown-10-1200.webp 1200w"><img src="../neighbourhoods/images/sfh-crown-10.jpg" alt="Dunvegan 1148 Floor Plan" loading="lazy" decoding="async"></picture></div>
+    <div class="fp-card" data-sqft="1079" data-price="1799425" data-closing="2026" data-building="South Forest Hill">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/south-forest-hill/sfh-1-480.avif 480w, ../buildings/images/plans/south-forest-hill/sfh-1-800.avif 800w, ../buildings/images/plans/south-forest-hill/sfh-1-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/south-forest-hill/sfh-1-480.webp 480w, ../buildings/images/plans/south-forest-hill/sfh-1-800.webp 800w, ../buildings/images/plans/south-forest-hill/sfh-1-1280.webp 1280w"><img src="../buildings/images/plans/south-forest-hill/sfh-1.jpg" alt="South Forest Hill Residences Dunvegan 1079 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
-        <div class="fp-building-tag">South Forest Hill</div>
-        <div class="fp-suite">Dunvegan 1148</div>
-        <div class="fp-type">2 Bed Townhome</div>
-        <div class="fp-meta"><span class="fp-sqft">1,148 sq ft</span><span class="fp-price">$1,750,990</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Contact for HST calculation</span></span>
-        <div class="fp-closing-tag">2026</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="South Forest Hill" data-closing="2026" data-sqft="1079" data-price="1799425">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-2-600.avif 600w, ../neighbourhoods/images/sfh-crown-2-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-2-600.webp 600w, ../neighbourhoods/images/sfh-crown-2-1200.webp 1200w"><img src="../neighbourhoods/images/sfh-crown-2.jpg" alt="Dunvegan 1079 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">South Forest Hill</div>
+        <div class="fp-building-tag">South Forest Hill Residences</div>
         <div class="fp-suite">Dunvegan 1079</div>
-        <div class="fp-type">2 Bed + Den</div>
+        <div class="fp-type">2 Bedroom + Den</div>
+        <div class="fp-exposure">East tower · levels 10–12, 16 · 158 sq ft balcony</div>
         <div class="fp-meta"><span class="fp-sqft">1,079 sq ft</span><span class="fp-price">$1,799,425</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Contact for HST calculation</span></span>
         <div class="fp-closing-tag">2026</div>
       </div>
     </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="980" data-price="1230000">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8temple-980-600.avif 600w, ../neighbourhoods/images/8temple-980-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8temple-980-600.webp 600w, ../neighbourhoods/images/8temple-980-1200.webp 1200w"><img src="../neighbourhoods/images/8temple-980.jpg" alt="980 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-sqft="1148" data-price="1750990" data-closing="2026" data-building="South Forest Hill">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/south-forest-hill/sfh-2-480.avif 480w, ../buildings/images/plans/south-forest-hill/sfh-2-800.avif 800w, ../buildings/images/plans/south-forest-hill/sfh-2-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/south-forest-hill/sfh-2-480.webp 480w, ../buildings/images/plans/south-forest-hill/sfh-2-800.webp 800w, ../buildings/images/plans/south-forest-hill/sfh-2-1280.webp 1280w"><img src="../buildings/images/plans/south-forest-hill/sfh-2.jpg" alt="South Forest Hill Residences Dunvegan 1148 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
-        <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">980 sq ft Suite</div>
-        <div class="fp-type">3 Bedroom</div>
-        <div class="fp-meta"><span class="fp-sqft">980 sq ft</span><span class="fp-price">$1,230,000</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,107,000</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="912" data-price="1064900">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-21-600.avif 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-21-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-21-600.webp 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-21-1200.webp 1200w"><img src="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-21.jpg" alt="912 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">912 sq ft Suite</div>
-        <div class="fp-type">2 Bedroom + Den</div>
-        <div class="fp-meta"><span class="fp-sqft">912 sq ft</span><span class="fp-price">$1,064,900</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$958,410</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="894" data-price="1014900">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-20-600.avif 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-20-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-20-600.webp 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-20-1200.webp 1200w"><img src="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-20.jpg" alt="894 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">894 sq ft Suite</div>
-        <div class="fp-type">2 Bedroom + Den</div>
-        <div class="fp-meta"><span class="fp-sqft">894 sq ft</span><span class="fp-price">$1,014,900</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$913,410</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="890" data-price="1014900">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-19-600.avif 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-19-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-19-600.webp 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-19-1200.webp 1200w"><img src="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-19.jpg" alt="890 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">890 sq ft Suite</div>
-        <div class="fp-type">2 Bedroom + Den</div>
-        <div class="fp-meta"><span class="fp-sqft">890 sq ft</span><span class="fp-price">$1,014,900</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$913,410</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="883" data-price="1064900">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-18-600.avif 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-18-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-18-600.webp 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-18-1200.webp 1200w"><img src="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-18.jpg" alt="883 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">883 sq ft Suite</div>
-        <div class="fp-type">2 Bedroom + Den</div>
-        <div class="fp-meta"><span class="fp-sqft">883 sq ft</span><span class="fp-price">$1,064,900</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$958,410</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="858" data-price="1029900">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-17-600.avif 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-17-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-17-600.webp 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-17-1200.webp 1200w"><img src="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-17.jpg" alt="858 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">858 sq ft Suite</div>
+        <div class="fp-building-tag">South Forest Hill Residences</div>
+        <div class="fp-suite">Dunvegan 1148</div>
         <div class="fp-type">2 Bedroom</div>
-        <div class="fp-meta"><span class="fp-sqft">858 sq ft</span><span class="fp-price">$1,029,900</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$926,910</span>
-        <div class="fp-closing-tag">2029</div>
+        <div class="fp-exposure">Two-level townhome · 142 sq ft patio</div>
+        <div class="fp-meta"><span class="fp-sqft">1,148 sq ft</span><span class="fp-price">$1,750,990</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Contact for HST calculation</span></span>
+        <div class="fp-closing-tag">2026</div>
       </div>
     </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="845" data-price="1014900">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-16-600.avif 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-16-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-16-600.webp 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-16-1200.webp 1200w"><img src="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-16.jpg" alt="845 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="477" data-price="589900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/477-480.avif 480w, ../buildings/images/plans/8-temple/477-800.avif 800w, ../buildings/images/plans/8-temple/477-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/477-480.webp 480w, ../buildings/images/plans/8-temple/477-800.webp 800w, ../buildings/images/plans/8-temple/477-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/477.jpg" alt="8 Temple Plan 477 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">845 sq ft Suite</div>
-        <div class="fp-type">2 Bedroom + Den</div>
-        <div class="fp-meta"><span class="fp-sqft">845 sq ft</span><span class="fp-price">$1,014,900</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$913,410</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="842" data-price="994900">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-15-600.avif 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-15-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-15-600.webp 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-15-1200.webp 1200w"><img src="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-15.jpg" alt="842 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">842 sq ft Suite</div>
-        <div class="fp-type">2 Bedroom + Den</div>
-        <div class="fp-meta"><span class="fp-sqft">842 sq ft</span><span class="fp-price">$994,900</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$895,410</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="821" data-price="969900">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-14-600.avif 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-14-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-14-600.webp 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-14-1200.webp 1200w"><img src="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-14.jpg" alt="821 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">821 sq ft Suite</div>
-        <div class="fp-type">2 Bedroom + Den</div>
-        <div class="fp-meta"><span class="fp-sqft">821 sq ft</span><span class="fp-price">$969,900</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$872,910</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="820" data-price="974900">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-13-600.avif 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-13-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-13-600.webp 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-13-1200.webp 1200w"><img src="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-13.jpg" alt="820 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">820 sq ft Suite</div>
-        <div class="fp-type">2 Bedroom</div>
-        <div class="fp-meta"><span class="fp-sqft">820 sq ft</span><span class="fp-price">$974,900</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$877,410</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="797" data-price="964900">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-12-600.avif 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-12-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-12-600.webp 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-12-1200.webp 1200w"><img src="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-12.jpg" alt="797 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">797 sq ft Suite</div>
-        <div class="fp-type">2 Bedroom + Den</div>
-        <div class="fp-meta"><span class="fp-sqft">797 sq ft</span><span class="fp-price">$964,900</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$868,410</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="726" data-price="874900">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-11-600.avif 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-11-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-11-600.webp 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-11-1200.webp 1200w"><img src="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-11.jpg" alt="726 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">726 sq ft Suite</div>
-        <div class="fp-type">2 Bedroom</div>
-        <div class="fp-meta"><span class="fp-sqft">726 sq ft</span><span class="fp-price">$874,900</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$787,410</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="724" data-price="989000">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8temple-724-600.avif 600w, ../neighbourhoods/images/8temple-724-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8temple-724-600.webp 600w, ../neighbourhoods/images/8temple-724-1200.webp 1200w"><img src="../neighbourhoods/images/8temple-724.jpg" alt="724 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">724 sq ft Suite</div>
-        <div class="fp-type">2 Bedroom</div>
-        <div class="fp-meta"><span class="fp-sqft">724 sq ft</span><span class="fp-price">$989,000</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$890,100</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="707" data-price="839900">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-10-600.avif 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-10-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-10-600.webp 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-10-1200.webp 1200w"><img src="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-10.jpg" alt="707 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">707 sq ft Suite</div>
-        <div class="fp-type">2 Bedroom</div>
-        <div class="fp-meta"><span class="fp-sqft">707 sq ft</span><span class="fp-price">$839,900</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$755,910</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="700" data-price="1024000">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8temple-700-13f-600.avif 600w, ../neighbourhoods/images/8temple-700-13f-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8temple-700-13f-600.webp 600w, ../neighbourhoods/images/8temple-700-13f-1200.webp 1200w"><img src="../neighbourhoods/images/8temple-700-13f.jpg" alt="700 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">700 sq ft Suite</div>
-        <div class="fp-type">2 Bedroom</div>
-        <div class="fp-meta"><span class="fp-sqft">700 sq ft</span><span class="fp-price">$1,024,000</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$921,600</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="677" data-price="799900">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-9-600.avif 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-9-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-9-600.webp 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-9-1200.webp 1200w"><img src="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-9.jpg" alt="677 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">677 sq ft Suite</div>
-        <div class="fp-type">2 Bedroom</div>
-        <div class="fp-meta"><span class="fp-sqft">677 sq ft</span><span class="fp-price">$799,900</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$719,910</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="650" data-price="819900">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-8-600.avif 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-8-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-8-600.webp 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-8-1200.webp 1200w"><img src="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-8.jpg" alt="650 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">650 sq ft Suite</div>
+        <div class="fp-suite">Plan 477</div>
         <div class="fp-type">1 Bedroom + Den</div>
-        <div class="fp-meta"><span class="fp-sqft">650 sq ft</span><span class="fp-price">$819,900</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$737,910</span>
+        <div class="fp-exposure">First floor · North · 143 sq ft terrace</div>
+        <div class="fp-meta"><span class="fp-sqft">477 sq ft</span><span class="fp-price">$589,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$530,910</span>
         <div class="fp-closing-tag">2029</div>
       </div>
     </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="647" data-price="819900">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-7-600.avif 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-7-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-7-600.webp 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-7-1200.webp 1200w"><img src="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-7.jpg" alt="647 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">647 sq ft Suite</div>
-        <div class="fp-type">1 Bedroom + Den</div>
-        <div class="fp-meta"><span class="fp-sqft">647 sq ft</span><span class="fp-price">$819,900</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$737,910</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="638" data-price="804900">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-6-600.avif 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-6-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-6-600.webp 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-6-1200.webp 1200w"><img src="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-6.jpg" alt="638 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">638 sq ft Suite</div>
-        <div class="fp-type">1 Bedroom + Den</div>
-        <div class="fp-meta"><span class="fp-sqft">638 sq ft</span><span class="fp-price">$804,900</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$724,410</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="563" data-price="739900">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-5-600.avif 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-5-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-5-600.webp 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-5-1200.webp 1200w"><img src="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-5.jpg" alt="563 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">563 sq ft Suite</div>
-        <div class="fp-type">1 Bedroom + Den</div>
-        <div class="fp-meta"><span class="fp-sqft">563 sq ft</span><span class="fp-price">$739,900</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$665,910</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="527" data-price="599900">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-4-600.avif 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-4-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-4-600.webp 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-4-1200.webp 1200w"><img src="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-4.jpg" alt="527 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">527 sq ft Suite</div>
-        <div class="fp-type">1 Bedroom</div>
-        <div class="fp-meta"><span class="fp-sqft">527 sq ft</span><span class="fp-price">$599,900</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$539,910</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="506" data-price="594900">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-3-600.avif 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-3-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-3-600.webp 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-3-1200.webp 1200w"><img src="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-3.jpg" alt="506 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">506 sq ft Suite</div>
-        <div class="fp-type">1 Bedroom</div>
-        <div class="fp-meta"><span class="fp-sqft">506 sq ft</span><span class="fp-price">$594,900</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$535,410</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
+
     <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="489" data-price="589900">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-2-600.avif 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-2-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-2-600.webp 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-2-1200.webp 1200w"><img src="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-2.jpg" alt="489 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/489-480.avif 480w, ../buildings/images/plans/8-temple/489-800.avif 800w, ../buildings/images/plans/8-temple/489-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/489-480.webp 480w, ../buildings/images/plans/8-temple/489-800.webp 800w, ../buildings/images/plans/8-temple/489-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/489.jpg" alt="8 Temple Plan 489 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">489 sq ft Suite</div>
+        <div class="fp-suite">Plan 489</div>
         <div class="fp-type">1 Bedroom + Den</div>
+        <div class="fp-exposure">First floor · North · 143 sq ft terrace</div>
         <div class="fp-meta"><span class="fp-sqft">489 sq ft</span><span class="fp-price">$589,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$530,910</span>
         <div class="fp-closing-tag">2029</div>
       </div>
     </div>
-    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="477" data-price="589900">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-1-600.avif 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-1-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-1-600.webp 600w, ../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-1-1200.webp 1200w"><img src="../neighbourhoods/images/8 Temple Floor Plans 2026.pdf-1.jpg" alt="477 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="506" data-price="594900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/506-480.avif 480w, ../buildings/images/plans/8-temple/506-800.avif 800w, ../buildings/images/plans/8-temple/506-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/506-480.webp 480w, ../buildings/images/plans/8-temple/506-800.webp 800w, ../buildings/images/plans/8-temple/506-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/506.jpg" alt="8 Temple Plan 506 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">477 sq ft Suite</div>
+        <div class="fp-suite">Plan 506</div>
+        <div class="fp-type">1 Bedroom</div>
+        <div class="fp-exposure">Second floor · East · 55 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">506 sq ft</span><span class="fp-price">$594,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$535,410</span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="527" data-price="599900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/527-480.avif 480w, ../buildings/images/plans/8-temple/527-800.avif 800w, ../buildings/images/plans/8-temple/527-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/527-480.webp 480w, ../buildings/images/plans/8-temple/527-800.webp 800w, ../buildings/images/plans/8-temple/527-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/527.jpg" alt="8 Temple Plan 527 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Plan 527</div>
+        <div class="fp-type">1 Bedroom</div>
+        <div class="fp-exposure">Second floor · East · 55 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">527 sq ft</span><span class="fp-price">$599,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$539,910</span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="563" data-price="739900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/563-480.avif 480w, ../buildings/images/plans/8-temple/563-800.avif 800w, ../buildings/images/plans/8-temple/563-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/563-480.webp 480w, ../buildings/images/plans/8-temple/563-800.webp 800w, ../buildings/images/plans/8-temple/563-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/563.jpg" alt="8 Temple Plan 563 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Plan 563</div>
         <div class="fp-type">1 Bedroom + Den</div>
-        <div class="fp-meta"><span class="fp-sqft">477 sq ft</span><span class="fp-price">$589,900</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$530,910</span>
+        <div class="fp-exposure">Thirteenth floor · North · 100 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">563 sq ft</span><span class="fp-price">$739,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$665,910</span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="638" data-price="804900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/638-480.avif 480w, ../buildings/images/plans/8-temple/638-800.avif 800w, ../buildings/images/plans/8-temple/638-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/638-480.webp 480w, ../buildings/images/plans/8-temple/638-800.webp 800w, ../buildings/images/plans/8-temple/638-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/638.jpg" alt="8 Temple Plan 638 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Plan 638</div>
+        <div class="fp-type">1 Bedroom + Den</div>
+        <div class="fp-exposure">Fifth floor · North · 100 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">638 sq ft</span><span class="fp-price">$804,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$724,410</span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="647" data-price="819900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/647-480.avif 480w, ../buildings/images/plans/8-temple/647-800.avif 800w, ../buildings/images/plans/8-temple/647-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/647-480.webp 480w, ../buildings/images/plans/8-temple/647-800.webp 800w, ../buildings/images/plans/8-temple/647-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/647.jpg" alt="8 Temple Plan 647 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Plan 647</div>
+        <div class="fp-type">1 Bedroom + Den</div>
+        <div class="fp-exposure">Fifth floor · North · 100 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">647 sq ft</span><span class="fp-price">$819,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$737,910</span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="650" data-price="819900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/650-480.avif 480w, ../buildings/images/plans/8-temple/650-800.avif 800w, ../buildings/images/plans/8-temple/650-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/650-480.webp 480w, ../buildings/images/plans/8-temple/650-800.webp 800w, ../buildings/images/plans/8-temple/650-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/650.jpg" alt="8 Temple Plan 650 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Plan 650</div>
+        <div class="fp-type">1 Bedroom + Den</div>
+        <div class="fp-exposure">Fifth floor · North · 100 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">650 sq ft</span><span class="fp-price">$819,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$737,910</span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="677" data-price="799900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/677-480.avif 480w, ../buildings/images/plans/8-temple/677-800.avif 800w, ../buildings/images/plans/8-temple/677-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/677-480.webp 480w, ../buildings/images/plans/8-temple/677-800.webp 800w, ../buildings/images/plans/8-temple/677-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/677.jpg" alt="8 Temple Plan 677 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Plan 677</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">Second floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">677 sq ft</span><span class="fp-price">$799,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$719,910</span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="700" data-price="1024000">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/700-480.avif 480w, ../buildings/images/plans/8-temple/700-800.avif 800w, ../buildings/images/plans/8-temple/700-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/700-480.webp 480w, ../buildings/images/plans/8-temple/700-800.webp 800w, ../buildings/images/plans/8-temple/700-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/700.jpg" alt="8 Temple Plan 700 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Plan 700</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">Thirteenth floor · North West · 229 sq ft terrace and balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">700 sq ft</span><span class="fp-price">$1,024,000</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$921,600</span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="707" data-price="839900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/707-480.avif 480w, ../buildings/images/plans/8-temple/707-800.avif 800w, ../buildings/images/plans/8-temple/707-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/707-480.webp 480w, ../buildings/images/plans/8-temple/707-800.webp 800w, ../buildings/images/plans/8-temple/707-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/707.jpg" alt="8 Temple Plan 707 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Plan 707</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">Third floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">707 sq ft</span><span class="fp-price">$839,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$755,910</span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="724" data-price="989000">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/724-480.avif 480w, ../buildings/images/plans/8-temple/724-800.avif 800w, ../buildings/images/plans/8-temple/724-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/724-480.webp 480w, ../buildings/images/plans/8-temple/724-800.webp 800w, ../buildings/images/plans/8-temple/724-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/724.jpg" alt="8 Temple Plan 724 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Plan 724</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">Sixth to ninth floors · North West · 100 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">724 sq ft</span><span class="fp-price">$989,000</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$890,100</span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="726" data-price="874900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/726-480.avif 480w, ../buildings/images/plans/8-temple/726-800.avif 800w, ../buildings/images/plans/8-temple/726-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/726-480.webp 480w, ../buildings/images/plans/8-temple/726-800.webp 800w, ../buildings/images/plans/8-temple/726-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/726.jpg" alt="8 Temple Plan 726 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Plan 726</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">Second floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">726 sq ft</span><span class="fp-price">$874,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$787,410</span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="797" data-price="964900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/797-480.avif 480w, ../buildings/images/plans/8-temple/797-800.avif 800w, ../buildings/images/plans/8-temple/797-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/797-480.webp 480w, ../buildings/images/plans/8-temple/797-800.webp 800w, ../buildings/images/plans/8-temple/797-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/797.jpg" alt="8 Temple Plan 797 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Plan 797</div>
+        <div class="fp-type">2 Bedroom + Den</div>
+        <div class="fp-exposure">Third floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">797 sq ft</span><span class="fp-price">$964,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$868,410</span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="820" data-price="974900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/820-480.avif 480w, ../buildings/images/plans/8-temple/820-800.avif 800w, ../buildings/images/plans/8-temple/820-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/820-480.webp 480w, ../buildings/images/plans/8-temple/820-800.webp 800w, ../buildings/images/plans/8-temple/820-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/820.jpg" alt="8 Temple Plan 820 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Plan 820</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">Third floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">820 sq ft</span><span class="fp-price">$974,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$877,410</span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="821" data-price="969900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/821-480.avif 480w, ../buildings/images/plans/8-temple/821-800.avif 800w, ../buildings/images/plans/8-temple/821-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/821-480.webp 480w, ../buildings/images/plans/8-temple/821-800.webp 800w, ../buildings/images/plans/8-temple/821-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/821.jpg" alt="8 Temple Plan 821 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Plan 821</div>
+        <div class="fp-type">2 Bedroom + Den</div>
+        <div class="fp-exposure">Second floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">821 sq ft</span><span class="fp-price">$969,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$872,910</span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="842" data-price="994900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/842-480.avif 480w, ../buildings/images/plans/8-temple/842-800.avif 800w, ../buildings/images/plans/8-temple/842-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/842-480.webp 480w, ../buildings/images/plans/8-temple/842-800.webp 800w, ../buildings/images/plans/8-temple/842-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/842.jpg" alt="8 Temple Plan 842 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Plan 842</div>
+        <div class="fp-type">2 Bedroom + Den</div>
+        <div class="fp-exposure">Third floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">842 sq ft</span><span class="fp-price">$994,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$895,410</span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="845" data-price="1014900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/845-480.avif 480w, ../buildings/images/plans/8-temple/845-800.avif 800w, ../buildings/images/plans/8-temple/845-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/845-480.webp 480w, ../buildings/images/plans/8-temple/845-800.webp 800w, ../buildings/images/plans/8-temple/845-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/845.jpg" alt="8 Temple Plan 845 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Plan 845</div>
+        <div class="fp-type">2 Bedroom + Den</div>
+        <div class="fp-exposure">Fourth floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">845 sq ft</span><span class="fp-price">$1,014,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$913,410</span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="858" data-price="1029900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/858-480.avif 480w, ../buildings/images/plans/8-temple/858-800.avif 800w, ../buildings/images/plans/8-temple/858-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/858-480.webp 480w, ../buildings/images/plans/8-temple/858-800.webp 800w, ../buildings/images/plans/8-temple/858-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/858.jpg" alt="8 Temple Plan 858 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Plan 858</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">Second floor · South West · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">858 sq ft</span><span class="fp-price">$1,029,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$926,910</span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="883" data-price="1064900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/883-480.avif 480w, ../buildings/images/plans/8-temple/883-800.avif 800w, ../buildings/images/plans/8-temple/883-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/883-480.webp 480w, ../buildings/images/plans/8-temple/883-800.webp 800w, ../buildings/images/plans/8-temple/883-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/883.jpg" alt="8 Temple Plan 883 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Plan 883</div>
+        <div class="fp-type">2 Bedroom + Den</div>
+        <div class="fp-exposure">First floor · South · 202 sq ft terrace</div>
+        <div class="fp-meta"><span class="fp-sqft">883 sq ft</span><span class="fp-price">$1,064,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$958,410</span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="890" data-price="1014900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/890-480.avif 480w, ../buildings/images/plans/8-temple/890-800.avif 800w, ../buildings/images/plans/8-temple/890-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/890-480.webp 480w, ../buildings/images/plans/8-temple/890-800.webp 800w, ../buildings/images/plans/8-temple/890-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/890.jpg" alt="8 Temple Plan 890 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Plan 890</div>
+        <div class="fp-type">2 Bedroom + Den</div>
+        <div class="fp-exposure">Second floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">890 sq ft</span><span class="fp-price">$1,014,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$913,410</span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="894" data-price="1014900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/894-480.avif 480w, ../buildings/images/plans/8-temple/894-800.avif 800w, ../buildings/images/plans/8-temple/894-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/894-480.webp 480w, ../buildings/images/plans/8-temple/894-800.webp 800w, ../buildings/images/plans/8-temple/894-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/894.jpg" alt="8 Temple Plan 894 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Plan 894</div>
+        <div class="fp-type">2 Bedroom + Den</div>
+        <div class="fp-exposure">Second floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">894 sq ft</span><span class="fp-price">$1,014,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$913,410</span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="912" data-price="1064900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/912-480.avif 480w, ../buildings/images/plans/8-temple/912-800.avif 800w, ../buildings/images/plans/8-temple/912-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/912-480.webp 480w, ../buildings/images/plans/8-temple/912-800.webp 800w, ../buildings/images/plans/8-temple/912-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/912.jpg" alt="8 Temple Plan 912 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Plan 912</div>
+        <div class="fp-type">2 Bedroom + Den</div>
+        <div class="fp-exposure">Fourth floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">912 sq ft</span><span class="fp-price">$1,064,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$958,410</span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="8 Temple" data-closing="2029" data-sqft="980" data-price="1230000">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/980-480.avif 480w, ../buildings/images/plans/8-temple/980-800.avif 800w, ../buildings/images/plans/8-temple/980-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/980-480.webp 480w, ../buildings/images/plans/8-temple/980-800.webp 800w, ../buildings/images/plans/8-temple/980-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/980.jpg" alt="8 Temple Plan 980 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Plan 980</div>
+        <div class="fp-type">3 Bedroom</div>
+        <div class="fp-exposure">Fifth and tenth to twelfth floors · North West · 100 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">980 sq ft</span><span class="fp-price">$1,230,000</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,107,000</span>
         <div class="fp-closing-tag">2029</div>
       </div>
     </div>
@@ -906,39 +972,227 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         <div class="fp-closing-tag">2028</div>
       </div>
     </div>
-    <div class="fp-card" data-building="AKRA" data-closing="2026" data-sqft="987" data-price="1174530">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/yorkville-42b-600.avif 600w, ../neighbourhoods/images/yorkville-42b-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/yorkville-42b-600.webp 600w, ../neighbourhoods/images/yorkville-42b-1200.webp 1200w"><img src="../neighbourhoods/images/yorkville-42b.png" alt="Yorkville 42B Floor Plan" loading="lazy" decoding="async"></picture></div>
+    <div class="fp-card" data-building="AKRA" data-closing="2026" data-sqft="407" data-price="674900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-407-480.avif 480w, ../buildings/images/plans/akra/akra-407-800.avif 800w, ../buildings/images/plans/akra/akra-407-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-407-480.webp 480w, ../buildings/images/plans/akra/akra-407-800.webp 800w, ../buildings/images/plans/akra/akra-407-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-407.jpg" alt="AKRA The 407 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">AKRA</div>
-        <div class="fp-suite">Yorkville 42B</div>
-        <div class="fp-type">3 Bedroom + Media</div>
-        <div class="fp-meta"><span class="fp-sqft">987 sq ft</span><span class="fp-price">$1,174,530</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,057,077</span>
+        <div class="fp-suite">The 407 · Level 3</div>
+        <div class="fp-type">1 Bedroom</div>
+        <div class="fp-exposure">West · 143 sq ft terrace</div>
+        <div class="fp-meta"><span class="fp-sqft">407 sq ft</span><span class="fp-price">$674,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$618,496</span>
         <div class="fp-closing-tag">2026</div>
       </div>
     </div>
-    <div class="fp-card" data-building="AKRA" data-closing="2026" data-sqft="792" data-price="942480">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/yorkville-35-600.avif 600w, ../neighbourhoods/images/yorkville-35-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/yorkville-35-600.webp 600w, ../neighbourhoods/images/yorkville-35-1200.webp 1200w"><img src="../neighbourhoods/images/yorkville-35.png" alt="Yorkville 35 Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-building="AKRA" data-closing="2026" data-sqft="452" data-price="755900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-452-480.avif 480w, ../buildings/images/plans/akra/akra-452-800.avif 800w, ../buildings/images/plans/akra/akra-452-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-452-480.webp 480w, ../buildings/images/plans/akra/akra-452-800.webp 800w, ../buildings/images/plans/akra/akra-452-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-452.jpg" alt="AKRA The 452 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">AKRA</div>
-        <div class="fp-suite">Yorkville 35</div>
-        <div class="fp-type">2 Bedroom + Media</div>
-        <div class="fp-meta"><span class="fp-sqft">792 sq ft</span><span class="fp-price">$942,480</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$848,232</span>
+        <div class="fp-suite">The 452 · Levels 8–17</div>
+        <div class="fp-type">1 Bedroom</div>
+        <div class="fp-exposure">West · 61 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">452 sq ft</span><span class="fp-price">$755,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$690,177</span>
         <div class="fp-closing-tag">2026</div>
       </div>
     </div>
-    <div class="fp-card" data-building="AKRA" data-closing="2026" data-sqft="782" data-price="930580">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/yorkville-32-600.avif 600w, ../neighbourhoods/images/yorkville-32-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/yorkville-32-600.webp 600w, ../neighbourhoods/images/yorkville-32-1200.webp 1200w"><img src="../neighbourhoods/images/yorkville-32.png" alt="Yorkville 32 Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-building="AKRA" data-closing="2026" data-sqft="474" data-price="784900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-474-480.avif 480w, ../buildings/images/plans/akra/akra-474-800.avif 800w, ../buildings/images/plans/akra/akra-474-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-474-480.webp 480w, ../buildings/images/plans/akra/akra-474-800.webp 800w, ../buildings/images/plans/akra/akra-474-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-474.jpg" alt="AKRA The 474 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">AKRA</div>
-        <div class="fp-suite">Yorkville 32</div>
+        <div class="fp-suite">The 474 · Level 3</div>
+        <div class="fp-type">1 Bedroom</div>
+        <div class="fp-exposure">West · 177 sq ft terrace</div>
+        <div class="fp-meta"><span class="fp-sqft">474 sq ft</span><span class="fp-price">$784,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$715,841</span>
+        <div class="fp-closing-tag">2026</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="AKRA" data-closing="2026" data-sqft="487" data-price="819900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-487-480.avif 480w, ../buildings/images/plans/akra/akra-487-800.avif 800w, ../buildings/images/plans/akra/akra-487-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-487-480.webp 480w, ../buildings/images/plans/akra/akra-487-800.webp 800w, ../buildings/images/plans/akra/akra-487-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-487.jpg" alt="AKRA The 487 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 487 · Levels 8–11</div>
+        <div class="fp-type">1 Bedroom</div>
+        <div class="fp-exposure">West · 117 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">487 sq ft</span><span class="fp-price">$819,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$746,814</span>
+        <div class="fp-closing-tag">2026</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="AKRA" data-closing="2026" data-sqft="512" data-price="894900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-512-480.avif 480w, ../buildings/images/plans/akra/akra-512-800.avif 800w, ../buildings/images/plans/akra/akra-512-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-512-480.webp 480w, ../buildings/images/plans/akra/akra-512-800.webp 800w, ../buildings/images/plans/akra/akra-512-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-512.jpg" alt="AKRA The 512 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 512 · Levels 12–LPH</div>
+        <div class="fp-type">1 Bedroom</div>
+        <div class="fp-exposure">South · 129 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">512 sq ft</span><span class="fp-price">$894,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$813,186</span>
+        <div class="fp-closing-tag">2026</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="AKRA" data-closing="2026" data-sqft="523" data-price="866900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-523-480.avif 480w, ../buildings/images/plans/akra/akra-523-800.avif 800w, ../buildings/images/plans/akra/akra-523-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-523-480.webp 480w, ../buildings/images/plans/akra/akra-523-800.webp 800w, ../buildings/images/plans/akra/akra-523-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-523.jpg" alt="AKRA The 523 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 523 · Levels 6–19</div>
+        <div class="fp-type">1 Bedroom</div>
+        <div class="fp-exposure">East · 97 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">523 sq ft</span><span class="fp-price">$866,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$788,407</span>
+        <div class="fp-closing-tag">2026</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="AKRA" data-closing="2026" data-sqft="528" data-price="899900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-528-480.avif 480w, ../buildings/images/plans/akra/akra-528-800.avif 800w, ../buildings/images/plans/akra/akra-528-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-528-480.webp 480w, ../buildings/images/plans/akra/akra-528-800.webp 800w, ../buildings/images/plans/akra/akra-528-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-528.jpg" alt="AKRA The 528 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 528 · Penthouse</div>
+        <div class="fp-type">1 Bedroom</div>
+        <div class="fp-exposure">North / West · 415 sq ft terrace</div>
+        <div class="fp-meta"><span class="fp-sqft">528 sq ft</span><span class="fp-price">$899,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$817,611</span>
+        <div class="fp-closing-tag">2026</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="AKRA" data-closing="2026" data-sqft="557" data-price="909900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-557-480.avif 480w, ../buildings/images/plans/akra/akra-557-800.avif 800w, ../buildings/images/plans/akra/akra-557-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-557-480.webp 480w, ../buildings/images/plans/akra/akra-557-800.webp 800w, ../buildings/images/plans/akra/akra-557-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-557.jpg" alt="AKRA The 557 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 557 · Levels 6–LPH</div>
+        <div class="fp-type">1 Bedroom + Den</div>
+        <div class="fp-exposure">East · 43 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">557 sq ft</span><span class="fp-price">$909,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$826,460</span>
+        <div class="fp-closing-tag">2026</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="AKRA" data-closing="2026" data-sqft="576" data-price="934900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-576-480.avif 480w, ../buildings/images/plans/akra/akra-576-800.avif 800w, ../buildings/images/plans/akra/akra-576-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-576-480.webp 480w, ../buildings/images/plans/akra/akra-576-800.webp 800w, ../buildings/images/plans/akra/akra-576-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-576.jpg" alt="AKRA The 576 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 576 · Levels 8–11</div>
+        <div class="fp-type">1 Bedroom + Den</div>
+        <div class="fp-exposure">East · 46 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">576 sq ft</span><span class="fp-price">$934,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$848,584</span>
+        <div class="fp-closing-tag">2026</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="AKRA" data-closing="2026" data-sqft="619" data-price="979900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-619-480.avif 480w, ../buildings/images/plans/akra/akra-619-800.avif 800w, ../buildings/images/plans/akra/akra-619-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-619-480.webp 480w, ../buildings/images/plans/akra/akra-619-800.webp 800w, ../buildings/images/plans/akra/akra-619-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-619.jpg" alt="AKRA The 619 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 619 · Levels 3–6</div>
+        <div class="fp-type">1 Bedroom + Den</div>
+        <div class="fp-exposure">South · 51 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">619 sq ft</span><span class="fp-price">$979,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$888,407</span>
+        <div class="fp-closing-tag">2026</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="AKRA" data-closing="2026" data-sqft="647" data-price="1054900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-647-480.avif 480w, ../buildings/images/plans/akra/akra-647-800.avif 800w, ../buildings/images/plans/akra/akra-647-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-647-480.webp 480w, ../buildings/images/plans/akra/akra-647-800.webp 800w, ../buildings/images/plans/akra/akra-647-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-647.jpg" alt="AKRA The 647 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 647 · Levels 8–11</div>
         <div class="fp-type">2 Bedroom</div>
-        <div class="fp-meta"><span class="fp-sqft">782 sq ft</span><span class="fp-price">$930,580</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$837,522</span>
+        <div class="fp-exposure">North / West · 65 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">647 sq ft</span><span class="fp-price">$1,054,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$954,779</span>
         <div class="fp-closing-tag">2026</div>
       </div>
     </div>
+
+    <div class="fp-card" data-building="AKRA" data-closing="2026" data-sqft="690" data-price="1154900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-690-480.avif 480w, ../buildings/images/plans/akra/akra-690-800.avif 800w, ../buildings/images/plans/akra/akra-690-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-690-480.webp 480w, ../buildings/images/plans/akra/akra-690-800.webp 800w, ../buildings/images/plans/akra/akra-690-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-690.jpg" alt="AKRA The 690 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 690 · Levels 12–LPH</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">South / West · 123 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">690 sq ft</span><span class="fp-price">$1,154,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,043,274</span>
+        <div class="fp-closing-tag">2026</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="AKRA" data-closing="2026" data-sqft="739" data-price="1144900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-739-480.avif 480w, ../buildings/images/plans/akra/akra-739-800.avif 800w, ../buildings/images/plans/akra/akra-739-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-739-480.webp 480w, ../buildings/images/plans/akra/akra-739-800.webp 800w, ../buildings/images/plans/akra/akra-739-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-739.jpg" alt="AKRA The 739 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 739 · Levels 9–10</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">North / East · 54 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">739 sq ft</span><span class="fp-price">$1,144,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,034,425</span>
+        <div class="fp-closing-tag">2026</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="AKRA" data-closing="2026" data-sqft="882" data-price="1534900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-882-480.avif 480w, ../buildings/images/plans/akra/akra-882-800.avif 800w, ../buildings/images/plans/akra/akra-882-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-882-480.webp 480w, ../buildings/images/plans/akra/akra-882-800.webp 800w, ../buildings/images/plans/akra/akra-882-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-882.jpg" alt="AKRA The 882 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 882 · Level 18</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">West · 239 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">882 sq ft</span><span class="fp-price">$1,534,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,379,558</span>
+        <div class="fp-closing-tag">2026</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="AKRA" data-closing="2026" data-sqft="926" data-price="1529900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-926-480.avif 480w, ../buildings/images/plans/akra/akra-926-800.avif 800w, ../buildings/images/plans/akra/akra-926-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-926-480.webp 480w, ../buildings/images/plans/akra/akra-926-800.webp 800w, ../buildings/images/plans/akra/akra-926-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-926.jpg" alt="AKRA The 926 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 926 · Levels 8–17</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">West · 180 sq ft balconies</div>
+        <div class="fp-meta"><span class="fp-sqft">926 sq ft</span><span class="fp-price">$1,529,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,375,133</span>
+        <div class="fp-closing-tag">2026</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="AKRA" data-closing="2026" data-sqft="946" data-price="1419900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-946-480.avif 480w, ../buildings/images/plans/akra/akra-946-800.avif 800w, ../buildings/images/plans/akra/akra-946-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-946-480.webp 480w, ../buildings/images/plans/akra/akra-946-800.webp 800w, ../buildings/images/plans/akra/akra-946-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-946.jpg" alt="AKRA The 946 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 946 · Levels 8–11</div>
+        <div class="fp-type">3 Bedroom</div>
+        <div class="fp-exposure">South / West · 187 sq ft balconies</div>
+        <div class="fp-meta"><span class="fp-sqft">946 sq ft</span><span class="fp-price">$1,419,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,277,788</span>
+        <div class="fp-closing-tag">2026</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="AKRA" data-closing="2026" data-sqft="1168" data-price="1489900">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-1168-480.avif 480w, ../buildings/images/plans/akra/akra-1168-800.avif 800w, ../buildings/images/plans/akra/akra-1168-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-1168-480.webp 480w, ../buildings/images/plans/akra/akra-1168-800.webp 800w, ../buildings/images/plans/akra/akra-1168-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-1168.jpg" alt="AKRA The 1168 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 1168 · Levels 4–6</div>
+        <div class="fp-type">3 Bedroom</div>
+        <div class="fp-exposure">South / North · 106 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">1,168 sq ft</span><span class="fp-price">$1,489,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,339,735</span>
+        <div class="fp-closing-tag">2026</div>
+      </div>
+    </div>
+
     <div class="fp-card" data-building="The Well" data-closing="2026" data-sqft="1313" data-price="1650000">
       <div class="fp-image"><img src="../neighbourhoods/images/the well gph9.webp" alt="Suite GPH9 · GPH Floor · 3 Bath Floor Plan" loading="lazy" /></div>
       <div class="fp-info">
@@ -1126,61 +1380,71 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         <div class="fp-closing-tag">2026</div>
       </div>
     </div>
-    <div class="fp-card" data-building="101 Spadina" data-closing="2029" data-sqft="832" data-price="1130000">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/spadina-std-d830-600.avif 600w, ../neighbourhoods/images/spadina-std-d830-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/spadina-std-d830-600.webp 600w, ../neighbourhoods/images/spadina-std-d830-1200.webp 1200w"><img src="../neighbourhoods/images/spadina-std-d830.jpg" alt="Suite D830 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">101 Spadina</div>
-        <div class="fp-suite">Suite D830</div>
-        <div class="fp-type">2 Bedroom · 2 Bath</div>
-        <div class="fp-meta"><span class="fp-sqft">832 sq ft</span><span class="fp-price">$1,130,000</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,017,000</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="101 Spadina" data-closing="2029" data-sqft="816" data-price="1045000">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/spadina-std-d816-600.avif 600w, ../neighbourhoods/images/spadina-std-d816-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/spadina-std-d816-600.webp 600w, ../neighbourhoods/images/spadina-std-d816-1200.webp 1200w"><img src="../neighbourhoods/images/spadina-std-d816.jpg" alt="Suite D816 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">101 Spadina</div>
-        <div class="fp-suite">Suite D816</div>
-        <div class="fp-type">2 Bedroom · 2 Bath</div>
-        <div class="fp-meta"><span class="fp-sqft">816 sq ft</span><span class="fp-price">$1,045,000</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$940,500</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="101 Spadina" data-closing="2029" data-sqft="762" data-price="1359000">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/spadina-std-d762-600.avif 600w, ../neighbourhoods/images/spadina-std-d762-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/spadina-std-d762-600.webp 600w, ../neighbourhoods/images/spadina-std-d762-1200.webp 1200w"><img src="../neighbourhoods/images/spadina-std-d762.jpg" alt="Suite D762 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">101 Spadina</div>
-        <div class="fp-suite">Suite D762</div>
-        <div class="fp-type">2 Bedroom · 2 Bath</div>
-        <div class="fp-meta"><span class="fp-sqft">762 sq ft</span><span class="fp-price">$1,359,000</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,223,100</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
-    <div class="fp-card" data-building="101 Spadina" data-closing="2029" data-sqft="753" data-price="995000">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/spadina-std-d753-600.avif 600w, ../neighbourhoods/images/spadina-std-d753-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/spadina-std-d753-600.webp 600w, ../neighbourhoods/images/spadina-std-d753-1200.webp 1200w"><img src="../neighbourhoods/images/spadina-std-d753.jpg" alt="Suite D753 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-info">
-        <div class="fp-building-tag">101 Spadina</div>
-        <div class="fp-suite">Suite D753</div>
-        <div class="fp-type">2 Bedroom · 2 Bath</div>
-        <div class="fp-meta"><span class="fp-sqft">753 sq ft</span><span class="fp-price">$995,000</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$895,500</span>
-        <div class="fp-closing-tag">2029</div>
-      </div>
-    </div>
     <div class="fp-card" data-building="101 Spadina" data-closing="2029" data-sqft="592" data-price="775000">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/spadina-std-d592-600.avif 600w, ../neighbourhoods/images/spadina-std-d592-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/spadina-std-d592-600.webp 600w, ../neighbourhoods/images/spadina-std-d592-1200.webp 1200w"><img src="../neighbourhoods/images/spadina-std-d592.jpg" alt="Suite D592 Floor Plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d592-480.avif 480w, ../buildings/images/plans/101-spadina/d592-800.avif 800w, ../buildings/images/plans/101-spadina/d592-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d592-480.webp 480w, ../buildings/images/plans/101-spadina/d592-800.webp 800w, ../buildings/images/plans/101-spadina/d592-1280.webp 1280w"><img src="../buildings/images/plans/101-spadina/d592.jpg" alt="101 Spadina Suite D592 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">101 Spadina</div>
         <div class="fp-suite">Suite D592</div>
-        <div class="fp-type">2 Bedroom · 1 Bath</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">8-suite floors · North East</div>
         <div class="fp-meta"><span class="fp-sqft">592 sq ft</span><span class="fp-price">$775,000</span></div>
-        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$697,500</span>
+        <span class="fp-rebate"><span class="fp-rebate-label">Contact for HST calculation</span></span>
         <div class="fp-closing-tag">2029</div>
       </div>
     </div>
+
+    <div class="fp-card" data-building="101 Spadina" data-closing="2029" data-sqft="753" data-price="995000">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d753-480.avif 480w, ../buildings/images/plans/101-spadina/d753-800.avif 800w, ../buildings/images/plans/101-spadina/d753-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d753-480.webp 480w, ../buildings/images/plans/101-spadina/d753-800.webp 800w, ../buildings/images/plans/101-spadina/d753-1280.webp 1280w"><img src="../buildings/images/plans/101-spadina/d753.jpg" alt="101 Spadina Suite D753 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">101 Spadina</div>
+        <div class="fp-suite">Suite D753</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">8-suite floors · South East</div>
+        <div class="fp-meta"><span class="fp-sqft">753 sq ft</span><span class="fp-price">$995,000</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Contact for HST calculation</span></span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="101 Spadina" data-closing="2029" data-sqft="762" data-price="1099000">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d762-480.avif 480w, ../buildings/images/plans/101-spadina/d762-800.avif 800w, ../buildings/images/plans/101-spadina/d762-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d762-480.webp 480w, ../buildings/images/plans/101-spadina/d762-800.webp 800w, ../buildings/images/plans/101-spadina/d762-1280.webp 1280w"><img src="../buildings/images/plans/101-spadina/d762.jpg" alt="101 Spadina Suite D762 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">101 Spadina</div>
+        <div class="fp-suite">Suite D762 · Floors 26–30 &amp; 33–36</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">North East</div>
+        <div class="fp-meta"><span class="fp-sqft">762 sq ft</span><span class="fp-price">$1,099,000</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Contact for HST calculation</span></span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="101 Spadina" data-closing="2029" data-sqft="818" data-price="1045000">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d818-480.avif 480w, ../buildings/images/plans/101-spadina/d818-800.avif 800w, ../buildings/images/plans/101-spadina/d818-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d818-480.webp 480w, ../buildings/images/plans/101-spadina/d818-800.webp 800w, ../buildings/images/plans/101-spadina/d818-1280.webp 1280w"><img src="../buildings/images/plans/101-spadina/d818.jpg" alt="101 Spadina Suite D818 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">101 Spadina</div>
+        <div class="fp-suite">Suite D818</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">8-suite floors · South</div>
+        <div class="fp-meta"><span class="fp-sqft">818 sq ft</span><span class="fp-price">$1,045,000</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Contact for HST calculation</span></span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
+    <div class="fp-card" data-building="101 Spadina" data-closing="2029" data-sqft="832" data-price="1130000">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d830-480.avif 480w, ../buildings/images/plans/101-spadina/d830-800.avif 800w, ../buildings/images/plans/101-spadina/d830-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/101-spadina/d830-480.webp 480w, ../buildings/images/plans/101-spadina/d830-800.webp 800w, ../buildings/images/plans/101-spadina/d830-1280.webp 1280w"><img src="../buildings/images/plans/101-spadina/d830.jpg" alt="101 Spadina Suite D830 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">101 Spadina</div>
+        <div class="fp-suite">Suite D830</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">8-suite floors · South</div>
+        <div class="fp-meta"><span class="fp-sqft">832 sq ft</span><span class="fp-price">$1,130,000</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Contact for HST calculation</span></span>
+        <div class="fp-closing-tag">2029</div>
+      </div>
+    </div>
+
     <div class="fp-card" data-building="Exhale Residences" data-closing="2026" data-sqft="1102" data-price="1157100">
       <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/exhale-2bed-2u-600.avif 600w, ../neighbourhoods/images/exhale-2bed-2u-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/exhale-2bed-2u-600.webp 600w, ../neighbourhoods/images/exhale-2bed-2u-1200.webp 1200w"><img src="../neighbourhoods/images/exhale-2bed-2u.jpg" alt="Suite 2U Floor Plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">

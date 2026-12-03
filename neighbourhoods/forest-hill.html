@@ -87,7 +87,24 @@
     }
     @media (max-width: 600px) { .page-stats { gap: 1.5rem; flex-wrap: wrap; } }
       @media(max-width:768px){.nav-logo{display:none!important;}nav a[href*="stats"]{display:none!important;}.nav-link:not([href*="saved"]){display:none!important;}}
-</style>
+
+  
+    /* compact-top: the floor plans start near the top of the screen */
+    .page-header { padding: 1.5rem 3rem 1.25rem; display: grid; grid-template-columns: 1fr auto; column-gap: 3rem; align-items: end; }
+    .page-header > *:not(.page-stats) { grid-column: 1; }
+    .page-header .page-eyebrow { margin-bottom: 0.4rem; }
+    .page-header .page-title { font-size: clamp(1.9rem, 3vw, 2.6rem); margin-bottom: 0.4rem; }
+    .page-header .page-desc { font-size: 0.88rem; line-height: 1.55; max-width: 640px; }
+    .page-header .page-stats { grid-column: 2; grid-row: 1 / span 4; margin-top: 0; gap: 2rem; }
+    .sqft-section { padding-top: 1.5rem; }
+    .sqft-header { margin-bottom: 1rem; padding-bottom: 0.75rem; }
+    @media (max-width: 900px) {
+      .page-header { grid-template-columns: 1fr; padding: 1.25rem 1.25rem 1rem; }
+      .page-header .page-stats { grid-column: 1; grid-row: auto; margin-top: 0.9rem; gap: 1.5rem; }
+      .sqft-section { padding-top: 1.25rem; }
+    }
+    /* end compact-top */
+  </style>
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)

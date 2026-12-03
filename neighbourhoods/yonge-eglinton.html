@@ -102,6 +102,22 @@
     .fp-meta:has(.fp-rebate) .fp-price,
     .fp-meta:has(.fp-rebate) .fp-price-promo { font-family: inherit !important; font-weight: 400 !important; font-size: 0.82rem !important; color: var(--text-mid, #4a4a46) !important; }
     /* price-emphasis:end */
+
+    /* compact-top: the floor plans start near the top of the screen */
+    .page-header { padding: 1.5rem 3rem 1.25rem; display: grid; grid-template-columns: 1fr auto; column-gap: 3rem; align-items: end; }
+    .page-header > *:not(.page-stats) { grid-column: 1; }
+    .page-header .page-eyebrow { margin-bottom: 0.4rem; }
+    .page-header .page-title { font-size: clamp(1.9rem, 3vw, 2.6rem); margin-bottom: 0.4rem; }
+    .page-header .page-desc { font-size: 0.88rem; line-height: 1.55; max-width: 640px; }
+    .page-header .page-stats { grid-column: 2; grid-row: 1 / span 4; margin-top: 0; gap: 2rem; }
+    .sqft-section { padding-top: 1.5rem; }
+    .sqft-header { margin-bottom: 1rem; padding-bottom: 0.75rem; }
+    @media (max-width: 900px) {
+      .page-header { grid-template-columns: 1fr; padding: 1.25rem 1.25rem 1rem; }
+      .page-header .page-stats { grid-column: 1; grid-row: auto; margin-top: 0.9rem; gap: 1.5rem; }
+      .sqft-section { padding-top: 1.25rem; }
+    }
+    /* end compact-top */
   </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -134,8 +150,8 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
   <p class="page-desc">Toronto&rsquo;s Midtown hub &mdash; steps from Eglinton GO and the new Crosstown LRT. A vibrant mix of boutiques, restaurants, and tree-lined streets between Yonge and Mount Pleasant.</p>
   <div class="page-stats">
     <div class="stat-item"><div class="stat-val">1</div><div class="stat-lbl">Building listed</div></div>
-    <div class="stat-item"><div class="stat-val">10</div><div class="stat-lbl">Floor plans</div></div>
-    <div class="stat-item"><div class="stat-val">$899K+</div><div class="stat-lbl">Starting from</div></div>
+    <div class="stat-item"><div class="stat-val">19</div><div class="stat-lbl">Floor plans</div></div>
+    <div class="stat-item"><div class="stat-val">$674K+</div><div class="stat-lbl">Starting from</div></div>
   </div>
 </div>
 
@@ -143,7 +159,7 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 <div class="sqft-section">
   <div class="sqft-header">
     <div class="sqft-title">Floor <em>Plans</em></div>
-    <div class="sqft-count">10 floor plans</div>
+    <div class="sqft-count">19 floor plans</div>
   </div>
 
   <div class="filter-row">
@@ -166,136 +182,253 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
   <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:2rem; font-style: normal;">HST is included in the purchase price. All suites qualify for the <span style="color:#002244;"></span>.</div>
 
   <div class="fp-grid" id="fp-grid">
-    <div class="fp-card" data-sqft="528" data-closing="2026" onclick="openModal('ak-1')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/akra-fp-1-600.avif 600w, images/akra-fp-1-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/akra-fp-1-600.webp 600w, images/akra-fp-1-1200.webp 1200w"><img src="images/akra-fp-1.jpg" alt="Suite PH01 Floor Plan" loading="lazy" decoding="async"></picture></div>
+    <div class="fp-card" data-closing="2026" data-sqft="407" data-price="674900" id="akra-akra-407" onclick="openModal('akra-akra-407')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-407-480.avif 480w, ../buildings/images/plans/akra/akra-407-800.avif 800w, ../buildings/images/plans/akra/akra-407-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-407-480.webp 480w, ../buildings/images/plans/akra/akra-407-800.webp 800w, ../buildings/images/plans/akra/akra-407-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-407.jpg" alt="AKRA The 407 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">AKRA</div>
-        <div class="fp-suite">Suite PH01 &middot; 1 Bedroom</div>
+        <div class="fp-suite">The 407 · Level 3</div>
         <div class="fp-type">1 Bedroom</div>
-        <div class="fp-meta">
-          <div class="fp-meta-row"><span class="fp-sqft">528 sq ft</span><span class="fp-price">$899,900</span></div>
-          <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$809,910</span>
-        </div>
-        <a href="../buildings/akra.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <div class="fp-exposure">West · 143 sq ft terrace</div>
+        <div class="fp-meta"><span class="fp-sqft">407 sq ft</span><span class="fp-price">$674,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$618,496</span>
+        <a href="../buildings/akra.html?plan=akra-407" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-sqft="619" data-closing="2026" onclick="openModal('ak-2')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/akra-fp-2-600.avif 600w, images/akra-fp-2-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/akra-fp-2-600.webp 600w, images/akra-fp-2-1200.webp 1200w"><img src="images/akra-fp-2.jpg" alt="Suite 310/611 Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2026" data-sqft="452" data-price="755900" id="akra-akra-452" onclick="openModal('akra-akra-452')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-452-480.avif 480w, ../buildings/images/plans/akra/akra-452-800.avif 800w, ../buildings/images/plans/akra/akra-452-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-452-480.webp 480w, ../buildings/images/plans/akra/akra-452-800.webp 800w, ../buildings/images/plans/akra/akra-452-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-452.jpg" alt="AKRA The 452 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">AKRA</div>
-        <div class="fp-suite">Suite 310/611 &middot; 1 Bed + Den</div>
-        <div class="fp-type">1 Bed + Den</div>
-        <div class="fp-meta">
-          <div class="fp-meta-row"><span class="fp-sqft">619 sq ft</span><span class="fp-price">$974,900</span></div>
-          <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$877,410</span>
-        </div>
-        <a href="../buildings/akra.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <div class="fp-suite">The 452 · Levels 8–17</div>
+        <div class="fp-type">1 Bedroom</div>
+        <div class="fp-exposure">West · 61 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">452 sq ft</span><span class="fp-price">$755,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$690,177</span>
+        <a href="../buildings/akra.html?plan=akra-452" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-sqft="690" data-closing="2026" onclick="openModal('ak-3')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/akra-fp-3-600.avif 600w, images/akra-fp-3-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/akra-fp-3-600.webp 600w, images/akra-fp-3-1200.webp 1200w"><img src="images/akra-fp-3.jpg" alt="Suite 1209 Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2026" data-sqft="474" data-price="784900" id="akra-akra-474" onclick="openModal('akra-akra-474')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-474-480.avif 480w, ../buildings/images/plans/akra/akra-474-800.avif 800w, ../buildings/images/plans/akra/akra-474-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-474-480.webp 480w, ../buildings/images/plans/akra/akra-474-800.webp 800w, ../buildings/images/plans/akra/akra-474-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-474.jpg" alt="AKRA The 474 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">AKRA</div>
-        <div class="fp-suite">Suite 1209 &middot; 2 Bedroom</div>
+        <div class="fp-suite">The 474 · Level 3</div>
+        <div class="fp-type">1 Bedroom</div>
+        <div class="fp-exposure">West · 177 sq ft terrace</div>
+        <div class="fp-meta"><span class="fp-sqft">474 sq ft</span><span class="fp-price">$784,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$715,841</span>
+        <a href="../buildings/akra.html?plan=akra-474" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2026" data-sqft="487" data-price="819900" id="akra-akra-487" onclick="openModal('akra-akra-487')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-487-480.avif 480w, ../buildings/images/plans/akra/akra-487-800.avif 800w, ../buildings/images/plans/akra/akra-487-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-487-480.webp 480w, ../buildings/images/plans/akra/akra-487-800.webp 800w, ../buildings/images/plans/akra/akra-487-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-487.jpg" alt="AKRA The 487 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 487 · Levels 8–11</div>
+        <div class="fp-type">1 Bedroom</div>
+        <div class="fp-exposure">West · 117 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">487 sq ft</span><span class="fp-price">$819,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$746,814</span>
+        <a href="../buildings/akra.html?plan=akra-487" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2026" data-sqft="512" data-price="894900" id="akra-akra-512" onclick="openModal('akra-akra-512')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-512-480.avif 480w, ../buildings/images/plans/akra/akra-512-800.avif 800w, ../buildings/images/plans/akra/akra-512-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-512-480.webp 480w, ../buildings/images/plans/akra/akra-512-800.webp 800w, ../buildings/images/plans/akra/akra-512-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-512.jpg" alt="AKRA The 512 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 512 · Levels 12–LPH</div>
+        <div class="fp-type">1 Bedroom</div>
+        <div class="fp-exposure">South · 129 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">512 sq ft</span><span class="fp-price">$894,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$813,186</span>
+        <a href="../buildings/akra.html?plan=akra-512" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2026" data-sqft="523" data-price="866900" id="akra-akra-523" onclick="openModal('akra-akra-523')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-523-480.avif 480w, ../buildings/images/plans/akra/akra-523-800.avif 800w, ../buildings/images/plans/akra/akra-523-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-523-480.webp 480w, ../buildings/images/plans/akra/akra-523-800.webp 800w, ../buildings/images/plans/akra/akra-523-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-523.jpg" alt="AKRA The 523 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 523 · Levels 6–19</div>
+        <div class="fp-type">1 Bedroom</div>
+        <div class="fp-exposure">East · 97 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">523 sq ft</span><span class="fp-price">$866,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$788,407</span>
+        <a href="../buildings/akra.html?plan=akra-523" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2026" data-sqft="528" data-price="899900" id="akra-akra-528" onclick="openModal('akra-akra-528')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-528-480.avif 480w, ../buildings/images/plans/akra/akra-528-800.avif 800w, ../buildings/images/plans/akra/akra-528-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-528-480.webp 480w, ../buildings/images/plans/akra/akra-528-800.webp 800w, ../buildings/images/plans/akra/akra-528-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-528.jpg" alt="AKRA The 528 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 528 · Penthouse</div>
+        <div class="fp-type">1 Bedroom</div>
+        <div class="fp-exposure">North / West · 415 sq ft terrace</div>
+        <div class="fp-meta"><span class="fp-sqft">528 sq ft</span><span class="fp-price">$899,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$817,611</span>
+        <a href="../buildings/akra.html?plan=akra-528" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2026" data-sqft="557" data-price="909900" id="akra-akra-557" onclick="openModal('akra-akra-557')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-557-480.avif 480w, ../buildings/images/plans/akra/akra-557-800.avif 800w, ../buildings/images/plans/akra/akra-557-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-557-480.webp 480w, ../buildings/images/plans/akra/akra-557-800.webp 800w, ../buildings/images/plans/akra/akra-557-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-557.jpg" alt="AKRA The 557 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 557 · Levels 6–LPH</div>
+        <div class="fp-type">1 Bedroom + Den</div>
+        <div class="fp-exposure">East · 43 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">557 sq ft</span><span class="fp-price">$909,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$826,460</span>
+        <a href="../buildings/akra.html?plan=akra-557" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2026" data-sqft="576" data-price="934900" id="akra-akra-576" onclick="openModal('akra-akra-576')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-576-480.avif 480w, ../buildings/images/plans/akra/akra-576-800.avif 800w, ../buildings/images/plans/akra/akra-576-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-576-480.webp 480w, ../buildings/images/plans/akra/akra-576-800.webp 800w, ../buildings/images/plans/akra/akra-576-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-576.jpg" alt="AKRA The 576 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 576 · Levels 8–11</div>
+        <div class="fp-type">1 Bedroom + Den</div>
+        <div class="fp-exposure">East · 46 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">576 sq ft</span><span class="fp-price">$934,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$848,584</span>
+        <a href="../buildings/akra.html?plan=akra-576" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2026" data-sqft="619" data-price="979900" id="akra-akra-619" onclick="openModal('akra-akra-619')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-619-480.avif 480w, ../buildings/images/plans/akra/akra-619-800.avif 800w, ../buildings/images/plans/akra/akra-619-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-619-480.webp 480w, ../buildings/images/plans/akra/akra-619-800.webp 800w, ../buildings/images/plans/akra/akra-619-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-619.jpg" alt="AKRA The 619 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 619 · Levels 3–6</div>
+        <div class="fp-type">1 Bedroom + Den</div>
+        <div class="fp-exposure">South · 51 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">619 sq ft</span><span class="fp-price">$979,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$888,407</span>
+        <a href="../buildings/akra.html?plan=akra-619" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2026" data-sqft="647" data-price="1054900" id="akra-akra-647" onclick="openModal('akra-akra-647')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-647-480.avif 480w, ../buildings/images/plans/akra/akra-647-800.avif 800w, ../buildings/images/plans/akra/akra-647-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-647-480.webp 480w, ../buildings/images/plans/akra/akra-647-800.webp 800w, ../buildings/images/plans/akra/akra-647-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-647.jpg" alt="AKRA The 647 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 647 · Levels 8–11</div>
         <div class="fp-type">2 Bedroom</div>
-        <div class="fp-meta">
-          <div class="fp-meta-row"><span class="fp-sqft">690 sq ft</span><span class="fp-price">$1,109,900</span></div>
-          <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$998,910</span>
-        </div>
-        <a href="../buildings/akra.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <div class="fp-exposure">North / West · 65 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">647 sq ft</span><span class="fp-price">$1,054,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$954,779</span>
+        <a href="../buildings/akra.html?plan=akra-647" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-sqft="739" data-closing="2026" onclick="openModal('ak-4')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/akra-fp-4-600.avif 600w, images/akra-fp-4-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/akra-fp-4-600.webp 600w, images/akra-fp-4-1200.webp 1200w"><img src="images/akra-fp-4.jpg" alt="Suite 904/1004 Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2026" data-sqft="690" data-price="1154900" id="akra-akra-690" onclick="openModal('akra-akra-690')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-690-480.avif 480w, ../buildings/images/plans/akra/akra-690-800.avif 800w, ../buildings/images/plans/akra/akra-690-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-690-480.webp 480w, ../buildings/images/plans/akra/akra-690-800.webp 800w, ../buildings/images/plans/akra/akra-690-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-690.jpg" alt="AKRA The 690 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">AKRA</div>
-        <div class="fp-suite">Suite 904/1004 &middot; 2 Bedroom</div>
+        <div class="fp-suite">The 690 · Levels 12–LPH</div>
         <div class="fp-type">2 Bedroom</div>
-        <div class="fp-meta">
-          <div class="fp-meta-row"><span class="fp-sqft">739 sq ft</span><span class="fp-price">$1,144,900</span></div>
-          <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,030,410</span>
-        </div>
-        <a href="../buildings/akra.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <div class="fp-exposure">South / West · 123 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">690 sq ft</span><span class="fp-price">$1,154,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,043,274</span>
+        <a href="../buildings/akra.html?plan=akra-690" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-sqft="882" data-closing="2026" onclick="openModal('ak-5')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/akra-fp-5-600.avif 600w, images/akra-fp-5-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/akra-fp-5-600.webp 600w, images/akra-fp-5-1200.webp 1200w"><img src="images/akra-fp-5.jpg" alt="Suite 1809 Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2026" data-sqft="739" data-price="1144900" id="akra-akra-739" onclick="openModal('akra-akra-739')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-739-480.avif 480w, ../buildings/images/plans/akra/akra-739-800.avif 800w, ../buildings/images/plans/akra/akra-739-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-739-480.webp 480w, ../buildings/images/plans/akra/akra-739-800.webp 800w, ../buildings/images/plans/akra/akra-739-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-739.jpg" alt="AKRA The 739 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">AKRA</div>
-        <div class="fp-suite">Suite 1809 &middot; 2 Bedroom</div>
+        <div class="fp-suite">The 739 · Levels 9–10</div>
         <div class="fp-type">2 Bedroom</div>
-        <div class="fp-meta">
-          <div class="fp-meta-row"><span class="fp-sqft">882 sq ft</span><span class="fp-price">$1,534,900</span></div>
-          <span class="fp-offers">Open to offers</span>
-        </div>
-        <a href="../buildings/akra.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <div class="fp-exposure">North / East · 54 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">739 sq ft</span><span class="fp-price">$1,144,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,034,425</span>
+        <a href="../buildings/akra.html?plan=akra-739" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-sqft="926" data-closing="2026" onclick="openModal('ak-6')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/akra-fp-6-600.avif 600w, images/akra-fp-6-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/akra-fp-6-600.webp 600w, images/akra-fp-6-1200.webp 1200w"><img src="images/akra-fp-6.jpg" alt="Suite 801-1701 Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2026" data-sqft="882" data-price="1534900" id="akra-akra-882" onclick="openModal('akra-akra-882')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-882-480.avif 480w, ../buildings/images/plans/akra/akra-882-800.avif 800w, ../buildings/images/plans/akra/akra-882-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-882-480.webp 480w, ../buildings/images/plans/akra/akra-882-800.webp 800w, ../buildings/images/plans/akra/akra-882-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-882.jpg" alt="AKRA The 882 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">AKRA</div>
-        <div class="fp-suite">Suite 801-1701 &middot; 2 Bedroom</div>
+        <div class="fp-suite">The 882 · Level 18</div>
         <div class="fp-type">2 Bedroom</div>
-        <div class="fp-meta">
-          <div class="fp-meta-row"><span class="fp-sqft">926 sq ft</span><span class="fp-price">$1,529,900</span></div>
-          <span class="fp-offers">Open to offers</span>
-        </div>
-        <a href="../buildings/akra.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <div class="fp-exposure">West · 239 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">882 sq ft</span><span class="fp-price">$1,534,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,379,558</span>
+        <a href="../buildings/akra.html?plan=akra-882" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-sqft="946" data-closing="2026" onclick="openModal('ak-7')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/akra-fp-7-600.avif 600w, images/akra-fp-7-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/akra-fp-7-600.webp 600w, images/akra-fp-7-1200.webp 1200w"><img src="images/akra-fp-7.jpg" alt="Suite 810 Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2026" data-sqft="926" data-price="1529900" id="akra-akra-926" onclick="openModal('akra-akra-926')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-926-480.avif 480w, ../buildings/images/plans/akra/akra-926-800.avif 800w, ../buildings/images/plans/akra/akra-926-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-926-480.webp 480w, ../buildings/images/plans/akra/akra-926-800.webp 800w, ../buildings/images/plans/akra/akra-926-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-926.jpg" alt="AKRA The 926 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">AKRA</div>
-        <div class="fp-suite">Suite 810 &middot; 3 Bedroom</div>
+        <div class="fp-suite">The 926 · Levels 8–17</div>
+        <div class="fp-type">2 Bedroom</div>
+        <div class="fp-exposure">West · 180 sq ft balconies</div>
+        <div class="fp-meta"><span class="fp-sqft">926 sq ft</span><span class="fp-price">$1,529,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,375,133</span>
+        <a href="../buildings/akra.html?plan=akra-926" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+      </div>
+    </div>
+
+    <div class="fp-card" data-closing="2026" data-sqft="946" data-price="1419900" id="akra-akra-946" onclick="openModal('akra-akra-946')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-946-480.avif 480w, ../buildings/images/plans/akra/akra-946-800.avif 800w, ../buildings/images/plans/akra/akra-946-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-946-480.webp 480w, ../buildings/images/plans/akra/akra-946-800.webp 800w, ../buildings/images/plans/akra/akra-946-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-946.jpg" alt="AKRA The 946 floor plan" loading="lazy" decoding="async"></picture></div>
+      <div class="fp-info">
+        <div class="fp-building-tag">AKRA</div>
+        <div class="fp-suite">The 946 · Levels 8–11</div>
         <div class="fp-type">3 Bedroom</div>
-        <div class="fp-meta">
-          <div class="fp-meta-row"><span class="fp-sqft">946 sq ft</span><span class="fp-price">$1,419,900</span></div>
-          <span class="fp-offers">Open to offers</span>
-        </div>
-        <a href="../buildings/akra.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <div class="fp-exposure">South / West · 187 sq ft balconies</div>
+        <div class="fp-meta"><span class="fp-sqft">946 sq ft</span><span class="fp-price">$1,419,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,277,788</span>
+        <a href="../buildings/akra.html?plan=akra-946" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-sqft="1097" data-closing="2026" onclick="openModal('ak-8')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/akra-fp-8-600.avif 600w, images/akra-fp-8-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/akra-fp-8-600.webp 600w, images/akra-fp-8-1200.webp 1200w"><img src="images/akra-fp-8.jpg" alt="Suite LPH06 Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2026" data-sqft="1097" data-price="1869900" id="akra-akra-1097" onclick="openModal('akra-akra-1097')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-1097-480.avif 480w, ../buildings/images/plans/akra/akra-1097-800.avif 800w, ../buildings/images/plans/akra/akra-1097-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-1097-480.webp 480w, ../buildings/images/plans/akra/akra-1097-800.webp 800w, ../buildings/images/plans/akra/akra-1097-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-1097.jpg" alt="AKRA The 1097 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">AKRA</div>
-        <div class="fp-suite">Suite LPH06 &middot; 2 Bed + Den</div>
-        <div class="fp-type">2 Bed + Den</div>
-        <div class="fp-meta">
-          <div class="fp-meta-row"><span class="fp-sqft">1,097 sq ft</span><span class="fp-price">$1,869,900</span></div>
-          <span class="fp-offers">Open to offers</span>
-        </div>
-        <a href="../buildings/akra.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <div class="fp-suite">The 1097</div>
+        <div class="fp-type">2 Bedroom + Den</div>
+        <div class="fp-exposure">Lower penthouse · South / West · 243 sq ft balconies</div>
+        <div class="fp-meta"><span class="fp-sqft">1,097 sq ft</span><span class="fp-price">$1,869,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,676,018</span>
+        <a href="../buildings/akra.html?plan=akra-1097" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-sqft="1203" data-closing="2026" onclick="openModal('ak-9')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/akra-fp-9-600.avif 600w, images/akra-fp-9-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/akra-fp-9-600.webp 600w, images/akra-fp-9-1200.webp 1200w"><img src="images/akra-fp-9.jpg" alt="Suite 1508 Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2026" data-sqft="1168" data-price="1489900" id="akra-akra-1168" onclick="openModal('akra-akra-1168')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-1168-480.avif 480w, ../buildings/images/plans/akra/akra-1168-800.avif 800w, ../buildings/images/plans/akra/akra-1168-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-1168-480.webp 480w, ../buildings/images/plans/akra/akra-1168-800.webp 800w, ../buildings/images/plans/akra/akra-1168-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-1168.jpg" alt="AKRA The 1168 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">AKRA</div>
-        <div class="fp-suite">Suite 1508 &middot; 3 Bedroom</div>
+        <div class="fp-suite">The 1168 · Levels 4–6</div>
         <div class="fp-type">3 Bedroom</div>
-        <div class="fp-meta">
-          <div class="fp-meta-row"><span class="fp-sqft">1,203 sq ft</span><span class="fp-price">$1,974,900</span></div>
-          <span class="fp-offers">Open to offers</span>
-        </div>
-        <a href="../buildings/akra.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <div class="fp-exposure">South / North · 106 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">1,168 sq ft</span><span class="fp-price">$1,489,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,339,735</span>
+        <a href="../buildings/akra.html?plan=akra-1168" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-sqft="1722" data-closing="2026" onclick="openModal('ak-10')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/akra-fp-10-600.avif 600w, images/akra-fp-10-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/akra-fp-10-600.webp 600w, images/akra-fp-10-1200.webp 1200w"><img src="images/akra-fp-10.jpg" alt="Suite LPH02 Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2026" data-sqft="1203" data-price="1974900" id="akra-akra-1203" onclick="openModal('akra-akra-1203')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-1203-480.avif 480w, ../buildings/images/plans/akra/akra-1203-800.avif 800w, ../buildings/images/plans/akra/akra-1203-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/akra/akra-1203-480.webp 480w, ../buildings/images/plans/akra/akra-1203-800.webp 800w, ../buildings/images/plans/akra/akra-1203-1280.webp 1280w"><img src="../buildings/images/plans/akra/akra-1203.jpg" alt="AKRA The 1203 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">AKRA</div>
-        <div class="fp-suite">Suite LPH02 &middot; 3 Bedroom</div>
+        <div class="fp-suite">The 1203 · Level 15</div>
         <div class="fp-type">3 Bedroom</div>
-        <div class="fp-meta">
-          <div class="fp-meta-row"><span class="fp-sqft">1,722 sq ft</span><span class="fp-price">$2,599,900</span></div>
-          <span class="fp-offers">Open to offers</span>
-        </div>
-        <a href="../buildings/akra.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <div class="fp-exposure">South / West · 252 sq ft balconies</div>
+        <div class="fp-meta"><span class="fp-sqft">1,203 sq ft</span><span class="fp-price">$1,974,900</span></div>
+        <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,768,938</span>
+        <a href="../buildings/akra.html?plan=akra-1203" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
+
   </div>
 </div>
 
@@ -342,16 +475,25 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 
 <script>
   const plans = {
-    'ak-1':  { building: 'AKRA', suite: 'Suite PH01', type: '1 Bedroom', size: '528 sq ft', price: '$899,900', rebate: '$809,910', openOffers: false, img: 'images/akra-fp-1.jpg', buildingLink: '../buildings/akra.html' },
-    'ak-2':  { building: 'AKRA', suite: 'Suite 310/611', type: '1 Bed + Den', size: '619 sq ft', price: '$974,900', rebate: '$877,410', openOffers: false, img: 'images/akra-fp-2.jpg', buildingLink: '../buildings/akra.html' },
-    'ak-3':  { building: 'AKRA', suite: 'Suite 1209', type: '2 Bedroom', size: '690 sq ft', price: '$1,109,900', rebate: '$998,910', openOffers: false, img: 'images/akra-fp-3.jpg', buildingLink: '../buildings/akra.html' },
-    'ak-4':  { building: 'AKRA', suite: 'Suite 904/1004', type: '2 Bedroom', size: '739 sq ft', price: '$1,144,900', rebate: '$1,030,410', openOffers: false, img: 'images/akra-fp-4.jpg', buildingLink: '../buildings/akra.html' },
-    'ak-5':  { building: 'AKRA', suite: 'Suite 1809', type: '2 Bedroom', size: '882 sq ft', price: '$1,534,900', rebate: null, openOffers: true, img: 'images/akra-fp-5.jpg', buildingLink: '../buildings/akra.html' },
-    'ak-6':  { building: 'AKRA', suite: 'Suite 801-1701', type: '2 Bedroom', size: '926 sq ft', price: '$1,529,900', rebate: null, openOffers: true, img: 'images/akra-fp-6.jpg', buildingLink: '../buildings/akra.html' },
-    'ak-7':  { building: 'AKRA', suite: 'Suite 810', type: '3 Bedroom', size: '946 sq ft', price: '$1,419,900', rebate: null, openOffers: true, img: 'images/akra-fp-7.jpg', buildingLink: '../buildings/akra.html' },
-    'ak-8':  { building: 'AKRA', suite: 'Suite LPH06', type: '2 Bed + Den', size: '1,097 sq ft', price: '$1,869,900', rebate: null, openOffers: true, img: 'images/akra-fp-8.jpg', buildingLink: '../buildings/akra.html' },
-    'ak-9':  { building: 'AKRA', suite: 'Suite 1508', type: '3 Bedroom', size: '1,203 sq ft', price: '$1,974,900', rebate: null, openOffers: true, img: 'images/akra-fp-9.jpg', buildingLink: '../buildings/akra.html' },
-    'ak-10': { building: 'AKRA', suite: 'Suite LPH02', type: '3 Bedroom', size: '1,722 sq ft', price: '$2,599,900', rebate: null, openOffers: true, img: 'images/akra-fp-10.jpg', buildingLink: '../buildings/akra.html' }
+    'akra-akra-407': { building: 'AKRA', suite: 'The 407', type: '1 Bedroom', size: '407 sq ft', exposure: 'West · 143 sq ft terrace', floors: 'Level 3', price: '$674,900', promo: null, savings: null, img: '../buildings/images/plans/akra/akra-407.jpg', buildingUrl: '../buildings/akra.html?plan=akra-407' },
+    'akra-akra-452': { building: 'AKRA', suite: 'The 452', type: '1 Bedroom', size: '452 sq ft', exposure: 'West · 61 sq ft balcony', floors: 'Levels 8–17', price: '$755,900', promo: null, savings: null, img: '../buildings/images/plans/akra/akra-452.jpg', buildingUrl: '../buildings/akra.html?plan=akra-452' },
+    'akra-akra-474': { building: 'AKRA', suite: 'The 474', type: '1 Bedroom', size: '474 sq ft', exposure: 'West · 177 sq ft terrace', floors: 'Level 3', price: '$784,900', promo: null, savings: null, img: '../buildings/images/plans/akra/akra-474.jpg', buildingUrl: '../buildings/akra.html?plan=akra-474' },
+    'akra-akra-487': { building: 'AKRA', suite: 'The 487', type: '1 Bedroom', size: '487 sq ft', exposure: 'West · 117 sq ft balcony', floors: 'Levels 8–11', price: '$819,900', promo: null, savings: null, img: '../buildings/images/plans/akra/akra-487.jpg', buildingUrl: '../buildings/akra.html?plan=akra-487' },
+    'akra-akra-512': { building: 'AKRA', suite: 'The 512', type: '1 Bedroom', size: '512 sq ft', exposure: 'South · 129 sq ft balcony', floors: 'Levels 12–LPH', price: '$894,900', promo: null, savings: null, img: '../buildings/images/plans/akra/akra-512.jpg', buildingUrl: '../buildings/akra.html?plan=akra-512' },
+    'akra-akra-523': { building: 'AKRA', suite: 'The 523', type: '1 Bedroom', size: '523 sq ft', exposure: 'East · 97 sq ft balcony', floors: 'Levels 6–19', price: '$866,900', promo: null, savings: null, img: '../buildings/images/plans/akra/akra-523.jpg', buildingUrl: '../buildings/akra.html?plan=akra-523' },
+    'akra-akra-528': { building: 'AKRA', suite: 'The 528', type: '1 Bedroom', size: '528 sq ft', exposure: 'North / West · 415 sq ft terrace', floors: 'Penthouse', price: '$899,900', promo: null, savings: null, img: '../buildings/images/plans/akra/akra-528.jpg', buildingUrl: '../buildings/akra.html?plan=akra-528' },
+    'akra-akra-557': { building: 'AKRA', suite: 'The 557', type: '1 Bedroom + Den', size: '557 sq ft', exposure: 'East · 43 sq ft balcony', floors: 'Levels 6–LPH', price: '$909,900', promo: null, savings: null, img: '../buildings/images/plans/akra/akra-557.jpg', buildingUrl: '../buildings/akra.html?plan=akra-557' },
+    'akra-akra-576': { building: 'AKRA', suite: 'The 576', type: '1 Bedroom + Den', size: '576 sq ft', exposure: 'East · 46 sq ft balcony', floors: 'Levels 8–11', price: '$934,900', promo: null, savings: null, img: '../buildings/images/plans/akra/akra-576.jpg', buildingUrl: '../buildings/akra.html?plan=akra-576' },
+    'akra-akra-619': { building: 'AKRA', suite: 'The 619', type: '1 Bedroom + Den', size: '619 sq ft', exposure: 'South · 51 sq ft balcony', floors: 'Levels 3–6', price: '$979,900', promo: null, savings: null, img: '../buildings/images/plans/akra/akra-619.jpg', buildingUrl: '../buildings/akra.html?plan=akra-619' },
+    'akra-akra-647': { building: 'AKRA', suite: 'The 647', type: '2 Bedroom', size: '647 sq ft', exposure: 'North / West · 65 sq ft balcony', floors: 'Levels 8–11', price: '$1,054,900', promo: null, savings: null, img: '../buildings/images/plans/akra/akra-647.jpg', buildingUrl: '../buildings/akra.html?plan=akra-647' },
+    'akra-akra-690': { building: 'AKRA', suite: 'The 690', type: '2 Bedroom', size: '690 sq ft', exposure: 'South / West · 123 sq ft balcony', floors: 'Levels 12–LPH', price: '$1,154,900', promo: null, savings: null, img: '../buildings/images/plans/akra/akra-690.jpg', buildingUrl: '../buildings/akra.html?plan=akra-690' },
+    'akra-akra-739': { building: 'AKRA', suite: 'The 739', type: '2 Bedroom', size: '739 sq ft', exposure: 'North / East · 54 sq ft balcony', floors: 'Levels 9–10', price: '$1,144,900', promo: null, savings: null, img: '../buildings/images/plans/akra/akra-739.jpg', buildingUrl: '../buildings/akra.html?plan=akra-739' },
+    'akra-akra-882': { building: 'AKRA', suite: 'The 882', type: '2 Bedroom', size: '882 sq ft', exposure: 'West · 239 sq ft balcony', floors: 'Level 18', price: '$1,534,900', promo: null, savings: null, img: '../buildings/images/plans/akra/akra-882.jpg', buildingUrl: '../buildings/akra.html?plan=akra-882' },
+    'akra-akra-926': { building: 'AKRA', suite: 'The 926', type: '2 Bedroom', size: '926 sq ft', exposure: 'West · 180 sq ft balconies', floors: 'Levels 8–17', price: '$1,529,900', promo: null, savings: null, img: '../buildings/images/plans/akra/akra-926.jpg', buildingUrl: '../buildings/akra.html?plan=akra-926' },
+    'akra-akra-946': { building: 'AKRA', suite: 'The 946', type: '3 Bedroom', size: '946 sq ft', exposure: 'South / West · 187 sq ft balconies', floors: 'Levels 8–11', price: '$1,419,900', promo: null, savings: null, img: '../buildings/images/plans/akra/akra-946.jpg', buildingUrl: '../buildings/akra.html?plan=akra-946' },
+    'akra-akra-1097': { building: 'AKRA', suite: 'The 1097', type: '2 Bedroom + Den', size: '1,097 sq ft', exposure: 'Lower penthouse · South / West · 243 sq ft balconies', floors: '', price: '$1,869,900', promo: null, savings: null, img: '../buildings/images/plans/akra/akra-1097.jpg', buildingUrl: '../buildings/akra.html?plan=akra-1097' },
+    'akra-akra-1168': { building: 'AKRA', suite: 'The 1168', type: '3 Bedroom', size: '1,168 sq ft', exposure: 'South / North · 106 sq ft balcony', floors: 'Levels 4–6', price: '$1,489,900', promo: null, savings: null, img: '../buildings/images/plans/akra/akra-1168.jpg', buildingUrl: '../buildings/akra.html?plan=akra-1168' },
+    'akra-akra-1203': { building: 'AKRA', suite: 'The 1203', type: '3 Bedroom', size: '1,203 sq ft', exposure: 'South / West · 252 sq ft balconies', floors: 'Level 15', price: '$1,974,900', promo: null, savings: null, img: '../buildings/images/plans/akra/akra-1203.jpg', buildingUrl: '../buildings/akra.html?plan=akra-1203' },
   };
 
   var planKeys = Object.keys(plans);

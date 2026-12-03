@@ -107,6 +107,22 @@
     .fp-meta:has(.fp-rebate) .fp-price,
     .fp-meta:has(.fp-rebate) .fp-price-promo { font-family: inherit !important; font-weight: 400 !important; font-size: 0.82rem !important; color: var(--text-mid, #4a4a46) !important; }
     /* price-emphasis:end */
+
+    /* compact-top: the floor plans start near the top of the screen */
+    .page-header { padding: 1.5rem 3rem 1.25rem; display: grid; grid-template-columns: 1fr auto; column-gap: 3rem; align-items: end; }
+    .page-header > *:not(.page-stats) { grid-column: 1; }
+    .page-header .page-eyebrow { margin-bottom: 0.4rem; }
+    .page-header .page-title { font-size: clamp(1.9rem, 3vw, 2.6rem); margin-bottom: 0.4rem; }
+    .page-header .page-desc { font-size: 0.88rem; line-height: 1.55; max-width: 640px; }
+    .page-header .page-stats { grid-column: 2; grid-row: 1 / span 4; margin-top: 0; gap: 2rem; }
+    .sqft-section { padding-top: 1.5rem; }
+    .sqft-header { margin-bottom: 1rem; padding-bottom: 0.75rem; }
+    @media (max-width: 900px) {
+      .page-header { grid-template-columns: 1fr; padding: 1.25rem 1.25rem 1rem; }
+      .page-header .page-stats { grid-column: 1; grid-row: auto; margin-top: 0.9rem; gap: 1.5rem; }
+      .sqft-section { padding-top: 1.25rem; }
+    }
+    /* end compact-top */
   </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -161,7 +177,7 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 <div class="sqft-section">
   <div class="sqft-header">
     <div class="sqft-title">Floor <em>Plans</em></div>
-    <div class="sqft-count">58 floor plans</div>
+    <div class="sqft-count">29 floor plans</div>
   </div>
 
   <div class="filter-row">
@@ -198,354 +214,383 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
   <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:2rem; font-style: normal;">HST is included in the purchase price. All suites qualify for the <span style="color:#002244;"></span>.</div>
 
   <div class="fp-grid" id="fp-grid">
-    <div class="fp-card" data-price="589900" data-sqft="477" data-closing="2029" onclick="openModal('t-1')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-1-600.avif 600w, images/8 Temple Floor Plans 2026.pdf-1-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-1-600.webp 600w, images/8 Temple Floor Plans 2026.pdf-1-1200.webp 1200w"><img src="images/8 Temple Floor Plans 2026.pdf-1.jpg" alt="477 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+    <div class="fp-card" data-closing="2029" data-sqft="477" data-price="589900" id="8-temple-477" onclick="openModal('8-temple-477')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/477-480.avif 480w, ../buildings/images/plans/8-temple/477-800.avif 800w, ../buildings/images/plans/8-temple/477-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/477-480.webp 480w, ../buildings/images/plans/8-temple/477-800.webp 800w, ../buildings/images/plans/8-temple/477-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/477.jpg" alt="8 Temple Plan 477 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">477 sq ft Suite</div>
+        <div class="fp-suite">Plan 477</div>
         <div class="fp-type">1 Bedroom + Den</div>
-        <div class="fp-exposure">North &middot; Balcony 143 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">477 sq ft</span><span class="fp-price"><s>$719,900</s> <span class="fp-price-promo">$589,900</span></span></div>
+        <div class="fp-exposure">First floor · North · 143 sq ft terrace</div>
+        <div class="fp-meta"><span class="fp-sqft">477 sq ft</span><span class="fp-price">$589,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$530,910</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=477" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="589900" data-sqft="489" data-closing="2029" onclick="openModal('t-2')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-2-600.avif 600w, images/8 Temple Floor Plans 2026.pdf-2-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-2-600.webp 600w, images/8 Temple Floor Plans 2026.pdf-2-1200.webp 1200w"><img src="images/8 Temple Floor Plans 2026.pdf-2.jpg" alt="489 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="489" data-price="589900" id="8-temple-489" onclick="openModal('8-temple-489')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/489-480.avif 480w, ../buildings/images/plans/8-temple/489-800.avif 800w, ../buildings/images/plans/8-temple/489-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/489-480.webp 480w, ../buildings/images/plans/8-temple/489-800.webp 800w, ../buildings/images/plans/8-temple/489-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/489.jpg" alt="8 Temple Plan 489 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">489 sq ft Suite</div>
+        <div class="fp-suite">Plan 489</div>
         <div class="fp-type">1 Bedroom + Den</div>
-        <div class="fp-exposure">North &middot; Balcony 143 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">489 sq ft</span><span class="fp-price"><s>$719,900</s> <span class="fp-price-promo">$589,900</span></span></div>
+        <div class="fp-exposure">First floor · North · 143 sq ft terrace</div>
+        <div class="fp-meta"><span class="fp-sqft">489 sq ft</span><span class="fp-price">$589,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$530,910</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=489" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="594900" data-sqft="506" data-closing="2029" onclick="openModal('t-3')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-3-600.avif 600w, images/8 Temple Floor Plans 2026.pdf-3-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-3-600.webp 600w, images/8 Temple Floor Plans 2026.pdf-3-1200.webp 1200w"><img src="images/8 Temple Floor Plans 2026.pdf-3.jpg" alt="506 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="506" data-price="594900" id="8-temple-506" onclick="openModal('8-temple-506')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/506-480.avif 480w, ../buildings/images/plans/8-temple/506-800.avif 800w, ../buildings/images/plans/8-temple/506-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/506-480.webp 480w, ../buildings/images/plans/8-temple/506-800.webp 800w, ../buildings/images/plans/8-temple/506-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/506.jpg" alt="8 Temple Plan 506 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">506 sq ft Suite</div>
+        <div class="fp-suite">Plan 506</div>
         <div class="fp-type">1 Bedroom</div>
-        <div class="fp-exposure">East &middot; Balcony 55 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">506 sq ft</span><span class="fp-price"><s>$714,900</s> <span class="fp-price-promo">$594,900</span></span></div>
+        <div class="fp-exposure">Second floor · East · 55 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">506 sq ft</span><span class="fp-price">$594,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$535,410</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=506" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="599900" data-sqft="527" data-closing="2029" onclick="openModal('t-4')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-4-600.avif 600w, images/8 Temple Floor Plans 2026.pdf-4-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-4-600.webp 600w, images/8 Temple Floor Plans 2026.pdf-4-1200.webp 1200w"><img src="images/8 Temple Floor Plans 2026.pdf-4.jpg" alt="527 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="527" data-price="599900" id="8-temple-527" onclick="openModal('8-temple-527')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/527-480.avif 480w, ../buildings/images/plans/8-temple/527-800.avif 800w, ../buildings/images/plans/8-temple/527-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/527-480.webp 480w, ../buildings/images/plans/8-temple/527-800.webp 800w, ../buildings/images/plans/8-temple/527-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/527.jpg" alt="8 Temple Plan 527 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">527 sq ft Suite</div>
+        <div class="fp-suite">Plan 527</div>
         <div class="fp-type">1 Bedroom</div>
-        <div class="fp-exposure">East &middot; Balcony 55 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">527 sq ft</span><span class="fp-price"><s>$724,900</s> <span class="fp-price-promo">$599,900</span></span></div>
+        <div class="fp-exposure">Second floor · East · 55 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">527 sq ft</span><span class="fp-price">$599,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$539,910</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=527" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="739900" data-sqft="563" data-closing="2029" onclick="openModal('t-5')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-5-600.avif 600w, images/8 Temple Floor Plans 2026.pdf-5-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-5-600.webp 600w, images/8 Temple Floor Plans 2026.pdf-5-1200.webp 1200w"><img src="images/8 Temple Floor Plans 2026.pdf-5.jpg" alt="563 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="563" data-price="739900" id="8-temple-563" onclick="openModal('8-temple-563')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/563-480.avif 480w, ../buildings/images/plans/8-temple/563-800.avif 800w, ../buildings/images/plans/8-temple/563-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/563-480.webp 480w, ../buildings/images/plans/8-temple/563-800.webp 800w, ../buildings/images/plans/8-temple/563-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/563.jpg" alt="8 Temple Plan 563 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">563 sq ft Suite</div>
+        <div class="fp-suite">Plan 563</div>
         <div class="fp-type">1 Bedroom + Den</div>
-        <div class="fp-exposure">North &middot; Balcony 100 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">563 sq ft</span><span class="fp-price"><s>$829,900</s> <span class="fp-price-promo">$739,900</span></span></div>
+        <div class="fp-exposure">Thirteenth floor · North · 100 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">563 sq ft</span><span class="fp-price">$739,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$665,910</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=563" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="804900" data-sqft="638" data-closing="2029" onclick="openModal('t-6')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-6-600.avif 600w, images/8 Temple Floor Plans 2026.pdf-6-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-6-600.webp 600w, images/8 Temple Floor Plans 2026.pdf-6-1200.webp 1200w"><img src="images/8 Temple Floor Plans 2026.pdf-6.jpg" alt="638 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="638" data-price="804900" id="8-temple-638" onclick="openModal('8-temple-638')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/638-480.avif 480w, ../buildings/images/plans/8-temple/638-800.avif 800w, ../buildings/images/plans/8-temple/638-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/638-480.webp 480w, ../buildings/images/plans/8-temple/638-800.webp 800w, ../buildings/images/plans/8-temple/638-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/638.jpg" alt="8 Temple Plan 638 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">638 sq ft Suite</div>
+        <div class="fp-suite">Plan 638</div>
         <div class="fp-type">1 Bedroom + Den</div>
-        <div class="fp-exposure">North &middot; Balcony 100 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">638 sq ft</span><span class="fp-price"><s>$884,900</s> <span class="fp-price-promo">$804,900</span></span></div>
+        <div class="fp-exposure">Fifth floor · North · 100 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">638 sq ft</span><span class="fp-price">$804,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$724,410</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=638" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="819900" data-sqft="647" data-closing="2029" onclick="openModal('t-7')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-7-600.avif 600w, images/8 Temple Floor Plans 2026.pdf-7-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-7-600.webp 600w, images/8 Temple Floor Plans 2026.pdf-7-1200.webp 1200w"><img src="images/8 Temple Floor Plans 2026.pdf-7.jpg" alt="647 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="647" data-price="819900" id="8-temple-647" onclick="openModal('8-temple-647')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/647-480.avif 480w, ../buildings/images/plans/8-temple/647-800.avif 800w, ../buildings/images/plans/8-temple/647-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/647-480.webp 480w, ../buildings/images/plans/8-temple/647-800.webp 800w, ../buildings/images/plans/8-temple/647-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/647.jpg" alt="8 Temple Plan 647 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">647 sq ft Suite</div>
+        <div class="fp-suite">Plan 647</div>
         <div class="fp-type">1 Bedroom + Den</div>
-        <div class="fp-exposure">North &middot; Balcony 100 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">647 sq ft</span><span class="fp-price"><s>$899,900</s> <span class="fp-price-promo">$819,900</span></span></div>
+        <div class="fp-exposure">Fifth floor · North · 100 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">647 sq ft</span><span class="fp-price">$819,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$737,910</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=647" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="819900" data-sqft="650" data-closing="2029" onclick="openModal('t-8')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-8-600.avif 600w, images/8 Temple Floor Plans 2026.pdf-8-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-8-600.webp 600w, images/8 Temple Floor Plans 2026.pdf-8-1200.webp 1200w"><img src="images/8 Temple Floor Plans 2026.pdf-8.jpg" alt="650 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="650" data-price="819900" id="8-temple-650" onclick="openModal('8-temple-650')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/650-480.avif 480w, ../buildings/images/plans/8-temple/650-800.avif 800w, ../buildings/images/plans/8-temple/650-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/650-480.webp 480w, ../buildings/images/plans/8-temple/650-800.webp 800w, ../buildings/images/plans/8-temple/650-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/650.jpg" alt="8 Temple Plan 650 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">650 sq ft Suite</div>
+        <div class="fp-suite">Plan 650</div>
         <div class="fp-type">1 Bedroom + Den</div>
-        <div class="fp-exposure">North &middot; Balcony 100 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">650 sq ft</span><span class="fp-price"><s>$899,900</s> <span class="fp-price-promo">$819,900</span></span></div>
+        <div class="fp-exposure">Fifth floor · North · 100 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">650 sq ft</span><span class="fp-price">$819,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$737,910</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=650" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="799900" data-sqft="677" data-closing="2029" onclick="openModal('t-9')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-9-600.avif 600w, images/8 Temple Floor Plans 2026.pdf-9-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-9-600.webp 600w, images/8 Temple Floor Plans 2026.pdf-9-1200.webp 1200w"><img src="images/8 Temple Floor Plans 2026.pdf-9.jpg" alt="677 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="677" data-price="799900" id="8-temple-677" onclick="openModal('8-temple-677')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/677-480.avif 480w, ../buildings/images/plans/8-temple/677-800.avif 800w, ../buildings/images/plans/8-temple/677-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/677-480.webp 480w, ../buildings/images/plans/8-temple/677-800.webp 800w, ../buildings/images/plans/8-temple/677-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/677.jpg" alt="8 Temple Plan 677 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">677 sq ft Suite</div>
+        <div class="fp-suite">Plan 677</div>
         <div class="fp-type">2 Bedroom</div>
-        <div class="fp-exposure">South &middot; Balcony 50 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">677 sq ft</span><span class="fp-price"><s>$934,900</s> <span class="fp-price-promo">$799,900</span></span></div>
+        <div class="fp-exposure">Second floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">677 sq ft</span><span class="fp-price">$799,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$719,910</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=677" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="1024000" data-sqft="700" data-closing="2029" onclick="openModal('t-22')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8temple-700-13f-600.avif 600w, images/8temple-700-13f-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8temple-700-13f-600.webp 600w, images/8temple-700-13f-1200.webp 1200w"><img src="images/8temple-700-13f.jpg" alt="700 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="700" data-price="1024000" id="8-temple-700" onclick="openModal('8-temple-700')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/700-480.avif 480w, ../buildings/images/plans/8-temple/700-800.avif 800w, ../buildings/images/plans/8-temple/700-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/700-480.webp 480w, ../buildings/images/plans/8-temple/700-800.webp 800w, ../buildings/images/plans/8-temple/700-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/700.jpg" alt="8 Temple Plan 700 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">700 sq ft Suite</div>
+        <div class="fp-suite">Plan 700</div>
         <div class="fp-type">2 Bedroom</div>
-        <div class="fp-exposure">North West &middot; Terrace + balcony 229 sq ft</div>
+        <div class="fp-exposure">Thirteenth floor · North West · 229 sq ft terrace and balcony</div>
         <div class="fp-meta"><span class="fp-sqft">700 sq ft</span><span class="fp-price">$1,024,000</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$921,600</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=700" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="839900" data-sqft="707" data-closing="2029" onclick="openModal('t-10')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-10-600.avif 600w, images/8 Temple Floor Plans 2026.pdf-10-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-10-600.webp 600w, images/8 Temple Floor Plans 2026.pdf-10-1200.webp 1200w"><img src="images/8 Temple Floor Plans 2026.pdf-10.jpg" alt="707 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="707" data-price="839900" id="8-temple-707" onclick="openModal('8-temple-707')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/707-480.avif 480w, ../buildings/images/plans/8-temple/707-800.avif 800w, ../buildings/images/plans/8-temple/707-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/707-480.webp 480w, ../buildings/images/plans/8-temple/707-800.webp 800w, ../buildings/images/plans/8-temple/707-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/707.jpg" alt="8 Temple Plan 707 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">707 sq ft Suite</div>
+        <div class="fp-suite">Plan 707</div>
         <div class="fp-type">2 Bedroom</div>
-        <div class="fp-exposure">South &middot; Balcony 50 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">707 sq ft</span><span class="fp-price"><s>$959,900</s> <span class="fp-price-promo">$839,900</span></span></div>
+        <div class="fp-exposure">Third floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">707 sq ft</span><span class="fp-price">$839,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$755,910</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=707" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="989000" data-sqft="724" data-closing="2029" onclick="openModal('t-23')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8temple-724-600.avif 600w, images/8temple-724-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8temple-724-600.webp 600w, images/8temple-724-1200.webp 1200w"><img src="images/8temple-724.jpg" alt="724 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="724" data-price="989000" id="8-temple-724" onclick="openModal('8-temple-724')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/724-480.avif 480w, ../buildings/images/plans/8-temple/724-800.avif 800w, ../buildings/images/plans/8-temple/724-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/724-480.webp 480w, ../buildings/images/plans/8-temple/724-800.webp 800w, ../buildings/images/plans/8-temple/724-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/724.jpg" alt="8 Temple Plan 724 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">724 sq ft Suite</div>
+        <div class="fp-suite">Plan 724</div>
         <div class="fp-type">2 Bedroom</div>
-        <div class="fp-exposure">North West &middot; Balcony 100 sq ft</div>
+        <div class="fp-exposure">Sixth to ninth floors · North West · 100 sq ft balcony</div>
         <div class="fp-meta"><span class="fp-sqft">724 sq ft</span><span class="fp-price">$989,000</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$890,100</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=724" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="874900" data-sqft="726" data-closing="2029" onclick="openModal('t-11')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-11-600.avif 600w, images/8 Temple Floor Plans 2026.pdf-11-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-11-600.webp 600w, images/8 Temple Floor Plans 2026.pdf-11-1200.webp 1200w"><img src="images/8 Temple Floor Plans 2026.pdf-11.jpg" alt="726 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="726" data-price="874900" id="8-temple-726" onclick="openModal('8-temple-726')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/726-480.avif 480w, ../buildings/images/plans/8-temple/726-800.avif 800w, ../buildings/images/plans/8-temple/726-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/726-480.webp 480w, ../buildings/images/plans/8-temple/726-800.webp 800w, ../buildings/images/plans/8-temple/726-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/726.jpg" alt="8 Temple Plan 726 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">726 sq ft Suite</div>
+        <div class="fp-suite">Plan 726</div>
         <div class="fp-type">2 Bedroom</div>
-        <div class="fp-exposure">South &middot; Balcony 50 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">726 sq ft</span><span class="fp-price"><s>$974,900</s> <span class="fp-price-promo">$874,900</span></span></div>
+        <div class="fp-exposure">Second floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">726 sq ft</span><span class="fp-price">$874,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$787,410</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=726" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="964900" data-sqft="797" data-closing="2029" onclick="openModal('t-12')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-12-600.avif 600w, images/8 Temple Floor Plans 2026.pdf-12-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-12-600.webp 600w, images/8 Temple Floor Plans 2026.pdf-12-1200.webp 1200w"><img src="images/8 Temple Floor Plans 2026.pdf-12.jpg" alt="797 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="797" data-price="964900" id="8-temple-797" onclick="openModal('8-temple-797')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/797-480.avif 480w, ../buildings/images/plans/8-temple/797-800.avif 800w, ../buildings/images/plans/8-temple/797-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/797-480.webp 480w, ../buildings/images/plans/8-temple/797-800.webp 800w, ../buildings/images/plans/8-temple/797-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/797.jpg" alt="8 Temple Plan 797 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">797 sq ft Suite</div>
+        <div class="fp-suite">Plan 797</div>
         <div class="fp-type">2 Bedroom + Den</div>
-        <div class="fp-exposure">South &middot; Balcony 50 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">797 sq ft</span><span class="fp-price"><s>$1,064,900</s> <span class="fp-price-promo">$964,900</span></span></div>
+        <div class="fp-exposure">Third floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">797 sq ft</span><span class="fp-price">$964,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$868,410</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=797" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="974900" data-sqft="820" data-closing="2029" onclick="openModal('t-13')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-13-600.avif 600w, images/8 Temple Floor Plans 2026.pdf-13-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-13-600.webp 600w, images/8 Temple Floor Plans 2026.pdf-13-1200.webp 1200w"><img src="images/8 Temple Floor Plans 2026.pdf-13.jpg" alt="820 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="820" data-price="974900" id="8-temple-820" onclick="openModal('8-temple-820')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/820-480.avif 480w, ../buildings/images/plans/8-temple/820-800.avif 800w, ../buildings/images/plans/8-temple/820-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/820-480.webp 480w, ../buildings/images/plans/8-temple/820-800.webp 800w, ../buildings/images/plans/8-temple/820-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/820.jpg" alt="8 Temple Plan 820 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">820 sq ft Suite</div>
+        <div class="fp-suite">Plan 820</div>
         <div class="fp-type">2 Bedroom</div>
-        <div class="fp-exposure">South &middot; Balcony 50 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">820 sq ft</span><span class="fp-price"><s>$1,074,900</s> <span class="fp-price-promo">$974,900</span></span></div>
+        <div class="fp-exposure">Third floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">820 sq ft</span><span class="fp-price">$974,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$877,410</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=820" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="969900" data-sqft="821" data-closing="2029" onclick="openModal('t-14')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-14-600.avif 600w, images/8 Temple Floor Plans 2026.pdf-14-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-14-600.webp 600w, images/8 Temple Floor Plans 2026.pdf-14-1200.webp 1200w"><img src="images/8 Temple Floor Plans 2026.pdf-14.jpg" alt="821 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="821" data-price="969900" id="8-temple-821" onclick="openModal('8-temple-821')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/821-480.avif 480w, ../buildings/images/plans/8-temple/821-800.avif 800w, ../buildings/images/plans/8-temple/821-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/821-480.webp 480w, ../buildings/images/plans/8-temple/821-800.webp 800w, ../buildings/images/plans/8-temple/821-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/821.jpg" alt="8 Temple Plan 821 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">821 sq ft Suite</div>
+        <div class="fp-suite">Plan 821</div>
         <div class="fp-type">2 Bedroom + Den</div>
-        <div class="fp-exposure">South &middot; Balcony 50 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">821 sq ft</span><span class="fp-price"><s>$1,069,900</s> <span class="fp-price-promo">$969,900</span></span></div>
+        <div class="fp-exposure">Second floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">821 sq ft</span><span class="fp-price">$969,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$872,910</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=821" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="994900" data-sqft="842" data-closing="2029" onclick="openModal('t-15')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-15-600.avif 600w, images/8 Temple Floor Plans 2026.pdf-15-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-15-600.webp 600w, images/8 Temple Floor Plans 2026.pdf-15-1200.webp 1200w"><img src="images/8 Temple Floor Plans 2026.pdf-15.jpg" alt="842 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="842" data-price="994900" id="8-temple-842" onclick="openModal('8-temple-842')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/842-480.avif 480w, ../buildings/images/plans/8-temple/842-800.avif 800w, ../buildings/images/plans/8-temple/842-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/842-480.webp 480w, ../buildings/images/plans/8-temple/842-800.webp 800w, ../buildings/images/plans/8-temple/842-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/842.jpg" alt="8 Temple Plan 842 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">842 sq ft Suite</div>
+        <div class="fp-suite">Plan 842</div>
         <div class="fp-type">2 Bedroom + Den</div>
-        <div class="fp-exposure">South &middot; Balcony 50 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">842 sq ft</span><span class="fp-price"><s>$1,094,900</s> <span class="fp-price-promo">$994,900</span></span></div>
+        <div class="fp-exposure">Third floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">842 sq ft</span><span class="fp-price">$994,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$895,410</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=842" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="1014900" data-sqft="845" data-closing="2029" onclick="openModal('t-16')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-16-600.avif 600w, images/8 Temple Floor Plans 2026.pdf-16-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-16-600.webp 600w, images/8 Temple Floor Plans 2026.pdf-16-1200.webp 1200w"><img src="images/8 Temple Floor Plans 2026.pdf-16.jpg" alt="845 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="845" data-price="1014900" id="8-temple-845" onclick="openModal('8-temple-845')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/845-480.avif 480w, ../buildings/images/plans/8-temple/845-800.avif 800w, ../buildings/images/plans/8-temple/845-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/845-480.webp 480w, ../buildings/images/plans/8-temple/845-800.webp 800w, ../buildings/images/plans/8-temple/845-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/845.jpg" alt="8 Temple Plan 845 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">845 sq ft Suite</div>
+        <div class="fp-suite">Plan 845</div>
         <div class="fp-type">2 Bedroom + Den</div>
-        <div class="fp-exposure">South &middot; Balcony 50 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">845 sq ft</span><span class="fp-price"><s>$1,114,900</s> <span class="fp-price-promo">$1,014,900</span></span></div>
+        <div class="fp-exposure">Fourth floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">845 sq ft</span><span class="fp-price">$1,014,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$913,410</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=845" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="1029900" data-sqft="858" data-closing="2029" onclick="openModal('t-17')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-17-600.avif 600w, images/8 Temple Floor Plans 2026.pdf-17-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-17-600.webp 600w, images/8 Temple Floor Plans 2026.pdf-17-1200.webp 1200w"><img src="images/8 Temple Floor Plans 2026.pdf-17.jpg" alt="858 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="858" data-price="1029900" id="8-temple-858" onclick="openModal('8-temple-858')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/858-480.avif 480w, ../buildings/images/plans/8-temple/858-800.avif 800w, ../buildings/images/plans/8-temple/858-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/858-480.webp 480w, ../buildings/images/plans/8-temple/858-800.webp 800w, ../buildings/images/plans/8-temple/858-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/858.jpg" alt="8 Temple Plan 858 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">858 sq ft Suite</div>
+        <div class="fp-suite">Plan 858</div>
         <div class="fp-type">2 Bedroom</div>
-        <div class="fp-exposure">South West &middot; Balcony 50 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">858 sq ft</span><span class="fp-price"><s>$1,129,900</s> <span class="fp-price-promo">$1,029,900</span></span></div>
+        <div class="fp-exposure">Second floor · South West · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">858 sq ft</span><span class="fp-price">$1,029,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$926,910</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=858" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="1064900" data-sqft="883" data-closing="2029" onclick="openModal('t-18')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-18-600.avif 600w, images/8 Temple Floor Plans 2026.pdf-18-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-18-600.webp 600w, images/8 Temple Floor Plans 2026.pdf-18-1200.webp 1200w"><img src="images/8 Temple Floor Plans 2026.pdf-18.jpg" alt="883 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="883" data-price="1064900" id="8-temple-883" onclick="openModal('8-temple-883')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/883-480.avif 480w, ../buildings/images/plans/8-temple/883-800.avif 800w, ../buildings/images/plans/8-temple/883-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/883-480.webp 480w, ../buildings/images/plans/8-temple/883-800.webp 800w, ../buildings/images/plans/8-temple/883-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/883.jpg" alt="8 Temple Plan 883 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">883 sq ft Suite</div>
+        <div class="fp-suite">Plan 883</div>
         <div class="fp-type">2 Bedroom + Den</div>
-        <div class="fp-exposure">South &middot; Balcony 202 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">883 sq ft</span><span class="fp-price"><s>$1,164,900</s> <span class="fp-price-promo">$1,064,900</span></span></div>
+        <div class="fp-exposure">First floor · South · 202 sq ft terrace</div>
+        <div class="fp-meta"><span class="fp-sqft">883 sq ft</span><span class="fp-price">$1,064,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$958,410</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=883" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="1014900" data-sqft="890" data-closing="2029" onclick="openModal('t-19')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-19-600.avif 600w, images/8 Temple Floor Plans 2026.pdf-19-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-19-600.webp 600w, images/8 Temple Floor Plans 2026.pdf-19-1200.webp 1200w"><img src="images/8 Temple Floor Plans 2026.pdf-19.jpg" alt="890 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="890" data-price="1014900" id="8-temple-890" onclick="openModal('8-temple-890')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/890-480.avif 480w, ../buildings/images/plans/8-temple/890-800.avif 800w, ../buildings/images/plans/8-temple/890-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/890-480.webp 480w, ../buildings/images/plans/8-temple/890-800.webp 800w, ../buildings/images/plans/8-temple/890-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/890.jpg" alt="8 Temple Plan 890 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">890 sq ft Suite</div>
+        <div class="fp-suite">Plan 890</div>
         <div class="fp-type">2 Bedroom + Den</div>
-        <div class="fp-exposure">South &middot; Balcony 50 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">890 sq ft</span><span class="fp-price"><s>$1,114,900</s> <span class="fp-price-promo">$1,014,900</span></span></div>
+        <div class="fp-exposure">Second floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">890 sq ft</span><span class="fp-price">$1,014,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$913,410</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=890" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="1014900" data-sqft="894" data-closing="2029" onclick="openModal('t-20')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-20-600.avif 600w, images/8 Temple Floor Plans 2026.pdf-20-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-20-600.webp 600w, images/8 Temple Floor Plans 2026.pdf-20-1200.webp 1200w"><img src="images/8 Temple Floor Plans 2026.pdf-20.jpg" alt="894 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="894" data-price="1014900" id="8-temple-894" onclick="openModal('8-temple-894')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/894-480.avif 480w, ../buildings/images/plans/8-temple/894-800.avif 800w, ../buildings/images/plans/8-temple/894-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/894-480.webp 480w, ../buildings/images/plans/8-temple/894-800.webp 800w, ../buildings/images/plans/8-temple/894-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/894.jpg" alt="8 Temple Plan 894 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">894 sq ft Suite</div>
+        <div class="fp-suite">Plan 894</div>
         <div class="fp-type">2 Bedroom + Den</div>
-        <div class="fp-exposure">South &middot; Balcony 50 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">894 sq ft</span><span class="fp-price"><s>$1,114,900</s> <span class="fp-price-promo">$1,014,900</span></span></div>
+        <div class="fp-exposure">Second floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">894 sq ft</span><span class="fp-price">$1,014,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$913,410</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=894" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="1064900" data-sqft="912" data-closing="2029" onclick="openModal('t-21')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-21-600.avif 600w, images/8 Temple Floor Plans 2026.pdf-21-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8 Temple Floor Plans 2026.pdf-21-600.webp 600w, images/8 Temple Floor Plans 2026.pdf-21-1200.webp 1200w"><img src="images/8 Temple Floor Plans 2026.pdf-21.jpg" alt="912 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="912" data-price="1064900" id="8-temple-912" onclick="openModal('8-temple-912')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/912-480.avif 480w, ../buildings/images/plans/8-temple/912-800.avif 800w, ../buildings/images/plans/8-temple/912-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/912-480.webp 480w, ../buildings/images/plans/8-temple/912-800.webp 800w, ../buildings/images/plans/8-temple/912-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/912.jpg" alt="8 Temple Plan 912 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">912 sq ft Suite</div>
+        <div class="fp-suite">Plan 912</div>
         <div class="fp-type">2 Bedroom + Den</div>
-        <div class="fp-exposure">South &middot; Balcony 50 sq ft</div>
-        <div class="fp-meta"><span class="fp-sqft">912 sq ft</span><span class="fp-price"><s>$1,164,900</s> <span class="fp-price-promo">$1,064,900</span></span></div>
+        <div class="fp-exposure">Fourth floor · South · 50 sq ft balcony</div>
+        <div class="fp-meta"><span class="fp-sqft">912 sq ft</span><span class="fp-price">$1,064,900</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$958,410</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=912" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="1230000" data-sqft="980" data-closing="2029" onclick="openModal('t-24')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8temple-980-600.avif 600w, images/8temple-980-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8temple-980-600.webp 600w, images/8temple-980-1200.webp 1200w"><img src="images/8temple-980.jpg" alt="980 sq ft Suite Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="980" data-price="1230000" id="8-temple-980" onclick="openModal('8-temple-980')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/980-480.avif 480w, ../buildings/images/plans/8-temple/980-800.avif 800w, ../buildings/images/plans/8-temple/980-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/980-480.webp 480w, ../buildings/images/plans/8-temple/980-800.webp 800w, ../buildings/images/plans/8-temple/980-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/980.jpg" alt="8 Temple Plan 980 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
         <div class="fp-building-tag">8 Temple</div>
-        <div class="fp-suite">980 sq ft Suite</div>
+        <div class="fp-suite">Plan 980</div>
         <div class="fp-type">3 Bedroom</div>
-        <div class="fp-exposure">North West &middot; Balcony 100 sq ft</div>
+        <div class="fp-exposure">Fifth and tenth to twelfth floors · North West · 100 sq ft balcony</div>
         <div class="fp-meta"><span class="fp-sqft">980 sq ft</span><span class="fp-price">$1,230,000</span></div>
         <span class="fp-rebate"><span class="fp-rebate-label">Net of HST rebate </span>$1,107,000</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <a href="../buildings/8-temple.html?plan=980" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="1949800" data-sqft="1358" data-closing="2029" onclick="openModal('t-combo1')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8temple-901-919-a-600.avif 600w, images/8temple-901-919-a-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8temple-901-919-a-600.webp 600w, images/8temple-901-919-a-1200.webp 1200w"><img src="images/8temple-901-919-a.jpg" alt="Unit 901+919 Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="1358" data-price="1949800" id="8-temple-901-919" onclick="openModal('8-temple-901-919')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/901-919-480.avif 480w, ../buildings/images/plans/8-temple/901-919-800.avif 800w, ../buildings/images/plans/8-temple/901-919-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/901-919-480.webp 480w, ../buildings/images/plans/8-temple/901-919-800.webp 800w, ../buildings/images/plans/8-temple/901-919-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/901-919.jpg" alt="8 Temple Combo 901 + 919 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
-        <div class="fp-building-tag">8 Temple &middot; Combo</div>
-        <div class="fp-suite">Unit 901+919</div>
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Combo 901 + 919</div>
         <div class="fp-type">2 Bedroom + Den</div>
-        <div class="fp-exposure">South &middot; Balcony 196 sq ft</div>
+        <div class="fp-exposure">Ninth floor · South · 196 sq ft outdoor · open to offers</div>
         <div class="fp-meta"><span class="fp-sqft">1,358 sq ft</span><span class="fp-price">$1,949,800</span></div>
-        <span class="fp-offers">Open to offers</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <span class="fp-rebate"><span class="fp-rebate-label">Contact for HST calculation</span></span>
+        <a href="../buildings/8-temple.html?plan=901-919" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="1949800" data-sqft="1358" data-closing="2029" onclick="openModal('t-combo1b')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8temple-901-919-b-600.avif 600w, images/8temple-901-919-b-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8temple-901-919-b-600.webp 600w, images/8temple-901-919-b-1200.webp 1200w"><img src="images/8temple-901-919-b.jpg" alt="Unit 901+919 (Layout B) Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="1358" data-price="1949800" id="8-temple-901-919-b" onclick="openModal('8-temple-901-919-b')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/901-919-b-480.avif 480w, ../buildings/images/plans/8-temple/901-919-b-800.avif 800w, ../buildings/images/plans/8-temple/901-919-b-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/901-919-b-480.webp 480w, ../buildings/images/plans/8-temple/901-919-b-800.webp 800w, ../buildings/images/plans/8-temple/901-919-b-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/901-919-b.jpg" alt="8 Temple Combo 901 + 919 B floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
-        <div class="fp-building-tag">8 Temple &middot; Combo</div>
-        <div class="fp-suite">Unit 901+919 (Layout B)</div>
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Combo 901 + 919 B</div>
         <div class="fp-type">2 Bedroom + Den</div>
-        <div class="fp-exposure">South &middot; Balcony 196 sq ft</div>
+        <div class="fp-exposure">Ninth floor · South · 196 sq ft outdoor · layout B · open to offers</div>
         <div class="fp-meta"><span class="fp-sqft">1,358 sq ft</span><span class="fp-price">$1,949,800</span></div>
-        <span class="fp-offers">Open to offers</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <span class="fp-rebate"><span class="fp-rebate-label">Contact for HST calculation</span></span>
+        <a href="../buildings/8-temple.html?plan=901-919-b" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="2039800" data-sqft="1397" data-closing="2029" onclick="openModal('t-combo2')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8temple-916-917-600.avif 600w, images/8temple-916-917-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8temple-916-917-600.webp 600w, images/8temple-916-917-1200.webp 1200w"><img src="images/8temple-916-917.jpg" alt="Unit 916+917 Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="1397" data-price="2039800" id="8-temple-916-917" onclick="openModal('8-temple-916-917')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/916-917-480.avif 480w, ../buildings/images/plans/8-temple/916-917-800.avif 800w, ../buildings/images/plans/8-temple/916-917-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/916-917-480.webp 480w, ../buildings/images/plans/8-temple/916-917-800.webp 800w, ../buildings/images/plans/8-temple/916-917-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/916-917.jpg" alt="8 Temple Combo 916 + 917 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
-        <div class="fp-building-tag">8 Temple &middot; Combo</div>
-        <div class="fp-suite">Unit 916+917</div>
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Combo 916 + 917</div>
         <div class="fp-type">3 Bedroom</div>
-        <div class="fp-exposure">North &middot; Balcony 327 sq ft</div>
+        <div class="fp-exposure">Ninth floor · North · 327 sq ft outdoor · open to offers</div>
         <div class="fp-meta"><span class="fp-sqft">1,397 sq ft</span><span class="fp-price">$2,039,800</span></div>
-        <span class="fp-offers">Open to offers</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <span class="fp-rebate"><span class="fp-rebate-label">Contact for HST calculation</span></span>
+        <a href="../buildings/8-temple.html?plan=916-917" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="2829800" data-sqft="1940" data-closing="2029" onclick="openModal('t-combo5')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8temple-1117-1118-600.avif 600w, images/8temple-1117-1118-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8temple-1117-1118-600.webp 600w, images/8temple-1117-1118-1200.webp 1200w"><img src="images/8temple-1117-1118.jpg" alt="Unit 1117+1118 Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="1940" data-price="2829800" id="8-temple-1117-1118" onclick="openModal('8-temple-1117-1118')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/1117-1118-480.avif 480w, ../buildings/images/plans/8-temple/1117-1118-800.avif 800w, ../buildings/images/plans/8-temple/1117-1118-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/1117-1118-480.webp 480w, ../buildings/images/plans/8-temple/1117-1118-800.webp 800w, ../buildings/images/plans/8-temple/1117-1118-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/1117-1118.jpg" alt="8 Temple Combo 1117 + 1118 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
-        <div class="fp-building-tag">8 Temple &middot; Combo</div>
-        <div class="fp-suite">Unit 1117+1118</div>
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Combo 1117 + 1118</div>
         <div class="fp-type">3 Bedroom + Den</div>
-        <div class="fp-exposure">South &middot; Balcony 387 sq ft</div>
+        <div class="fp-exposure">Eleventh floor · South · 387 sq ft outdoor · open to offers</div>
         <div class="fp-meta"><span class="fp-sqft">1,940 sq ft</span><span class="fp-price">$2,829,800</span></div>
-        <span class="fp-offers">Open to offers</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <span class="fp-rebate"><span class="fp-rebate-label">Contact for HST calculation</span></span>
+        <a href="../buildings/8-temple.html?plan=1117-1118" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
-    <div class="fp-card" data-price="3139900" data-sqft="2156" data-closing="2029" onclick="openModal('t-combo6')">
-      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8temple-1016-1017-600.avif 600w, images/8temple-1016-1017-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="images/8temple-1016-1017-600.webp 600w, images/8temple-1016-1017-1200.webp 1200w"><img src="images/8temple-1016-1017.jpg" alt="Unit 1016+1017 Floor Plan" loading="lazy" decoding="async"></picture></div>
+
+    <div class="fp-card" data-closing="2029" data-sqft="2156" data-price="3139900" id="8-temple-1016-1017" onclick="openModal('8-temple-1016-1017')">
+      <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/1016-1017-480.avif 480w, ../buildings/images/plans/8-temple/1016-1017-800.avif 800w, ../buildings/images/plans/8-temple/1016-1017-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../buildings/images/plans/8-temple/1016-1017-480.webp 480w, ../buildings/images/plans/8-temple/1016-1017-800.webp 800w, ../buildings/images/plans/8-temple/1016-1017-1280.webp 1280w"><img src="../buildings/images/plans/8-temple/1016-1017.jpg" alt="8 Temple Combo 1016 + 1017 floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
-        <div class="fp-building-tag">8 Temple &middot; Combo</div>
-        <div class="fp-suite">Unit 1016+1017</div>
+        <div class="fp-building-tag">8 Temple</div>
+        <div class="fp-suite">Combo 1016 + 1017</div>
         <div class="fp-type">3 Bedroom</div>
-        <div class="fp-exposure">North / East / South &middot; Balcony 518 sq ft</div>
+        <div class="fp-exposure">Tenth floor · North, East and South · 518 sq ft outdoor · open to offers</div>
         <div class="fp-meta"><span class="fp-sqft">2,156 sq ft</span><span class="fp-price">$3,139,900</span></div>
-        <span class="fp-offers">Open to offers</span>
-        <a href="../buildings/8-temple.html" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
+        <span class="fp-rebate"><span class="fp-rebate-label">Contact for HST calculation</span></span>
+        <a href="../buildings/8-temple.html?plan=1016-1017" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>
       </div>
     </div>
+
                                                                                                                       </div>
 </div>
 
@@ -620,35 +665,35 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 
 <script>
   const plans = {
-    't-1':  { building: '8 Temple', series: 'Mid-Rise', suite: '477 sq ft Suite', type: '1 Bedroom + Den', size: '477 sq ft', floors: 'First', view: 'North', exposure: '143 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$719,900', promo: '$589,900', rebate: '$530,910', img: 'images/8 Temple Floor Plans 2026.pdf-1.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-2':  { building: '8 Temple', series: 'Mid-Rise', suite: '489 sq ft Suite', type: '1 Bedroom + Den', size: '489 sq ft', floors: 'First', view: 'North', exposure: '143 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$719,900', promo: '$589,900', rebate: '$530,910', img: 'images/8 Temple Floor Plans 2026.pdf-2.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-3':  { building: '8 Temple', series: 'Mid-Rise', suite: '506 sq ft Suite', type: '1 Bedroom', size: '506 sq ft', floors: 'Second', view: 'East', exposure: '55 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$714,900', promo: '$594,900', rebate: '$535,410', img: 'images/8 Temple Floor Plans 2026.pdf-3.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-4':  { building: '8 Temple', series: 'Mid-Rise', suite: '527 sq ft Suite', type: '1 Bedroom', size: '527 sq ft', floors: 'Second', view: 'East', exposure: '55 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$724,900', promo: '$599,900', rebate: '$539,910', img: 'images/8 Temple Floor Plans 2026.pdf-4.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-5':  { building: '8 Temple', series: 'Mid-Rise', suite: '563 sq ft Suite', type: '1 Bedroom + Den', size: '563 sq ft', floors: 'Thirteenth', view: 'North', exposure: '100 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$829,900', promo: '$739,900', rebate: '$665,910', img: 'images/8 Temple Floor Plans 2026.pdf-5.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-6':  { building: '8 Temple', series: 'Mid-Rise', suite: '638 sq ft Suite', type: '1 Bedroom + Den', size: '638 sq ft', floors: 'Fifth', view: 'North', exposure: '100 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$884,900', promo: '$804,900', rebate: '$724,410', img: 'images/8 Temple Floor Plans 2026.pdf-6.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-7':  { building: '8 Temple', series: 'Mid-Rise', suite: '647 sq ft Suite', type: '1 Bedroom + Den', size: '647 sq ft', floors: 'Fifth', view: 'North', exposure: '100 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$899,900', promo: '$819,900', rebate: '$737,910', img: 'images/8 Temple Floor Plans 2026.pdf-7.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-8':  { building: '8 Temple', series: 'Mid-Rise', suite: '650 sq ft Suite', type: '1 Bedroom + Den', size: '650 sq ft', floors: 'Fifth', view: 'North', exposure: '100 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$899,900', promo: '$819,900', rebate: '$737,910', img: 'images/8 Temple Floor Plans 2026.pdf-8.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-9':  { building: '8 Temple', series: 'Mid-Rise', suite: '677 sq ft Suite', type: '2 Bedroom', size: '677 sq ft', floors: 'Second', view: 'South', exposure: '50 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$934,900', promo: '$799,900', rebate: '$719,910', img: 'images/8 Temple Floor Plans 2026.pdf-9.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-10': { building: '8 Temple', series: 'Mid-Rise', suite: '707 sq ft Suite', type: '2 Bedroom', size: '707 sq ft', floors: 'Third', view: 'South', exposure: '50 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$959,900', promo: '$839,900', rebate: '$755,910', img: 'images/8 Temple Floor Plans 2026.pdf-10.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-11': { building: '8 Temple', series: 'Mid-Rise', suite: '726 sq ft Suite', type: '2 Bedroom', size: '726 sq ft', floors: 'Second', view: 'South', exposure: '50 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$974,900', promo: '$874,900', rebate: '$787,410', img: 'images/8 Temple Floor Plans 2026.pdf-11.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-12': { building: '8 Temple', series: 'Mid-Rise', suite: '797 sq ft Suite', type: '2 Bedroom + Den', size: '797 sq ft', floors: 'Third', view: 'South', exposure: '50 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$1,064,900', promo: '$964,900', rebate: '$868,410', img: 'images/8 Temple Floor Plans 2026.pdf-12.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-13': { building: '8 Temple', series: 'Mid-Rise', suite: '820 sq ft Suite', type: '2 Bedroom', size: '820 sq ft', floors: 'Third', view: 'South', exposure: '50 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$1,074,900', promo: '$974,900', rebate: '$877,410', img: 'images/8 Temple Floor Plans 2026.pdf-13.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-14': { building: '8 Temple', series: 'Mid-Rise', suite: '821 sq ft Suite', type: '2 Bedroom + Den', size: '821 sq ft', floors: 'Second', view: 'South', exposure: '50 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$1,069,900', promo: '$969,900', rebate: '$872,910', img: 'images/8 Temple Floor Plans 2026.pdf-14.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-15': { building: '8 Temple', series: 'Mid-Rise', suite: '842 sq ft Suite', type: '2 Bedroom + Den', size: '842 sq ft', floors: 'Third', view: 'South', exposure: '50 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$1,094,900', promo: '$994,900', rebate: '$895,410', img: 'images/8 Temple Floor Plans 2026.pdf-15.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-16': { building: '8 Temple', series: 'Mid-Rise', suite: '845 sq ft Suite', type: '2 Bedroom + Den', size: '845 sq ft', floors: 'Fourth', view: 'South', exposure: '50 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$1,114,900', promo: '$1,014,900', rebate: '$913,410', img: 'images/8 Temple Floor Plans 2026.pdf-16.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-17': { building: '8 Temple', series: 'Mid-Rise', suite: '858 sq ft Suite', type: '2 Bedroom', size: '858 sq ft', floors: 'Second', view: 'South West', exposure: '50 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$1,129,900', promo: '$1,029,900', rebate: '$926,910', img: 'images/8 Temple Floor Plans 2026.pdf-17.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-18': { building: '8 Temple', series: 'Mid-Rise', suite: '883 sq ft Suite', type: '2 Bedroom + Den', size: '883 sq ft', floors: 'First', view: 'South', exposure: '202 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$1,164,900', promo: '$1,064,900', rebate: '$958,410', img: 'images/8 Temple Floor Plans 2026.pdf-18.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-19': { building: '8 Temple', series: 'Mid-Rise', suite: '890 sq ft Suite', type: '2 Bedroom + Den', size: '890 sq ft', floors: 'Second', view: 'South', exposure: '50 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$1,114,900', promo: '$1,014,900', rebate: '$913,410', img: 'images/8 Temple Floor Plans 2026.pdf-19.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-20': { building: '8 Temple', series: 'Mid-Rise', suite: '894 sq ft Suite', type: '2 Bedroom + Den', size: '894 sq ft', floors: 'Second', view: 'South', exposure: '50 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$1,114,900', promo: '$1,014,900', rebate: '$913,410', img: 'images/8 Temple Floor Plans 2026.pdf-20.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-21': { building: '8 Temple', series: 'Mid-Rise', suite: '912 sq ft Suite', type: '2 Bedroom + Den', size: '912 sq ft', floors: 'Fourth', view: 'South', exposure: '50 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$1,164,900', promo: '$1,064,900', rebate: '$958,410', img: 'images/8 Temple Floor Plans 2026.pdf-21.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-22': { building: '8 Temple', series: 'Mid-Rise', suite: '700 sq ft Suite', type: '2 Bedroom', size: '700 sq ft', floors: 'Thirteenth', view: 'North West', exposure: '229 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$1,024,000', promo: null, rebate: '$921,600', img: 'images/8temple-700-13f.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-23': { building: '8 Temple', series: 'Mid-Rise', suite: '724 sq ft Suite', type: '2 Bedroom', size: '724 sq ft', floors: 'Sixth – Ninth', view: 'North West', exposure: '100 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$989,000', promo: null, rebate: '$890,100', img: 'images/8temple-724.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-24': { building: '8 Temple', series: 'Mid-Rise', suite: '980 sq ft Suite', type: '3 Bedroom', size: '980 sq ft', floors: 'Fifth, Tenth – Twelfth', view: 'North West', exposure: '100 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$1,230,000', promo: null, rebate: '$1,107,000', img: 'images/8temple-980.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-combo1':  { building: '8 Temple', series: 'Mid-Rise', suite: 'Unit 901+919', type: '2 Bedroom + Den', size: '1,358 sq ft', floors: '9th', view: 'South', exposure: '196 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$1,949,800', promo: null, rebate: null, openOffers: true, img: 'images/8temple-901-919-a.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-combo1b': { building: '8 Temple', series: 'Mid-Rise', suite: 'Unit 901+919 (Layout B)', type: '2 Bedroom + Den', size: '1,358 sq ft', floors: '9th', view: 'South', exposure: '196 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$1,949,800', promo: null, rebate: null, openOffers: true, img: 'images/8temple-901-919-b.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-combo2':  { building: '8 Temple', series: 'Mid-Rise', suite: 'Unit 916+917', type: '3 Bedroom', size: '1,397 sq ft', floors: '9th', view: 'North', exposure: '327 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$2,039,800', promo: null, rebate: null, openOffers: true, img: 'images/8temple-916-917.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-combo5':  { building: '8 Temple', series: 'Mid-Rise', suite: 'Unit 1117+1118', type: '3 Bedroom + Den', size: '1,940 sq ft', floors: '11th', view: 'South', exposure: '387 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$2,829,800', promo: null, rebate: null, openOffers: true, img: 'images/8temple-1117-1118.jpg', buildingLink: '../buildings/8-temple.html' },
-    't-combo6':  { building: '8 Temple', series: 'Mid-Rise', suite: 'Unit 1016+1017', type: '3 Bedroom', size: '2,156 sq ft', floors: '10th', view: 'North / East / South', exposure: '518 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$3,139,900', promo: null, rebate: null, openOffers: true, img: 'images/8temple-1016-1017.jpg', buildingLink: '../buildings/8-temple.html' },
+    '8-temple-477': { building: '8 Temple', suite: 'Plan 477', type: '1 Bedroom + Den', size: '477 sq ft', exposure: 'First floor · North · 143 sq ft terrace', floors: '', price: '$589,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/477.jpg', buildingUrl: '../buildings/8-temple.html?plan=477' },
+    '8-temple-489': { building: '8 Temple', suite: 'Plan 489', type: '1 Bedroom + Den', size: '489 sq ft', exposure: 'First floor · North · 143 sq ft terrace', floors: '', price: '$589,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/489.jpg', buildingUrl: '../buildings/8-temple.html?plan=489' },
+    '8-temple-506': { building: '8 Temple', suite: 'Plan 506', type: '1 Bedroom', size: '506 sq ft', exposure: 'Second floor · East · 55 sq ft balcony', floors: '', price: '$594,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/506.jpg', buildingUrl: '../buildings/8-temple.html?plan=506' },
+    '8-temple-527': { building: '8 Temple', suite: 'Plan 527', type: '1 Bedroom', size: '527 sq ft', exposure: 'Second floor · East · 55 sq ft balcony', floors: '', price: '$599,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/527.jpg', buildingUrl: '../buildings/8-temple.html?plan=527' },
+    '8-temple-563': { building: '8 Temple', suite: 'Plan 563', type: '1 Bedroom + Den', size: '563 sq ft', exposure: 'Thirteenth floor · North · 100 sq ft balcony', floors: '', price: '$739,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/563.jpg', buildingUrl: '../buildings/8-temple.html?plan=563' },
+    '8-temple-638': { building: '8 Temple', suite: 'Plan 638', type: '1 Bedroom + Den', size: '638 sq ft', exposure: 'Fifth floor · North · 100 sq ft balcony', floors: '', price: '$804,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/638.jpg', buildingUrl: '../buildings/8-temple.html?plan=638' },
+    '8-temple-647': { building: '8 Temple', suite: 'Plan 647', type: '1 Bedroom + Den', size: '647 sq ft', exposure: 'Fifth floor · North · 100 sq ft balcony', floors: '', price: '$819,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/647.jpg', buildingUrl: '../buildings/8-temple.html?plan=647' },
+    '8-temple-650': { building: '8 Temple', suite: 'Plan 650', type: '1 Bedroom + Den', size: '650 sq ft', exposure: 'Fifth floor · North · 100 sq ft balcony', floors: '', price: '$819,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/650.jpg', buildingUrl: '../buildings/8-temple.html?plan=650' },
+    '8-temple-677': { building: '8 Temple', suite: 'Plan 677', type: '2 Bedroom', size: '677 sq ft', exposure: 'Second floor · South · 50 sq ft balcony', floors: '', price: '$799,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/677.jpg', buildingUrl: '../buildings/8-temple.html?plan=677' },
+    '8-temple-700': { building: '8 Temple', suite: 'Plan 700', type: '2 Bedroom', size: '700 sq ft', exposure: 'Thirteenth floor · North West · 229 sq ft terrace and balcony', floors: '', price: '$1,024,000', promo: null, savings: null, img: '../buildings/images/plans/8-temple/700.jpg', buildingUrl: '../buildings/8-temple.html?plan=700' },
+    '8-temple-707': { building: '8 Temple', suite: 'Plan 707', type: '2 Bedroom', size: '707 sq ft', exposure: 'Third floor · South · 50 sq ft balcony', floors: '', price: '$839,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/707.jpg', buildingUrl: '../buildings/8-temple.html?plan=707' },
+    '8-temple-724': { building: '8 Temple', suite: 'Plan 724', type: '2 Bedroom', size: '724 sq ft', exposure: 'Sixth to ninth floors · North West · 100 sq ft balcony', floors: '', price: '$989,000', promo: null, savings: null, img: '../buildings/images/plans/8-temple/724.jpg', buildingUrl: '../buildings/8-temple.html?plan=724' },
+    '8-temple-726': { building: '8 Temple', suite: 'Plan 726', type: '2 Bedroom', size: '726 sq ft', exposure: 'Second floor · South · 50 sq ft balcony', floors: '', price: '$874,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/726.jpg', buildingUrl: '../buildings/8-temple.html?plan=726' },
+    '8-temple-797': { building: '8 Temple', suite: 'Plan 797', type: '2 Bedroom + Den', size: '797 sq ft', exposure: 'Third floor · South · 50 sq ft balcony', floors: '', price: '$964,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/797.jpg', buildingUrl: '../buildings/8-temple.html?plan=797' },
+    '8-temple-820': { building: '8 Temple', suite: 'Plan 820', type: '2 Bedroom', size: '820 sq ft', exposure: 'Third floor · South · 50 sq ft balcony', floors: '', price: '$974,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/820.jpg', buildingUrl: '../buildings/8-temple.html?plan=820' },
+    '8-temple-821': { building: '8 Temple', suite: 'Plan 821', type: '2 Bedroom + Den', size: '821 sq ft', exposure: 'Second floor · South · 50 sq ft balcony', floors: '', price: '$969,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/821.jpg', buildingUrl: '../buildings/8-temple.html?plan=821' },
+    '8-temple-842': { building: '8 Temple', suite: 'Plan 842', type: '2 Bedroom + Den', size: '842 sq ft', exposure: 'Third floor · South · 50 sq ft balcony', floors: '', price: '$994,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/842.jpg', buildingUrl: '../buildings/8-temple.html?plan=842' },
+    '8-temple-845': { building: '8 Temple', suite: 'Plan 845', type: '2 Bedroom + Den', size: '845 sq ft', exposure: 'Fourth floor · South · 50 sq ft balcony', floors: '', price: '$1,014,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/845.jpg', buildingUrl: '../buildings/8-temple.html?plan=845' },
+    '8-temple-858': { building: '8 Temple', suite: 'Plan 858', type: '2 Bedroom', size: '858 sq ft', exposure: 'Second floor · South West · 50 sq ft balcony', floors: '', price: '$1,029,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/858.jpg', buildingUrl: '../buildings/8-temple.html?plan=858' },
+    '8-temple-883': { building: '8 Temple', suite: 'Plan 883', type: '2 Bedroom + Den', size: '883 sq ft', exposure: 'First floor · South · 202 sq ft terrace', floors: '', price: '$1,064,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/883.jpg', buildingUrl: '../buildings/8-temple.html?plan=883' },
+    '8-temple-890': { building: '8 Temple', suite: 'Plan 890', type: '2 Bedroom + Den', size: '890 sq ft', exposure: 'Second floor · South · 50 sq ft balcony', floors: '', price: '$1,014,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/890.jpg', buildingUrl: '../buildings/8-temple.html?plan=890' },
+    '8-temple-894': { building: '8 Temple', suite: 'Plan 894', type: '2 Bedroom + Den', size: '894 sq ft', exposure: 'Second floor · South · 50 sq ft balcony', floors: '', price: '$1,014,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/894.jpg', buildingUrl: '../buildings/8-temple.html?plan=894' },
+    '8-temple-912': { building: '8 Temple', suite: 'Plan 912', type: '2 Bedroom + Den', size: '912 sq ft', exposure: 'Fourth floor · South · 50 sq ft balcony', floors: '', price: '$1,064,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/912.jpg', buildingUrl: '../buildings/8-temple.html?plan=912' },
+    '8-temple-980': { building: '8 Temple', suite: 'Plan 980', type: '3 Bedroom', size: '980 sq ft', exposure: 'Fifth and tenth to twelfth floors · North West · 100 sq ft balcony', floors: '', price: '$1,230,000', promo: null, savings: null, img: '../buildings/images/plans/8-temple/980.jpg', buildingUrl: '../buildings/8-temple.html?plan=980' },
+    '8-temple-901-919': { building: '8 Temple', suite: 'Combo 901 + 919', type: '2 Bedroom + Den', size: '1,358 sq ft', exposure: 'Ninth floor · South · 196 sq ft outdoor · open to offers', floors: '', price: '$1,949,800', promo: null, savings: null, img: '../buildings/images/plans/8-temple/901-919.jpg', buildingUrl: '../buildings/8-temple.html?plan=901-919' },
+    '8-temple-901-919-b': { building: '8 Temple', suite: 'Combo 901 + 919 B', type: '2 Bedroom + Den', size: '1,358 sq ft', exposure: 'Ninth floor · South · 196 sq ft outdoor · layout B · open to offers', floors: '', price: '$1,949,800', promo: null, savings: null, img: '../buildings/images/plans/8-temple/901-919-b.jpg', buildingUrl: '../buildings/8-temple.html?plan=901-919-b' },
+    '8-temple-916-917': { building: '8 Temple', suite: 'Combo 916 + 917', type: '3 Bedroom', size: '1,397 sq ft', exposure: 'Ninth floor · North · 327 sq ft outdoor · open to offers', floors: '', price: '$2,039,800', promo: null, savings: null, img: '../buildings/images/plans/8-temple/916-917.jpg', buildingUrl: '../buildings/8-temple.html?plan=916-917' },
+    '8-temple-1117-1118': { building: '8 Temple', suite: 'Combo 1117 + 1118', type: '3 Bedroom + Den', size: '1,940 sq ft', exposure: 'Eleventh floor · South · 387 sq ft outdoor · open to offers', floors: '', price: '$2,829,800', promo: null, savings: null, img: '../buildings/images/plans/8-temple/1117-1118.jpg', buildingUrl: '../buildings/8-temple.html?plan=1117-1118' },
+    '8-temple-1016-1017': { building: '8 Temple', suite: 'Combo 1016 + 1017', type: '3 Bedroom', size: '2,156 sq ft', exposure: 'Tenth floor · North, East and South · 518 sq ft outdoor · open to offers', floors: '', price: '$3,139,900', promo: null, savings: null, img: '../buildings/images/plans/8-temple/1016-1017.jpg', buildingUrl: '../buildings/8-temple.html?plan=1016-1017' },
     'xo-1':  { building: 'XO2 Condos', series: 'Mid-Rise', suite: 'XX 475', type: '1 Bedroom', size: '475 sq ft', floors: 'Level 7', view: '\u2014', exposure: 'Balcony 22 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$570,000', promo: '$500,175', rebate: '$474,158', openOffers: true, img: 'images/xo2-floorplan-1.jpg', buildingLink: '../buildings/xo2.html' },
     'xo-2':  { building: 'XO2 Condos', series: 'Mid-Rise', suite: 'XX 483-B', type: '1 Bedroom', size: '483 sq ft', floors: 'Levels 6\u201311', view: '\u2014', exposure: 'Balcony 97 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$579,600', promo: '$508,599', rebate: '$481,739', openOffers: true, img: 'images/xo2-floorplan-2.jpg', buildingLink: '../buildings/xo2.html' },
     'xo-3':  { building: 'XO2 Condos', series: 'Mid-Rise', suite: 'XX 489', type: '1 Bedroom + Den', size: '489 sq ft', floors: 'Levels 6\u201319', view: '\u2014', exposure: 'Balcony 77 sq ft', baths: '\u2014', maint: '\u2014', tax: '\u2014', price: '$586,800', promo: '$514,917', rebate: '$487,425', openOffers: true, img: 'images/xo2-floorplan-3.jpg', buildingLink: '../buildings/xo2.html' },
