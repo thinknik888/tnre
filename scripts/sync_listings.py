@@ -482,7 +482,7 @@ def homepage():
   .sc-photos .sc-cap b, .sc-photos .sc-cap i { color: #fff; }
   .sc-photos .sc-cap span { color: rgba(255,255,255,0.85); }
   .sc-proj-img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  @media (max-width: 768px) { .sc { padding: 18px 16px 0; } }
+  @media (max-width: 768px) { .sc { padding: 16px 10px 0; } }
 </style>
 <!-- home-showcase:end -->""")
     a, b = src.find("<!-- home-showcase:start -->"), src.find("<!-- home-showcase:end -->")

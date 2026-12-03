@@ -3395,7 +3395,7 @@ PLANS_CSS = """
     #featured .plan-spec { font-size: 0.86rem; }
     @media (max-width: 1100px) { .plan-grid { grid-template-columns: repeat(3, 1fr); } #featured .plan-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 700px) {
-      .plan-grid { grid-template-columns: 1fr; gap: 1rem; }   /* one plan per row on phones */
+      .plan-grid { grid-template-columns: 1fr; gap: 1.4rem; }   /* one plan per row on phones */
       .plan figcaption { padding: 0.7rem 0.75rem 0.8rem; }
       .plan-name { font-size: 1.05rem; }
       .plan-spec { font-size: 0.72rem; }
