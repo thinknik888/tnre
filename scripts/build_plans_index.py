@@ -93,6 +93,75 @@ for rel in SRC:
             'u': PAGE.get(b, ''),
         })
 
+
+# The Exhale townhomes now have their own page (exhale-towns, added below);
+# drop the old copies from the browser pages so they don't show twice.
+plans = [x for x in plans if not (x['b'] == 'Exhale Residences' and 'Townhome' in x['n'])]
+
+# ---- Newer generated town pages (South Banks style): pull their plans in too.
+TOWNS = {   # page slug -> neighbourhood
+    'south-banks': 'Dixie & Lakeshore', 'westshore-long-branch': 'Dixie & Lakeshore',
+    'exhale-towns': 'Dixie & Lakeshore', 'aura-lakeview-towns': 'Dixie & Lakeshore',
+    'pier-house-towns': 'Dixie & Lakeshore',
+}
+FIG = re.compile(r'<figure class="plan is-open" id="plan-(?P<id>[^"]+)"[^>]*?data-base="(?P<base>[^"]+)"'
+                 r'[^>]*?data-name="(?P<name>[^"]*)" data-spec="(?P<spec>[^"]*)">(?P<body>.*?)</figure>', re.S)
+for slug, hood in TOWNS.items():
+    path = os.path.join(ROOT, 'buildings', slug + '.html')
+    if not os.path.exists(path):
+        continue
+    html = open(path, encoding='utf-8').read()
+    name = unesc(re.sub(r'<[^>]+>', '', re.search(r'<title>(.*?)</title>', html, re.S).group(1)).split('|')[0].split('&mdash;')[0].strip())
+    occ = re.search(r'Occupancy</div><div class="fact-val">([^<]*)', html)
+    year = re.search(r'(20\d\d)', occ.group(1)) if occ else None
+    for m in FIG.finditer(html):
+        spec = unesc(m.group('spec'))
+        sq = re.search(r'([\d,]+) sq ft', spec)
+        price = re.search(r'class="plan-net">(?:From )?\$([\d,]+)', m.group('body'))
+        if not sq or not price:
+            continue
+        bits = [x.strip() for x in spec.split('·')]
+        plans.append({
+            'b': name, 'h': hood, 'n': unesc(m.group('name')),
+            't': 'Townhome · ' + ' · '.join(bits[:2]),
+            's': int(sq.group(1).replace(',', '')), 'p': int(price.group(1).replace(',', '')),
+            'c': year.group(1) if year else '',
+            'img': 'buildings/' + m.group('base'), 'v': 2,
+            'hst': 2 if 'net of HST rebate' in m.group('body') else 1,
+            'u': 'buildings/%s.html?plan=%s' % (slug, m.group('id')),
+        })
+
+# ---- Deep links: send each card to its exact plan, not just the building page.
+_pages = {}
+def page_ids(u):
+    if u not in _pages:
+        html = open(os.path.join(ROOT, u), encoding='utf-8').read()
+        by_img, by_sq = {}, {}
+        for m in re.finditer(r'<div class="fp-(?:card|row)"[^>]*?data-sqft="(\d*)"[^>]*?openModal\(\'([^\']+)\'\)(?=(.{0,1500}))', html, re.S):
+            im = re.search(r'images/([\w.-]+?)(?:-\d+)?\.(?:avif|webp|jpg|jpeg|png)', m.group(3))
+            if im: by_img.setdefault(im.group(1), m.group(2))
+            by_sq.setdefault(m.group(1), []).append(m.group(2))
+        for m in re.finditer(r'<figure class="plan is-open" id="plan-([^"]+)"[^>]*?data-base="[^"]*/([^"/]+)"[^>]*?(\d[\d,]*) sq ft"', html):
+            by_img.setdefault(m.group(2), m.group(1))
+            by_sq.setdefault(m.group(3).replace(',', ''), []).append(m.group(1))
+        _pages[u] = (by_img, by_sq)
+    return _pages[u]
+
+linked = 0
+for x in plans:
+    if not x['u'] or '?plan=' in x['u']:
+        linked += '?plan=' in x['u']
+        continue
+    by_img, by_sq = page_ids(x['u'])
+    stem = os.path.splitext(os.path.basename(x['img']))[0]
+    pid = by_img.get(stem)
+    if not pid and len(by_sq.get(str(x['s']), [])) == 1:
+        pid = by_sq[str(x['s'])][0]
+    if pid:
+        x['u'] += '?plan=' + pid
+        linked += 1
+print('deep-linked %d of %d plans' % (linked, len(plans)))
+
 plans.sort(key=lambda x: (x['h'], x['b'], x['s']))
 out = os.path.join(ROOT, 'js', 'plans-index.json')
 json.dump(plans, open(out, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

@@ -444,7 +444,11 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 
   function card(p) {
     var stem = p.img.replace(/\.(jpg|jpeg|png)$/, '');
-    var pic = p.v
+    var pic = p.v === 2
+      ? '<picture><source type="image/avif" sizes="(max-width:900px) 50vw, 23vw" srcset="' + p.img + '-480.avif 480w, ' + p.img + '-800.avif 800w">'
+        + '<source type="image/webp" sizes="(max-width:900px) 50vw, 23vw" srcset="' + p.img + '-480.webp 480w, ' + p.img + '-800.webp 800w">'
+        + '<img src="' + p.img + '-800.webp" alt="' + p.n + ' floor plan" loading="lazy" decoding="async"></picture>'
+      : p.v
       ? '<picture><source type="image/avif" sizes="(max-width:900px) 50vw, 23vw" srcset="' + stem + '-600.avif 600w, ' + stem + '-1200.avif 1200w">'
         + '<source type="image/webp" sizes="(max-width:900px) 50vw, 23vw" srcset="' + stem + '-600.webp 600w, ' + stem + '-1200.webp 1200w">'
         + '<img src="' + p.img + '" alt="' + p.n + ' floor plan" loading="lazy" decoding="async"></picture>'
@@ -486,6 +490,10 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 
   fetch('js/plans-index.json').then(function (r) { return r.json(); }).then(function (data) {
     all = data;
+    var meta = document.querySelector('.mini-meta'), nb = {}, nh = {};
+    data.forEach(function (p) { nb[p.b] = 1; if (p.h) nh[p.h] = 1; });
+    if (meta) meta.innerHTML = data.length + ' plans &middot; ' + Object.keys(nb).length + ' buildings &middot; '
+      + Object.keys(nh).length + ' neighbourhoods';
     var hoods = [['all', 'All']].concat(
       Object.keys(data.reduce(function (m, p) { if (p.h) m[p.h] = 1; return m; }, {})).sort()
         .map(function (h) { return [h, h]; }));
