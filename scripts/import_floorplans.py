@@ -106,6 +106,11 @@ def main():
                 plan = plan.crop((max(0, bbox[0] - pad), max(0, bbox[1] - pad),
                                   min(plan.width, bbox[2] + pad), min(plan.height, bbox[3] + pad)))
 
+        if m.get("ink"):
+            # faint, thin builder linework: a gamma curve darkens the lines while white stays white
+            g = float(m["ink"])
+            plan = plan.point(lambda v: round(255 * (v / 255) ** g))
+
         widths = [480, 800, 1280] + ([1920] if p.get("half", "F") == "F" else [])
 
         def at(width):
