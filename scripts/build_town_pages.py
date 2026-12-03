@@ -336,6 +336,17 @@ PROJECTS = {
             ("south-banks-deco-logo.png", "DECO Homes", 30),
             ("south-banks-opus-logo.png", "OPUS Homes", 26),
         ],
+        "about_rows": [
+            ("Builders", "DECO Homes &amp; OPUS Homes"),
+            ("Community", "Lakeview Village &mdash; 177-acre waterfront community, Mississauga"),
+            ("Setting", "17 low-rise blocks across from Waterway Common Park, steps to Lake Ontario"),
+            ("Single-storey", "Azure &amp; Breeze, with private terraces"),
+            ("Three-level", "Coast &amp; Drift, some with a rooftop terrace"),
+            ("Every home", "2 full baths &middot; 1 underground parking spot"),
+            ("Pricing", "From $549,990 net of HST rebate*"),
+            ("Dev. levies", "Capped at $0"),
+            ("Occupancy", "2029"),
+        ],
         "plans": "scripts/manifests/south-banks-plans.json",
         "plans_only_priced": True,
         "plans_gate": False,
@@ -349,7 +360,7 @@ PROJECTS = {
                       "rebate and applies only if the purchaser qualifies; otherwise the list price "
                       "applies. Layouts and dimensions are approximate and subject to change without "
                       "notice. E.&amp;O.E.",
-        "order": ["overview", "plans", "incentives", "deposit_example", "gallery", "pricing", "register",
+        "order": ["plans", "overview", "incentives", "deposit_example", "gallery", "pricing", "register",
                   "setting", "site_plan", "nearby"],
         "register": {
             "title": "Want one of <em>these</em>?",
@@ -2078,7 +2089,13 @@ def build(slug, p):
         '      <div class="fact"><div class="fact-lbl">%s</div><div class="fact-val">%s</div></div>'
         % (k, v) for k, v in p["facts"])
 
-    intro = "\n".join("      <p>%s</p>" % t for t in p["intro"])
+    if p.get("about_rows"):
+        # Short label/value rows (same look as "Getting around") instead of paragraphs.
+        intro = "\n".join('      <div class="cm-row"><span class="cm-time">%s</span>'
+                          '<span class="cm-place">%s</span></div>' % r for r in p["about_rows"])
+        intro += '\n      <div style="height:1.5rem"></div>'
+    else:
+        intro = "\n".join("      <p>%s</p>" % t for t in p["intro"])
 
     plans, plans_dir = (load_plans(p) if p.get("plans") else ([], ""))
     if plans and p.get("plans_only_priced"):
