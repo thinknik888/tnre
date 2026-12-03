@@ -62,9 +62,11 @@ def main():
             # a ready-made plan image (e.g. the builder's own plan card): used whole, unless
             # "crop": true asks for the manifest crop and margin trim like a PDF page
             plan = Image.open(os.path.join(ROOT, p["image"])).convert("RGB")
-            if p.get("crop"):
+            if p.get("crop") or p.get("page_crop"):
                 w, h = plan.size
-                plan = plan.crop((round(w * left), round(h * top), round(w * right), round(h * bottom)))
+                c = p.get("page_crop") or crop
+                plan = plan.crop((round(w * c.get("left", 0.0)), round(h * c["top"]),
+                                  round(w * c.get("right", 1.0)), round(h * c["bottom"])))
                 bbox = Image.eval(plan.convert("L"), lambda v: 0 if v > 245 else 255).getbbox()
                 if bbox:
                     pad = 24

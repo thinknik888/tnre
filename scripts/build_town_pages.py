@@ -1557,6 +1557,220 @@ PROJECTS = {
         # Links shared from the previous version of this page (?plan=ex-56) still open the right drawing.
         "plan_aliases": {"ex-1": "ba", "ex-2": "ba2", "ex-3": "bb", "ex-4": "bb2", "ex-5": "bc", "ex-6": "1a", "ex-7": "1aa", "ex-8": "1b", "ex-9": "1c", "ex-10": "1d", "ex-11": "1e", "ex-12": "1f-d", "ex-13": "1g", "ex-14": "1ha-d", "ex-15": "1i", "ex-16": "1j-d", "ex-17": "1ja-d", "ex-18": "1k", "ex-19": "1l", "ex-20": "1m", "ex-21": "1n", "ex-22": "1o-d", "ex-23": "1p", "ex-24": "1r", "ex-25": "1s", "ex-26": "1t", "ex-27": "1u", "ex-28": "1v", "ex-29": "1w-d", "ex-30": "1x-d", "ex-31": "1y", "ex-32": "1z", "ex-33": "1a-d", "ex-34": "1aa-d", "ex-35": "1b-d", "ex-36": "1bb-d", "ex-37": "1c-d", "ex-38": "1cc-d", "ex-39": "1d-d", "ex-40": "1e-d", "ex-41": "1f-1bb", "ex-42": "1g-d", "ex-43": "1h-d", "ex-44": "1k-d", "ex-45": "1l-d", "ex-46": "1m-d", "ex-47": "1p-d", "ex-48": "1q-d", "ex-49": "1r-d", "ex-50": "1s-d", "ex-51": "1t-d", "ex-52": "1u-d", "ex-53": "1v-d", "ex-54": "1y-d", "ex-55": "2a", "ex-56": "2a-d", "ex-57": "2b", "ex-58": "2b-d", "ex-59": "2c", "ex-60": "2c-d", "ex-61": "2d", "ex-62": "2d-d", "ex-63": "2e", "ex-64": "2f", "ex-65": "2g", "ex-66": "2h", "ex-67": "2j", "ex-68": "2k", "ex-69": "2l", "ex-70": "2m", "ex-71": "2n", "ex-72": "2o", "ex-73": "2p", "ex-74": "2q", "ex-75": "2r", "ex-76": "2s-d", "ex-77": "2u", "ex-78": "2w", "ex-79": "2x", "ex-80": "2y", "ex-81": "2z", "ex-82": "3a", "ex-83": "3b", "ex-84": "3c", "ex-85": "ph-essex", "ex-86": "ph-indigo", "ex-87": "ph-aveline", "ex-88": "ph-02-valencia"},
     },
+    "101-spadina": {
+        "name": "101 Spadina",
+        "builder": "Devron Developments",
+        "hub": {"name": "CN Tower", "href": "../neighbourhoods/cn-tower.html",
+                "extra_label": "All CN Tower plans",
+                "extra_href": "../neighbourhoods/cn-tower.html"},
+        "status": "Pre-construction &middot; Occupancy 2030",
+        "status_kind": "live",
+        "tagline": "A 39-storey stone tower at Spadina &amp; Adelaide, from $587,000.",
+        "address": "101 Spadina Avenue, Toronto &middot; Spadina &amp; Adelaide, Entertainment District",
+        "area": "Entertainment District",
+        "hero": "101-spadina-hero",
+        "hero_alt": "101 Spadina rising over Spadina Avenue",
+        "meta": "101 Spadina by Devron Developments: a 39-storey, 245-suite stone tower at Spadina and Adelaide "
+                "in Toronto's Entertainment District. 15 floor plans from 592 to 2,448 sq ft, two and three "
+                "bedrooms, suites from $587,000. Price list, floor plans and deposit structure.",
+        "facts": [
+            ("From", "$587,000"),
+            ("Size", "441 &ndash; 6,250 sq ft"),
+            ("Bedrooms", "1 &ndash; 3"),
+            ("Suites", "245 &middot; 39 storeys"),
+            ("Deposit", "$10K, then 20% total"),
+            ("Occupancy", "2030"),
+        ],
+        "intro": [
+            "101 Spadina is a 39-storey tower of traditional stone masonry on the southeast corner of "
+            "Spadina Avenue and Adelaide Street West, with a perfect transit score.",
+        ],
+        "about_rows": [
+            ("Developer", "Devron Developments"),
+            ("Architect", "Audax Architecture"),
+            ("Interiors", "II BY IV DESIGN"),
+            ("Building", "39 storeys &middot; 245 suites &middot; 4 elevators"),
+            ("Heating", "Geothermal heating &amp; cooling"),
+            ("Ceilings", "About 9&rsquo; smooth ceilings"),
+            ("Amenities", "Over 12,000 sq ft, incl. a double-height rooftop dining lounge"),
+            ("Parking", "$145,000 (suites 900 sq ft +) &middot; locker $15,000"),
+            ("Fees", "About $0.75 / sq ft, excl. hydro, water &amp; gas"),
+            ("Occupancy", "2030"),
+        ],
+        "plans": "scripts/manifests/101-spadina-plans.json",
+        "plans_only_priced": True,
+        "plans_gate": False,
+        "plans_ratio": "3 / 2",
+        "plans_title": "15 suites with <em>floor plans</em>",
+        "plans_intro": "Two- and three-bedroom suites, from the 592 sq ft two bedroom to the 2,448 sq ft "
+                       "two bedroom plus den on the three-suite floors.",
+        "plans_price_label": "From",
+        "plans_note": "Plans from the 101 Spadina floor plan set; prices from the builder&rsquo;s price list "
+                      "dated September 23, 2025. Prices are starting points and vary by floor. Layouts and "
+                      "dimensions are approximate and subject to change without notice. E.&amp;O.E.",
+        "order": ["plans", "overview", "incentives", "gallery", "pricing", "register", "setting", "nearby"],
+        "register": {
+            "title": "Interested in <em>101 Spadina?</em>",
+            "text": "Leave your number and Nikhil will confirm what is still available, the floor premiums, "
+                    "and the current deposit structure. No pressure, no spam.",
+            "button": "Check availability",
+            "hero_button": "See floor plans &amp; prices",
+            "hero_href": "#floor-plans",
+            "done_title": "Got it.",
+            "done_text": "Nikhil will be in touch shortly. Sooner? Call or text "
+                         "<a href=\"tel:6479240848\">647-924-0848</a>.",
+        },
+        "pricing_title": "Starting-from <em>price list</em>",
+        "tables": [
+            {
+                "title": "Suites with floor plans",
+                "note": "Starting-from prices from the 101 Spadina price list, September 23, 2025. Subject to "
+                        "change without notice. E.&amp;O.E.",
+                "cols": ["Model", "Type", "Sq ft", "Views", "From"],
+                "plan_cols": {"model": 0, "sqft": 2, "price": 4},
+                "groups": [("Two bedroom", [
+                    ["Suite D592", "2 bed &middot; 1 bath", "592", "North East", "$775,000"],
+                    ["Suite D753", "2 bed &middot; 2 bath", "753", "South East", "$995,000"],
+                    ["Suite D818", "2 bed &middot; 2 bath", "818", "South", "$1,045,000"],
+                    ["Suite D762", "2 bed &middot; 2 bath", "762", "North East", "$1,099,000"],
+                    ["Suite D830", "2 bed &middot; 2 bath", "832", "South", "$1,130,000"],
+                ])],
+            },
+            {
+                "title": "Luxury collection",
+                "note": "Terrace, three-suite-floor and penthouse-level suites. The builder&rsquo;s September 23, "
+                        "2025 package lists this pricing as available on request; the range shown is the "
+                        "published guide by floor. Ask Nikhil for the current figure. E.&amp;O.E.",
+                "cols": ["Model", "Type", "Sq ft", "Views", "From", "To"],
+                "plan_cols": {"model": 0, "sqft": 2, "price": 4},
+                "groups": [
+                    ("Two bedroom", [
+                        ["Suite D928", "2 bed + den &middot; 2 bath &middot; 993 sq ft terrace", "928", "South East", "$1,856,000", "$2,320,000"],
+                        ["Suite D993", "2 bed &middot; 2 bath", "993", "North East", "$1,986,000", "$2,482,500"],
+                        ["Suite D1396", "2 bed &middot; 2 bath", "1,396", "North East", "$2,792,000", "$3,490,000"],
+                        ["Suite D2322", "2 bed + den &middot; 3 bath", "2,322", "North South West", "$4,644,000", "$5,805,000"],
+                        ["Suite D2448", "2 bed + den &middot; 3 bath", "2,448", "South East", "$4,896,000", "$6,120,000"],
+                    ]),
+                    ("Three bedroom", [
+                        ["Suite E1100", "3 bed &middot; 2 bath", "1,100", "South", "$2,200,000", "$2,750,000"],
+                        ["Suite E1169", "3 bed &middot; 2 bath", "1,169", "North West", "$2,338,000", "$2,922,500"],
+                        ["Suite E1446", "3 bed &middot; 4 bath", "1,446", "North East South", "$2,892,000", "$3,615,000"],
+                        ["Suite E1465", "3 bed &middot; 3 bath &middot; 1,024 sq ft terrace", "1,465", "South West", "$2,930,000", "$3,662,500"],
+                        ["Suite E1466", "3 bed &middot; 2 bath", "1,466", "South West", "$2,932,000", "$3,665,000"],
+                    ]),
+                ],
+            },
+            {
+                "title": "More suites on the price list",
+                "note": "Floor plans for these suites on request. Lowest starting price shown where a model "
+                        "repeats on more than one floor plate. September 23, 2025 price list. E.&amp;O.E.",
+                "cols": ["Model", "Type", "Sq ft", "Views", "From"],
+                "groups": [
+                    ("One bedroom", [
+                        ["B441", "1 bed", "441", "South", "$587,000"],
+                        ["B457", "1 bed", "457", "North", "$598,000"],
+                        ["B464-1", "1 bed", "464", "South", "$619,000"],
+                        ["C509", "1 bed + den", "509", "South", "$625,000"],
+                        ["B483", "1 bed", "483", "South", "$639,000"],
+                        ["B469", "1 bed", "469", "North East", "$659,000"],
+                        ["C532", "1 bed + den", "532", "North", "$664,000"],
+                    ]),
+                    ("Two &amp; three bedroom", [
+                        ["D690", "2 bed", "689", "North", "$929,000"],
+                        ["D713", "2 bed", "713", "North West", "$1,155,000"],
+                        ["D712", "2 bed", "712", "North West", "$1,179,000"],
+                        ["E981", "3 bed", "981", "South East North", "$1,319,000"],
+                        ["D949", "2 bed", "949", "South", "$1,334,000"],
+                        ["E990", "3 bed", "990", "South East North", "$1,389,000"],
+                        ["D1044", "2 bed", "1,044", "South", "$1,476,000"],
+                        ["D957", "2 bed", "957", "South West", "$1,579,000"],
+                    ]),
+                ],
+            },
+            {
+                "title": "Fees, parking &amp; occupancy",
+                "compact": True,
+                "note": "From the 101 Spadina package, September 23, 2025.",
+                "cols": ["Item", "Detail"],
+                "groups": [("", [
+                    ["Maintenance fees", "About $0.75 per sq ft per month, excl. hydro, water &amp; gas"],
+                    ["Parking", "$145,000 (was $195,000), for suites 900 sq ft and above &middot; $98 / month"],
+                    ["Locker", "$15,000 &middot; $65 / month"],
+                    ["Internet &amp; smart system", "Bulk internet and One Valet: $67.80 / month"],
+                    ["Property taxes", "See the City of Toronto&rsquo;s posted rates"],
+                    ["Occupancy", "2030"],
+                ])],
+            },
+        ],
+        "incentives_title": "Package <em>terms</em>",
+        "incentives": [
+            "Extended deposit: $10,000 on signing, 20% in total spread to occupancy",
+            "Parking reduced by $50,000, from $195,000 to $145,000",
+            "Capped development levies",
+            "$0 assignment fee ($750 + HST solicitor fee)",
+            "Permission to lease during interim occupancy",
+        ],
+        "deposit": {
+            "title": "Extended deposit structure",
+            "rows": [
+                ("On signing", "$10,000"),
+                ("30 days", "Balance to 5%"),
+                ("365 days", "5%"),
+                ("1,000 days", "5%"),
+                ("Occupancy (2030)", "5%"),
+                ("Total", "20%"),
+            ],
+            "foot": "From the builder&rsquo;s September 23, 2025 package, where these terms were offered until "
+                    "December 31, 2025. Ask Nikhil what applies today.",
+        },
+        "commute": [
+            ("About 2 min walk", "New Spadina &amp; Queen subway station (under construction)"),
+            ("At the door", "Spadina streetcar"),
+            ("About 4 min walk", "The Well shops &amp; restaurants"),
+            ("About 5 min walk", "TIFF Bell Lightbox"),
+            ("About 7 min walk", "New GO station at Front St (planned)"),
+            ("About 10 min walk", "Roy Thomson Hall"),
+            ("About 4 min drive", "Gardiner Expressway"),
+        ],
+        "setting": {
+            "image": "101-spadina-rooftop-terrace",
+            "image_alt": "Rooftop terrace and outdoor dining at 101 Spadina",
+            "eyebrow": "Amenities",
+            "title": "Over 12,000 sq ft of <em>amenities</em>",
+            "text": [
+                "A rooftop terrace with outdoor dining and lounge, a double-height rooftop dining lounge, and a "
+                "multipurpose lounge and bar.",
+                "A media lounge, fitness and yoga studios, steam and sauna rooms, a kids zone, a private dining "
+                "lounge and a co-working library lounge, with a 24-hour concierge.",
+            ],
+        },
+        "gallery_title": "Renderings &amp; <em>interiors</em>",
+        "gallery": [
+            ("101-spadina-tower", "101 Spadina at dusk"),
+            ("101-spadina-street", "Looking north up Spadina Avenue"),
+            ("101-spadina-courtyard", "Landscaped courtyard"),
+            ("101-spadina-lobby", "Lobby"),
+            ("101-spadina-lounge", "Lounge"),
+            ("101-spadina-rooftop-lounge", "Double-height rooftop dining lounge"),
+            ("101-spadina-rooftop-terrace", "Rooftop terrace"),
+            ("101-spadina-fitness", "Fitness studio"),
+            ("101-spadina-kitchen", "Suite kitchen and living room"),
+            ("101-spadina-bedroom", "Primary bedroom"),
+            ("101-spadina-ensuite", "Ensuite"),
+            ("101-spadina-skyline", "View toward the CN Tower"),
+        ],
+        "nearby_title": "More near the <em>CN Tower</em>",
+        "nearby": [
+            {"href": "../neighbourhoods/cn-tower.html", "image": "101-spadina-skyline",
+             "alt": "CN Tower neighbourhood", "label": "The neighbourhood", "name": "All CN Tower plans"},
+        ],
+        "cta_line": "Let&rsquo;s talk suites.",
+        "source": "Devron Developments / RDS package and price list for 101 Spadina, September 23, 2025, and the "
+                  "101 Spadina luxury floor plan set.",
+        "plan_aliases": {"sp-s1": "d592", "sp-s2": "d753", "sp-s3": "d762", "sp-s4": "d818", "sp-s5": "d830",
+                         "sp-1": "d928", "sp-2": "d993", "sp-3": "d1396", "sp-4": "d2322", "sp-5": "d2448",
+                         "sp-6": "e1100", "sp-7": "e1169", "sp-8": "e1446", "sp-9": "e1465", "sp-10": "e1466"},
+    },
 }
 
 # Condo towers in this neighbourhood. Their suites live on their own building page;
@@ -1586,7 +1800,7 @@ SIBLINGS = {slug: PROJECTS[slug]["name"] for slug in ORDER}
 
 # Pages built the same way that belong to another neighbourhood hub: written like the
 # rest, but kept out of the Dixie & Lakeshore cards, compare table and counts.
-EXTRA_PAGES = ["8-temple", "exhale", "50-scollard"]
+EXTRA_PAGES = ["8-temple", "exhale", "50-scollard", "101-spadina"]
 DEFAULT_HUB = {"name": "Dixie &amp; Lakeshore", "href": "../neighbourhoods/dixie-lakeshore.html#townhomes",
                "extra_label": "Compare townhomes", "extra_href": "../neighbourhoods/dixie-lakeshore.html#compare"}
 

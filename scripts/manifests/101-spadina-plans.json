@@ -1,0 +1,269 @@
+{
+ "pdf": "~/Downloads/101 Spadina - 2025/Floorplans/101 Spadina - Luxury Package 10.01.2025-8.pdf",
+ "out": "buildings/images/plans/101-spadina",
+ "crop": {
+  "top": 0.0,
+  "bottom": 0.97,
+  "left": 0.17,
+  "right": 0.835
+ },
+ "plans": [
+  {
+   "slug": "d592",
+   "type": "Suite",
+   "name": "Suite D592",
+   "sqft": 592,
+   "beds": "2",
+   "baths": 1,
+   "level": "8-suite floors &middot; North East",
+   "pdf": "~/Downloads/101 Spadina - Package 09.23.2025 - Realtor.pdf",
+   "page": 8,
+   "page_crop": {
+    "top": 0.21,
+    "bottom": 0.81,
+    "left": 0.0,
+    "right": 1.0
+   },
+   "half": "F"
+  },
+  {
+   "slug": "d753",
+   "type": "Suite",
+   "name": "Suite D753",
+   "sqft": 753,
+   "beds": "2",
+   "baths": 2,
+   "level": "8-suite floors &middot; South East",
+   "pdf": "~/Downloads/101 Spadina - Package 09.23.2025 - Realtor.pdf",
+   "page": 11,
+   "page_crop": {
+    "top": 0.21,
+    "bottom": 0.81,
+    "left": 0.0,
+    "right": 1.0
+   },
+   "half": "F"
+  },
+  {
+   "slug": "d762",
+   "type": "Suite",
+   "name": "Suite D762",
+   "sqft": 762,
+   "beds": "2",
+   "baths": 2,
+   "level": "Floors 26&ndash;30 &amp; 33&ndash;36 &middot; North East",
+   "image": "neighbourhoods/images/spadina-std-d762.jpg",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.88,
+    "left": 0.17,
+    "right": 0.855
+   },
+   "half": "F"
+  },
+  {
+   "slug": "d818",
+   "type": "Suite",
+   "name": "Suite D818",
+   "sqft": 818,
+   "beds": "2",
+   "baths": 2,
+   "level": "8-suite floors &middot; South",
+   "pdf": "~/Downloads/101 Spadina - Package 09.23.2025 - Realtor.pdf",
+   "page": 10,
+   "page_crop": {
+    "top": 0.21,
+    "bottom": 0.81,
+    "left": 0.0,
+    "right": 1.0
+   },
+   "half": "F"
+  },
+  {
+   "slug": "d830",
+   "type": "Suite",
+   "name": "Suite D830",
+   "sqft": 832,
+   "beds": "2",
+   "baths": 2,
+   "level": "8-suite floors &middot; South",
+   "pdf": "~/Downloads/101 Spadina - Package 09.23.2025 - Realtor.pdf",
+   "page": 9,
+   "page_crop": {
+    "top": 0.21,
+    "bottom": 0.81,
+    "left": 0.0,
+    "right": 1.0
+   },
+   "half": "F"
+  },
+  {
+   "slug": "d928",
+   "type": "Suite",
+   "name": "Suite D928",
+   "sqft": 928,
+   "beds": "2 + den",
+   "baths": 2,
+   "level": "Floor 15 &middot; South East &middot; 993 sq ft terrace",
+   "pdf": "~/Downloads/101 Spadina - 2025/Floorplans/101 Spadina - Luxury Package 10.01.2025-8.pdf",
+   "page": 1,
+   "half": "F"
+  },
+  {
+   "slug": "d993",
+   "type": "Suite",
+   "name": "Suite D993",
+   "sqft": 993,
+   "beds": "2",
+   "baths": 2,
+   "level": "Penthouse levels &middot; North East",
+   "pdf": "~/Downloads/101 Spadina - 2025/Floorplans/101 Spadina - Luxury Package 10.01.2025-9.pdf",
+   "page": 1,
+   "half": "F",
+   "page_crop": {
+    "top": 0,
+    "bottom": 0.81,
+    "left": 0.17,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "d1396",
+   "type": "Suite",
+   "name": "Suite D1396",
+   "sqft": 1396,
+   "beds": "2",
+   "baths": 2,
+   "level": "3-suite floors &middot; North East",
+   "pdf": "~/Downloads/101 Spadina - 2025/Floorplans/101 Spadina - Luxury Package 10.01.2025-10.pdf",
+   "page": 1,
+   "half": "F",
+   "page_crop": {
+    "top": 0,
+    "bottom": 0.76,
+    "left": 0.17,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "d2322",
+   "type": "Suite",
+   "name": "Suite D2322",
+   "sqft": 2322,
+   "beds": "2 + den",
+   "baths": 3,
+   "level": "3-suite floors &middot; North South West",
+   "pdf": "~/Downloads/101 Spadina - 2025/Floorplans/101 Spadina - Luxury Package 10.01.2025-11.pdf",
+   "page": 1,
+   "half": "F"
+  },
+  {
+   "slug": "d2448",
+   "type": "Suite",
+   "name": "Suite D2448",
+   "sqft": 2448,
+   "beds": "2 + den",
+   "baths": 3,
+   "level": "3-suite floors &middot; South East",
+   "pdf": "~/Downloads/101 Spadina - 2025/Floorplans/101 Spadina - Luxury Package 10.01.2025-12.pdf",
+   "page": 1,
+   "half": "F",
+   "page_crop": {
+    "top": 0,
+    "bottom": 0.79,
+    "left": 0.17,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "e1100",
+   "type": "Suite",
+   "name": "Suite E1100",
+   "sqft": 1100,
+   "beds": "3",
+   "baths": 2,
+   "level": "Penthouse levels &middot; South",
+   "pdf": "~/Downloads/101 Spadina - 2025/Floorplans/101 Spadina - Luxury Package 10.01.2025-13.pdf",
+   "page": 1,
+   "half": "F",
+   "page_crop": {
+    "top": 0,
+    "bottom": 0.825,
+    "left": 0.17,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "e1169",
+   "type": "Suite",
+   "name": "Suite E1169",
+   "sqft": 1169,
+   "beds": "3",
+   "baths": 2,
+   "level": "Penthouse levels &middot; North West",
+   "pdf": "~/Downloads/101 Spadina - 2025/Floorplans/101 Spadina - Luxury Package 10.01.2025-14.pdf",
+   "page": 1,
+   "half": "F",
+   "page_crop": {
+    "top": 0,
+    "bottom": 0.81,
+    "left": 0.17,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "e1446",
+   "type": "Suite",
+   "name": "Suite E1446",
+   "sqft": 1446,
+   "beds": "3",
+   "baths": 4,
+   "level": "Penthouse levels &middot; North East South",
+   "pdf": "~/Downloads/101 Spadina - 2025/Floorplans/101 Spadina - Luxury Package 10.01.2025-15.pdf",
+   "page": 1,
+   "half": "F",
+   "page_crop": {
+    "top": 0,
+    "bottom": 0.97,
+    "left": 0.17,
+    "right": 0.857
+   }
+  },
+  {
+   "slug": "e1465",
+   "type": "Suite",
+   "name": "Suite E1465",
+   "sqft": 1465,
+   "beds": "3",
+   "baths": 3,
+   "level": "Floor 15 &middot; South West &middot; 1,024 sq ft terrace",
+   "pdf": "~/Downloads/101 Spadina - 2025/Floorplans/101 Spadina - Luxury Package 10.01.2025-16.pdf",
+   "page": 1,
+   "half": "F",
+   "page_crop": {
+    "top": 0,
+    "bottom": 0.81,
+    "left": 0.17,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "e1466",
+   "type": "Suite",
+   "name": "Suite E1466",
+   "sqft": 1466,
+   "beds": "3",
+   "baths": 2,
+   "level": "Penthouse levels &middot; South West",
+   "pdf": "~/Downloads/101 Spadina - 2025/Floorplans/101 Spadina - Luxury Package 10.01.2025-17.pdf",
+   "page": 1,
+   "half": "F",
+   "page_crop": {
+    "top": 0,
+    "bottom": 0.97,
+    "left": 0.17,
+    "right": 0.85
+   }
+  }
+ ]
+}

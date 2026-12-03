@@ -1,0 +1,18 @@
+{
+ "source_dir": "~/Downloads/101 Spadina - 2025/Renderings",
+ "images": [
+  {"name": "101-spadina-hero", "file": "101 Spadina Renderings 16.jpg", "widths": "hero"},
+  {"name": "101-spadina-tower", "file": "101 Spadina Renderings 1.jpg", "crop": [0.0, 0.0, 1.0, 0.85]},
+  {"name": "101-spadina-skyline", "file": "101 Spadina Renderings 2.jpg"},
+  {"name": "101-spadina-street", "file": "101 Spadina Renderings 12.jpg"},
+  {"name": "101-spadina-courtyard", "file": "101 Spadina Renderings 9.jpg"},
+  {"name": "101-spadina-lobby", "file": "101 Spadina Renderings 7.jpg"},
+  {"name": "101-spadina-lounge", "file": "101 Spadina Renderings 4.jpg"},
+  {"name": "101-spadina-rooftop-lounge", "file": "101 Spadina Renderings 10.jpg"},
+  {"name": "101-spadina-rooftop-terrace", "file": "101 Spadina Renderings 13.jpg"},
+  {"name": "101-spadina-fitness", "file": "101 Spadina Renderings 15.jpg"},
+  {"name": "101-spadina-kitchen", "file": "101 Spadina Renderings 18.jpg"},
+  {"name": "101-spadina-bedroom", "file": "101 Spadina Renderings 27.jpg"},
+  {"name": "101-spadina-ensuite", "file": "101 Spadina Renderings 24.jpg"}
+ ]
+}
