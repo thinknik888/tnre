@@ -1,0 +1,23 @@
+{
+ "source_dir": "/private/tmp/claude-501/-Users-nik-Library-Application-Support-Claude-scratch-workspaces-cada0131-15aa-4196-aaf7-3f1f33f2b580-4863c309-3ee0-4f00-bfed-c1ab6b32fea6-scratch-2026-12-03-5f23a7/7ed9587c-e5f2-4f6c-90f4-29fe5a066a2c/scratchpad/fp/QTower/Renderings",
+ "images": [
+  {"name": "q-tower-hero", "file": "Jewel Box.jpg", "widths": "hero", "crop": [0.0, 0.08, 1.0, 0.88]},
+  {"name": "q-tower-exterior", "file": "Jewel Box.jpg"},
+  {"name": "q-tower-worms-eye", "file": "Worms Eye View.jpg"},
+  {"name": "q-tower-arrival", "file": "Arrival.jpg"},
+  {"name": "q-tower-porte-cochere", "file": "Porte Cochere.jpg"},
+  {"name": "q-tower-lobby", "file": "Lobby.jpg"},
+  {"name": "q-tower-social-lounge", "file": "Social Lounge.jpg"},
+  {"name": "q-tower-games-room", "file": "Poker Room.jpg"},
+  {"name": "q-tower-outdoor-lounge", "file": "Ping Pong.jpg"},
+  {"name": "q-tower-outdoor-dining", "file": "Outdoor Dining.jpg"},
+  {"name": "q-tower-pickleball", "file": "Sport Court.jpg"},
+  {"name": "q-tower-kids-zone", "file": "Kids Zone.jpg"},
+  {"name": "q-tower-suite-day", "file": "Daytime Suite.jpg"},
+  {"name": "q-tower-suite-evening", "file": "Evening Suite.jpg"},
+  {"name": "q-tower-kitchen-light", "file": "Kitchen Light Palette.jpg"},
+  {"name": "q-tower-kitchen-dark", "file": "Kitchen Dark Palette.jpg"},
+  {"name": "q-tower-view", "file": "Hero.jpg"},
+  {"name": "q-tower-aerial", "file": "Aerial View.jpg"}
+ ]
+}

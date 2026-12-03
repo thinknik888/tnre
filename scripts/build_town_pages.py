@@ -2570,6 +2570,190 @@ PROJECTS = {
         "plan_aliases": {"bedford-1295t": "1295", "bedford-1333": "1333", "bedford-1535": "1535",
                          "bedford-1605": "1605", "bedford-1607": "1607", "bedford-2749": "2749"},
     },
+    "q-tower": {
+        "name": "Q Tower",
+        "builder": "Lifetime Developments &amp; DiamondCorp",
+        "hub": {"name": "CN Tower", "href": "../neighbourhoods/cn-tower.html",
+                "extra_label": "All CN Tower plans",
+                "extra_href": "../neighbourhoods/cn-tower.html"},
+        "status": "Now selling &middot; The Harbour Collection",
+        "status_kind": "live",
+        "tagline": "A 60-storey tower on Queens Quay West, Harbour Collection suites from $571,593 net of HST rebate.",
+        "address": "200 Queens Quay West, Toronto &middot; Queens Quay W &amp; York St, Harbourfront",
+        "area": "Harbourfront",
+        "hero": "q-tower-hero",
+        "hero_alt": "Q Tower at dusk beside the CN Tower and the lake",
+        "meta": "Q Tower by Lifetime Developments and DiamondCorp: a 60-storey, 896-suite tower at 200 Queens Quay West "
+                "on Toronto's central waterfront. The Harbour Collection on levels 5 and 6: 14 suites from 562 to 756 sq ft, "
+                "one bedroom to two bedrooms, from $571,593 net of the HST rebate ($645,900 list). Prices and floor plans.",
+        "facts": [
+            ("From", "$571,593*"),
+            ("Size", "562 &ndash; 756 sq ft"),
+            ("Bedrooms", "1 &ndash; 2"),
+            ("Suites", "896 &middot; 60 storeys"),
+            ("Deposit", "$10K, then 20% total"),
+            ("Fees", "$0.69 / sq ft"),
+        ],
+        "intro": [
+            "Q Tower is a 60-storey, 896-suite tower by Lifetime Developments and DiamondCorp at 200 Queens Quay "
+            "West, on Toronto&rsquo;s central waterfront.",
+        ],
+        "logos": [
+            ("q-tower-logo.png", "Q Tower", 44),
+            ("q-tower-developers-logo.png", "Lifetime Developments and DiamondCorp", 26),
+        ],
+        "about_rows": [
+            ("Developers", "Lifetime Developments &amp; DiamondCorp"),
+            ("Architect", "Wallman Architects"),
+            ("Interiors", "U31 &middot; artwork by Michael Moebius"),
+            ("Building", "60 storeys &middot; 896 suites &middot; porte-coch&egrave;re arrival"),
+            ("Ceilings", "9&rsquo; and 10&rsquo; smooth ceilings"),
+            ("Outdoor", "A balcony or terrace on most suites, as per plan"),
+            ("Amenities", "Over 27,000 sq ft across four levels, incl. a rooftop pickleball court"),
+            ("Smart home", "1VALET keyless entry, facial recognition &amp; package scanning"),
+            ("Collection", "The Harbour Collection &middot; levels 5 &amp; 6"),
+        ],
+        "plans": "scripts/manifests/q-tower-plans.json",
+        "plans_only_priced": True,
+        "plans_gate": False,
+        "plans_ratio": "4 / 5",
+        "plans_title": "14 Harbour Collection suites on the <em>price list</em>",
+        "plans_intro": "Every suite on the levels 5 &amp; 6 price list, from the 562 sq ft one bedroom plus study to the "
+                       "756 sq ft south-facing two bedroom.",
+        "plans_note": "Plans and prices from the Q Tower Harbour Collection 2026 package (levels 5 &amp; 6 price list). "
+                      "*Net price reflects the HST rebate, available only to eligible purchasers who will live in "
+                      "the suite as their primary residence, with the agreement signed by March 31, 2027; investors "
+                      "pay the list price and full HST. Layouts and dimensions are approximate and subject to change "
+                      "without notice. E.&amp;O.E.",
+        "order": ["plans", "overview", "incentives", "gallery", "pricing", "register", "setting", "nearby"],
+        "register": {
+            "title": "Want one of <em>these</em>?",
+            "text": "Leave your number and Nikhil will check which Harbour Collection suites are still available, "
+                    "confirm whether you qualify for the HST rebate, and walk you through the deposit. No pressure, no spam.",
+            "button": "Check availability",
+            "hero_button": "See floor plans &amp; prices",
+            "hero_href": "#floor-plans",
+            "done_title": "Got it.",
+            "done_text": "Nikhil will be in touch shortly. Sooner? Call or text "
+                         "<a href=\"tel:6479240848\">647-924-0848</a>.",
+        },
+        "pricing_title": "Harbour Collection <em>price list</em>",
+        "tables": [
+            {
+                "title": "Levels 5 &amp; 6 &middot; 14 suites",
+                "note": "*Net of the HST rebate, available only to eligible purchasers who will occupy the suite as "
+                        "their primary residence (agreement signed by March 31, 2027); otherwise the list price applies "
+                        "and investors pay the full HST. From the Q Tower Harbour Collection 2026 package. Subject to "
+                        "change without notice. E.&amp;O.E.",
+                "cols": ["Model", "Suite", "Type", "Sq ft", "Exposure", "List price", "Net of HST rebate*"],
+                "plan_cols": {"model": 0, "sqft": 3, "price": 5, "net": 6},
+                "groups": [
+                    ("One bedroom &amp; one bedroom + den", [
+                        ["Q562", "516", "1 bed + study", "562", "N", "$645,900", "$571,593"],
+                        ["Q612", "522", "1 bed + den", "612", "E", "$691,900", "$612,301"],
+                        ["Q635", "503", "1 bed + den", "635", "S", "$777,900", "$688,407"],
+                        ["Q678", "521", "1 bed + den", "678", "N", "$766,900", "$678,673"],
+                    ]),
+                    ("Two bedroom", [
+                        ["Q626", "513", "2 bed", "626", "N", "$735,900", "$651,239"],
+                        ["Q647", "514", "2 bed", "647", "N", "$759,900", "$672,478"],
+                        ["Q649", "512", "2 bed", "649", "N", "$762,900", "$675,133"],
+                        ["Q654", "511", "2 bed", "654", "N", "$767,900", "$679,558"],
+                        ["Q668", "501", "2 bed", "668", "S", "$851,900", "$753,894"],
+                        ["Q668-T", "601", "2 bed &middot; terrace", "668", "S", "$867,900", "$768,053"],
+                        ["Q684", "518", "2 bed", "684", "N", "$786,900", "$696,372"],
+                        ["Q701", "530", "2 bed", "701", "S", "$858,900", "$760,088"],
+                        ["Q737", "517", "2 bed", "737", "N", "$847,900", "$750,354"],
+                        ["Q756", "502", "2 bed", "756", "S", "$925,900", "$819,381"],
+                    ]),
+                ],
+            },
+            {
+                "title": "Fees, parking &amp; charges",
+                "compact": True,
+                "note": "From the Q Tower Harbour Collection 2026 package.",
+                "cols": ["Item", "Detail"],
+                "groups": [("", [
+                    ["Maintenance fees", "Est. $0.69 per sq ft per month; hydro &amp; water individually metered"],
+                    ["Parking", "$129,000 (was $139,000) &middot; two bedrooms and larger &middot; $149.95 / month"],
+                    ["Locker", "Waitlist &middot; $49.95 / month"],
+                    ["Smart home &amp; internet", "$65 plus HST per month"],
+                    ["Development charges", "Capped: 1 bed &amp; 1 + den $15,500 + HST; 2 bed &amp; larger $17,500 + HST"],
+                    ["Utility metering", "Capped at $3,000"],
+                ])],
+            },
+        ],
+        "incentives_title": "Current <em>incentives</em>",
+        "incentives": [
+            "$10,000 off parking: $129,000 instead of $139,000 (two bedrooms and larger)",
+            "Free assignment",
+            "Development charges capped: $15,500 + HST (one bed &amp; one + den), $17,500 + HST (two bed)",
+            "Right to lease during occupancy",
+            "Utility metering capped at $3,000",
+        ],
+        "deposit": {
+            "title": "Extended deposit schedule",
+            "rows": [
+                ("On signing", "$10,000"),
+                ("30 days", "Balance to 5%"),
+                ("200 days", "2.5%"),
+                ("365 days", "2.5%"),
+                ("540 days", "2.5%"),
+                ("630 days", "2.5%"),
+                ("Occupancy", "5%"),
+                ("Total", "20%"),
+            ],
+            "foot": "From the Q Tower Harbour Collection 2026 package. Subject to the vendor&rsquo;s conditions; "
+                    "may change or end without notice.",
+        },
+        "commute": [
+            ("1 min walk", "Queens Quay streetcar"),
+            ("5 min walk", "Union Station: subway, GO, UP Express &amp; the PATH"),
+            ("5 min walk", "Scotiabank Arena"),
+            ("7 min walk", "Rogers Centre"),
+            ("Steps away", "Harbourfront Centre, Queen&rsquo;s Quay Terminal &amp; the waterfront trail"),
+            ("25 min", "Pearson Airport by UP Express from Union"),
+        ],
+        "setting": {
+            "image": "q-tower-outdoor-dining",
+            "image_alt": "Outdoor dining terrace at Q Tower",
+            "eyebrow": "Amenities",
+            "title": "27,000 sq ft of <em>amenities</em>",
+            "text": [
+                "A double-height lobby with concierge; on the 2nd floor, indoor/outdoor fitness with Freemotion "
+                "equipment, a yoga studio, massage room, co-working space and a James Bond inspired games room.",
+                "A 3rd-floor Q Lounge, private dining and theatre room with an outdoor dining terrace, BBQ and pizza "
+                "oven; on the 6th, a view lounge, kid&rsquo;s zone with playground and a full-size pickleball court.",
+            ],
+        },
+        "gallery_title": "Renderings &amp; <em>interiors</em>",
+        "gallery": [
+            ("q-tower-exterior", "Q Tower at dusk"),
+            ("q-tower-worms-eye", "Q Tower from Queens Quay"),
+            ("q-tower-arrival", "Arrival"),
+            ("q-tower-porte-cochere", "Porte-coch&egrave;re"),
+            ("q-tower-lobby", "Lobby"),
+            ("q-tower-social-lounge", "Q Lounge"),
+            ("q-tower-games-room", "Games room"),
+            ("q-tower-outdoor-lounge", "Outdoor social lounge"),
+            ("q-tower-pickleball", "Pickleball court"),
+            ("q-tower-kids-zone", "Kid&rsquo;s zone"),
+            ("q-tower-suite-day", "Suite by day"),
+            ("q-tower-suite-evening", "Suite by night"),
+            ("q-tower-kitchen-light", "Kitchen, light palette"),
+            ("q-tower-kitchen-dark", "Kitchen, dark palette"),
+            ("q-tower-view", "The view over the harbour"),
+            ("q-tower-aerial", "Downtown and the waterfront"),
+        ],
+        "nearby_title": "More near the <em>CN Tower</em>",
+        "nearby": [
+            {"href": "../neighbourhoods/cn-tower.html", "image": "q-tower-aerial",
+             "alt": "CN Tower neighbourhood", "label": "The neighbourhood", "name": "All CN Tower plans"},
+        ],
+        "cta_line": "Let&rsquo;s talk suites.",
+        "source": "Lifetime Developments &amp; DiamondCorp Q Tower Harbour Collection 2026 broker and client packages, "
+                  "Q Tower brochure and investor brochure.",
+    },
 }
 
 # Condo towers in this neighbourhood. Their suites live on their own building page;
@@ -2601,7 +2785,7 @@ SIBLINGS = {slug: PROJECTS[slug]["name"] for slug in ORDER}
 # rest, but kept out of the Dixie & Lakeshore cards, compare table and counts.
 # Built but hidden from the site for now (no listings, links or homepage cards; noindex).
 HIDDEN = {"50-scollard", "xo2"}
-EXTRA_PAGES = ["8-temple", "exhale", "50-scollard", "101-spadina", "akra", "xo2", "south-forest-hill", "aqualuna", "the-bedford"]
+EXTRA_PAGES = ["8-temple", "exhale", "50-scollard", "101-spadina", "akra", "xo2", "south-forest-hill", "aqualuna", "the-bedford", "q-tower"]
 DEFAULT_HUB = {"name": "Dixie &amp; Lakeshore", "href": "../neighbourhoods/dixie-lakeshore.html#townhomes",
                "extra_label": "Compare townhomes", "extra_href": "../neighbourhoods/dixie-lakeshore.html#compare"}
 

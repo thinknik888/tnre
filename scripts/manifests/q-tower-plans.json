@@ -1,0 +1,161 @@
+{
+ "pdf": "/private/tmp/claude-501/-Users-nik-Library-Application-Support-Claude-scratch-workspaces-cada0131-15aa-4196-aaf7-3f1f33f2b580-4863c309-3ee0-4f00-bfed-c1ab6b32fea6-scratch-2026-12-03-5f23a7/7ed9587c-e5f2-4f6c-90f4-29fe5a066a2c/scratchpad/fp/QTower/Price List, Incentives, Project Details & Sales Procedures/Q Tower Harbour Collection - Broker Package.pdf",
+ "out": "buildings/images/plans/q-tower",
+ "crop": {
+  "top": 0.165,
+  "bottom": 0.765,
+  "left": 0.0,
+  "right": 1.0
+ },
+ "mask": [
+  [
+   0.7,
+   0.0,
+   1.0,
+   0.2
+  ]
+ ],
+ "plans": [
+  {
+   "slug": "q562",
+   "type": "Suite",
+   "name": "Q562",
+   "sqft": 562,
+   "beds": "1",
+   "level": "1 bed + study &middot; Suite 516 &middot; Level 5 &middot; North &middot; 40 sq ft balcony",
+   "page": 4,
+   "half": "F"
+  },
+  {
+   "slug": "q612",
+   "type": "Suite",
+   "name": "Q612",
+   "sqft": 612,
+   "beds": "1 + den",
+   "level": "Suite 522 &middot; Level 5 &middot; East &middot; 75 sq ft balcony",
+   "page": 5,
+   "half": "F"
+  },
+  {
+   "slug": "q635",
+   "type": "Suite",
+   "name": "Q635",
+   "sqft": 635,
+   "beds": "1 + den",
+   "level": "Suite 503 &middot; Level 5 &middot; South &middot; 34 sq ft balcony",
+   "page": 6,
+   "half": "F"
+  },
+  {
+   "slug": "q678",
+   "type": "Suite",
+   "name": "Q678",
+   "sqft": 678,
+   "beds": "1 + den",
+   "level": "Suite 521 &middot; Level 5 &middot; North &middot; 63 sq ft balcony",
+   "page": 7,
+   "half": "F"
+  },
+  {
+   "slug": "q626",
+   "type": "Suite",
+   "name": "Q626",
+   "sqft": 626,
+   "beds": "2",
+   "level": "Suite 513 &middot; Level 5 &middot; North &middot; 63 sq ft balcony",
+   "page": 8,
+   "half": "F"
+  },
+  {
+   "slug": "q647",
+   "type": "Suite",
+   "name": "Q647",
+   "sqft": 647,
+   "beds": "2",
+   "level": "Suite 514 &middot; Level 5 &middot; North &middot; 33 sq ft balcony",
+   "page": 9,
+   "half": "F"
+  },
+  {
+   "slug": "q649",
+   "type": "Suite",
+   "name": "Q649",
+   "sqft": 649,
+   "beds": "2",
+   "level": "Suite 512 &middot; Level 5 &middot; North &middot; 39 sq ft balcony",
+   "page": 10,
+   "half": "F"
+  },
+  {
+   "slug": "q654",
+   "type": "Suite",
+   "name": "Q654",
+   "sqft": 654,
+   "beds": "2",
+   "level": "Suite 511 &middot; Level 5 &middot; North &middot; 65 sq ft balcony",
+   "page": 11,
+   "half": "F"
+  },
+  {
+   "slug": "q668",
+   "type": "Suite",
+   "name": "Q668",
+   "sqft": 668,
+   "beds": "2",
+   "level": "Suite 501 &middot; Level 5 &middot; South &middot; 76 sq ft balcony",
+   "page": 12,
+   "half": "F"
+  },
+  {
+   "slug": "q668-t",
+   "type": "Suite",
+   "name": "Q668-T",
+   "sqft": 668,
+   "beds": "2",
+   "level": "Suite 601 &middot; Level 6 &middot; South &middot; 117 sq ft terrace",
+   "page": 13,
+   "half": "F"
+  },
+  {
+   "slug": "q684",
+   "type": "Suite",
+   "name": "Q684",
+   "sqft": 684,
+   "beds": "2",
+   "level": "Suite 518 &middot; Level 5 &middot; North &middot; 32 sq ft balcony",
+   "page": 14,
+   "half": "F"
+  },
+  {
+   "slug": "q701",
+   "type": "Suite",
+   "name": "Q701",
+   "sqft": 701,
+   "beds": "2",
+   "level": "Suite 530 &middot; Level 5 &middot; South &middot; 81 sq ft balcony",
+   "page": 15,
+   "half": "F"
+  },
+  {
+   "slug": "q737",
+   "type": "Suite",
+   "name": "Q737",
+   "sqft": 737,
+   "beds": "2",
+   "level": "Suite 517 &middot; Level 5 &middot; North &middot; 89 sq ft balcony",
+   "page": 16,
+   "half": "F"
+  },
+  {
+   "slug": "q756",
+   "type": "Suite",
+   "name": "Q756",
+   "sqft": 756,
+   "beds": "2",
+   "level": "Suite 502 &middot; Level 5 &middot; South &middot; 69 sq ft balcony",
+   "page": 17,
+   "half": "F"
+  }
+ ],
+ "ink": 1.6
+}
