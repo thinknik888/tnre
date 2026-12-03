@@ -117,6 +117,17 @@
              text-transform: uppercase; padding: 7px 13px; cursor: pointer; color: var(--muted); transition: all 0.15s; }
     .chip:hover { border-color: #002244; color: #002244; }
     .chip.on { background: #002244; border-color: #002244; color: #fff; }
+    /* header: pick a neighbourhood */
+    .nbm { position: relative; }
+    .nbm summary { list-style: none; cursor: pointer; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+    .nbm summary::-webkit-details-marker { display: none; }
+    .nbm summary::after { content: " \25BE"; }
+    .nbm summary:hover, .nbm[open] summary { color: var(--gold); }
+    .nbm-panel { position: absolute; top: calc(100% + 12px); right: -12px; z-index: 50; background: #fff; border: 1px solid #d8d4cc;
+                 box-shadow: 0 12px 30px rgba(0,34,68,0.14); padding: 8px 0; min-width: 220px; }
+    .nbm-panel a { display: block; padding: 8px 18px; font-size: 13px; color: #002244; text-decoration: none; }
+    .nbm-panel a:hover { background: #f5f2ec; }
+    .nbm-grp { font-size: 9.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); padding: 10px 18px 4px; }
     /* dropdown filters: tick as many as you like in each */
     .filters-top { padding: 22px 60px 0; position: relative; z-index: 20; }
     @media (max-width: 768px) { .filters-top { padding: 16px 16px 0; } }
@@ -195,7 +206,8 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 <body>
   <nav>
     <a href="/" class="logo">Condos<em>Around</em></a>
-    <div style="display:flex; gap:1.5rem;">
+    <div style="display:flex; gap:1.5rem; align-items:center;">
+      <details class="nbm"><summary>Neighbourhoods</summary><div class="nbm-panel"><div class="nbm-grp">Toronto</div><a href="neighbourhoods/cn-tower.html">CN Tower</a><a href="neighbourhoods/yorkville.html">Yorkville</a><a href="neighbourhoods/yonge-eglinton.html">Yonge &amp; Eglinton</a><a href="neighbourhoods/forest-hill.html">Forest Hill</a><a href="neighbourhoods/liberty-village.html">Liberty Village</a><a href="neighbourhoods/toronto-waterfront-east.html">Waterfront East</a><div class="nbm-grp">Mississauga</div><a href="neighbourhoods/square-one.html">Square One</a><a href="neighbourhoods/dixie-lakeshore.html">Dixie &amp; Lakeshore</a><div class="nbm-grp">Durham</div><a href="neighbourhoods/pickering-go.html">Pickering GO</a></div></details>
       <a href="buildings/map.html" style="font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); text-decoration:none; transition:color 0.2s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--muted)'">Map</a>
       <a href="pages/stats.html" style="font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); text-decoration:none; transition:color 0.2s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--muted)'">Stats</a>
       <a href="about.html" style="font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); text-decoration:none; transition:color 0.2s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--muted)'">About</a>
@@ -804,6 +816,12 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
     emptyEl.textContent = 'The plan list could not load. Browse by neighbourhood below, or open the full browser.';
   });
 })();
+</script>
+<script>
+document.addEventListener('click', function (e) {
+  var d = document.querySelector('details.nbm');
+  if (d && d.open && !d.contains(e.target)) d.open = false;
+});
 </script>
 </body>
 </html>
