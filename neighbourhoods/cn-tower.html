@@ -172,12 +172,12 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
     <div class="sc-box sc-photos">
       <div class="sc-tag">Projects &middot; tap to view</div><div class="sc-count">1 / 6</div>
       <div class="sc-track">
-      <a class="sc-slide" href="../buildings/concord-canada-house.html"><img class="sc-proj-img" src="images/ch-sky-pool.jpg" alt="Concord Canada House" loading="lazy" decoding="async"><div class="sc-cap"><b>Concord Canada House</b><span>22 floor plans</span><i>From $467,000</i></div></a>
+      <a class="sc-slide" href="../buildings/concord-canada-house.html"><img class="sc-proj-img" src="images/ch-photo-cn-tower-night.jpg" alt="Concord Canada House" loading="lazy" decoding="async"><div class="sc-cap"><b>Concord Canada House</b><span>22 floor plans</span><i>From $467,000</i></div></a>
       <a class="sc-slide" href="../buildings/101-spadina.html"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="../buildings/images/towns/101-spadina-hero-480.avif 480w, ../buildings/images/towns/101-spadina-hero-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../buildings/images/towns/101-spadina-hero-480.avif 480w, ../buildings/images/towns/101-spadina-hero-800.avif 800w, ../buildings/images/towns/101-spadina-hero-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="../buildings/images/towns/101-spadina-hero-480.webp 480w, ../buildings/images/towns/101-spadina-hero-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../buildings/images/towns/101-spadina-hero-480.webp 480w, ../buildings/images/towns/101-spadina-hero-800.webp 800w, ../buildings/images/towns/101-spadina-hero-1280.webp 1280w">  <img src="../buildings/images/towns/101-spadina-hero.jpg" alt="101 Spadina rising over Spadina Avenue" loading="lazy" decoding="async" class="sc-proj-img"></picture><div class="sc-cap"><b>101 Spadina</b><span>15 floor plans</span><i>From $775,000</i></div></a>
       <a class="sc-slide" href="../buildings/q-tower.html"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="../buildings/images/towns/q-tower-hero-480.avif 480w, ../buildings/images/towns/q-tower-hero-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../buildings/images/towns/q-tower-hero-480.avif 480w, ../buildings/images/towns/q-tower-hero-800.avif 800w, ../buildings/images/towns/q-tower-hero-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="../buildings/images/towns/q-tower-hero-480.webp 480w, ../buildings/images/towns/q-tower-hero-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../buildings/images/towns/q-tower-hero-480.webp 480w, ../buildings/images/towns/q-tower-hero-800.webp 800w, ../buildings/images/towns/q-tower-hero-1280.webp 1280w">  <img src="../buildings/images/towns/q-tower-hero.jpg" alt="Q Tower at dusk beside the CN Tower and the lake" loading="lazy" decoding="async" class="sc-proj-img"></picture><div class="sc-cap"><b>Q Tower</b><span>14 floor plans</span><i>From $645,900</i></div></a>
-      <a class="sc-slide" href="../buildings/king-toronto.html"><img class="sc-proj-img" src="images/king-info-1.jpg" alt="King Toronto" loading="lazy" decoding="async"><div class="sc-cap"><b>King Toronto</b><span>9 floor plans</span><i>From $1,243,990</i></div></a>
+      <a class="sc-slide" href="../buildings/king-toronto.html"><img class="sc-proj-img" src="images/king-ph-2.jpg" alt="King Toronto" loading="lazy" decoding="async"><div class="sc-cap"><b>King Toronto</b><span>9 floor plans</span><i>From $1,243,990</i></div></a>
       <a class="sc-slide" href="../buildings/the-well.html"><img class="sc-proj-img" src="images/the-well-exterior-signature.jpg" alt="The Well" loading="lazy" decoding="async"><div class="sc-cap"><b>The Well</b><span>4 floor plans</span><i>From $1,650,000</i></div></a>
-      <a class="sc-slide" href="../buildings/king-toronto-penthouse.html"><img class="sc-proj-img" src="images/king-ph-13.jpg" alt="King Toronto Penthouse" loading="lazy" decoding="async"><div class="sc-cap"><b>King Toronto Penthouse</b><span>2 floor plans</span><i>From $7,799,990</i></div></a>
+      <a class="sc-slide" href="../buildings/king-toronto-penthouse.html"><img class="sc-proj-img" src="images/king-ph-14.jpg" alt="King Toronto Penthouse" loading="lazy" decoding="async"><div class="sc-cap"><b>King Toronto Penthouse</b><span>2 floor plans</span><i>From $7,799,990</i></div></a>
       </div>
       <button type="button" class="sc-nav sc-prev" aria-label="Previous">&lsaquo;</button><button type="button" class="sc-nav sc-next" aria-label="Next">&rsaquo;</button>
     </div>
@@ -245,10 +245,12 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 <script>
 (function () {
   Array.prototype.forEach.call(document.querySelectorAll('.sc-box'), function (box) {
-    var track = box.querySelector('.sc-track'), n = track.children.length, count = box.querySelector('.sc-count');
+    var track = box.querySelector('.sc-track'), count = box.querySelector('.sc-count');
+    // slides a filter has hidden don't count
+    function n() { return Array.prototype.filter.call(track.children, function (c) { return !c.hidden; }).length || 1; }
     function idx() { return Math.round(track.scrollLeft / track.clientWidth); }
-    function go(i) { track.scrollTo({ left: ((i + n) % n) * track.clientWidth, behavior: 'smooth' }); }
-    track.addEventListener('scroll', function () { count.textContent = (idx() + 1) + ' / ' + n; }, { passive: true });
+    function go(i) { var k = n(); track.scrollTo({ left: ((i + k) % k) * track.clientWidth, behavior: 'smooth' }); }
+    track.addEventListener('scroll', function () { count.textContent = (idx() + 1) + ' / ' + n(); }, { passive: true });
     box.querySelector('.sc-prev').addEventListener('click', function () { go(idx() - 1); });
     box.querySelector('.sc-next').addEventListener('click', function () { go(idx() + 1); });
   });

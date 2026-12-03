@@ -246,10 +246,12 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 <script>
 (function () {
   Array.prototype.forEach.call(document.querySelectorAll('.sc-box'), function (box) {
-    var track = box.querySelector('.sc-track'), n = track.children.length, count = box.querySelector('.sc-count');
+    var track = box.querySelector('.sc-track'), count = box.querySelector('.sc-count');
+    // slides a filter has hidden don't count
+    function n() { return Array.prototype.filter.call(track.children, function (c) { return !c.hidden; }).length || 1; }
     function idx() { return Math.round(track.scrollLeft / track.clientWidth); }
-    function go(i) { track.scrollTo({ left: ((i + n) % n) * track.clientWidth, behavior: 'smooth' }); }
-    track.addEventListener('scroll', function () { count.textContent = (idx() + 1) + ' / ' + n; }, { passive: true });
+    function go(i) { var k = n(); track.scrollTo({ left: ((i + k) % k) * track.clientWidth, behavior: 'smooth' }); }
+    track.addEventListener('scroll', function () { count.textContent = (idx() + 1) + ' / ' + n(); }, { passive: true });
     box.querySelector('.sc-prev').addEventListener('click', function () { go(idx() - 1); });
     box.querySelector('.sc-next').addEventListener('click', function () { go(idx() + 1); });
   });

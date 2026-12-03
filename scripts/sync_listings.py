@@ -245,11 +245,12 @@ COMPACT = """
 
 # building page and lead image for buildings without a rebuilt page (paths from neighbourhoods/)
 OLD_PAGES = {
-    "11 Yorkville": ("11-yorkville", "images/view-62.png"),
-    "King Toronto": ("king-toronto", "images/king-info-1.jpg"),
-    "King Toronto Penthouse": ("king-toronto-penthouse", "images/king-ph-13.jpg"),
+    "11 Yorkville": ("11-yorkville", "images/yorkville-11-view-62.jpg"),
+    "Alba Condos": ("alba", "../buildings/images/towns/alba-hero.jpg"),
+    "King Toronto": ("king-toronto", "images/king-ph-2.jpg"),
+    "King Toronto Penthouse": ("king-toronto-penthouse", "images/king-ph-14.jpg"),
     "The Well": ("the-well", "images/the-well-exterior-signature.jpg"),
-    "Concord Canada House": ("concord-canada-house", "images/ch-sky-pool.jpg"),
+    "Concord Canada House": ("concord-canada-house", "images/ch-photo-cn-tower-night.jpg"),
     "The Grand": ("the-grand", "images/the-grand-exterior.jpg"),
     "Universal City East": ("universal-city-east", None),
 }
@@ -390,6 +391,10 @@ def tidy(page):
         open(path, "w", encoding="utf-8").write(src)
 
 
+# homepage order: Toronto first, then Mississauga, then Pickering
+REGION = {"Square One": 1, "Dixie & Lakeshore": 1, "Pickering GO": 2}
+
+
 def homepage():
     """Projects and floor plans squares on the homepage, from js/plans-index.json."""
     import json
@@ -398,9 +403,10 @@ def homepage():
     data = json.load(open(os.path.join(ROOT, "js", "plans-index.json"), encoding="utf-8"))
     by = {}
     for x in data:
-        by.setdefault(x["b"], []).append(x)
+        by.setdefault(re.sub(r"\s*·\s*Combo$", "", x["b"]), []).append(x)
     projects = []
-    for b, items in sorted(by.items(), key=lambda kv: -len(kv[1])):
+    order = lambda kv: (REGION.get(kv[1][0]["h"], 0), -len(kv[1]))
+    for b, items in sorted(by.items(), key=order):
         slug = re.sub(r"\.html.*$", "", items[0]["u"].split("/")[-1])
         if slug in B.PROJECTS:
             pr = B.PROJECTS[slug]
@@ -410,13 +416,14 @@ def homepage():
             old = [v for k, v in OLD_PAGES.items() if v[0] == slug]
             if not old or not old[0][1]:
                 continue
-            img = '<img class="sc-proj-img" src="neighbourhoods/%s" alt="%s" loading="lazy" decoding="async">' % (old[0][1], html.escape(b))
+            img = '<img class="sc-proj-img" src="%s" alt="%s" loading="lazy" decoding="async">' % (
+                os.path.normpath("neighbourhoods/" + old[0][1]), html.escape(b))
         prices = [x["p"] for x in items if x["p"]]
-        projects.append('      <a class="sc-slide" href="buildings/%s.html">%s<div class="sc-cap"><b>%s</b><span>%s &middot; %d floor plan%s</span><i>%s</i></div></a>' % (
-            slug, img, html.escape(b), html.escape(items[0]["h"]), len(items), "" if len(items) == 1 else "s",
+        projects.append('      <a class="sc-slide" href="buildings/%s.html" data-b="%s">%s<div class="sc-cap"><b>%s</b><span>%s &middot; %d floor plan%s</span><i>%s</i></div></a>' % (
+            slug, html.escape(b, quote=True), img, html.escape(b), html.escape(items[0]["h"]), len(items), "" if len(items) == 1 else "s",
             ("From " + B._money(min(prices))) if prices else "Price on request"))
     queues = []
-    for b, items in sorted(by.items(), key=lambda kv: -len(kv[1])):
+    for b, items in sorted(by.items(), key=order):
         clean = [x for x in items if x.get("v") == 2 and x["p"]]
         if not clean:
             continue
@@ -424,10 +431,12 @@ def homepage():
         mid = sq[len(sq) // 2]
         queues.append(sorted(clean, key=lambda x: abs(x["s"] - mid)))
     picked = []
-    while len(picked) < 20 and any(queues):
-        for q in queues:
-            if q and len(picked) < 20:
-                picked.append(q.pop(0))
+    for r in (0, 1, 2):
+        qs = [q for q in queues if q and REGION.get(q[0]["h"], 0) == r]
+        while len(picked) < 60 and any(qs):
+            for q in qs:
+                if q and len(picked) < 60:
+                    picked.append(q.pop(0))
     slides = []
     for x in picked:
         slides.append('      <a class="sc-slide" href="%s" data-u="%s"><picture>'
