@@ -108,8 +108,9 @@ TOWNS = {   # page slug -> neighbourhood
     '101-spadina': 'CN Tower',
     'akra': 'Yorkville',
     'xo2': 'Liberty Village',
+    'south-forest-hill': 'Forest Hill',
 }
-CONDOS = {'50-scollard', '101-spadina', 'akra', 'xo2'}
+CONDOS = {'50-scollard', '101-spadina', 'akra', 'xo2', 'south-forest-hill'}
 FIG = re.compile(r'<figure class="plan is-open" id="plan-(?P<id>[^"]+)"[^>]*?data-base="(?P<base>[^"]+)"'
                  r'[^>]*?data-name="(?P<name>[^"]*)" data-spec="(?P<spec>[^"]*)">(?P<body>.*?)</figure>', re.S)
 _rebuilt = {re.sub(r'\.html$', '', v.split('/')[-1]) for v in PAGE.values()} & set(TOWNS)

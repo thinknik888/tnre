@@ -1,0 +1,237 @@
+{
+ "pdf": "~/Desktop/South Forest Hill/Crown Collection.pdf",
+ "out": "buildings/images/plans/south-forest-hill",
+ "whiten": true,
+ "crop": {
+  "top": 0.225,
+  "bottom": 0.825,
+  "left": 0.03,
+  "right": 0.97
+ },
+ "plans": [
+  {
+   "slug": "sfh-1",
+   "type": "Suite",
+   "name": "Dunvegan 1079",
+   "sqft": 1079,
+   "beds": "2 + den",
+   "baths": 2,
+   "level": "East tower &middot; levels 10&ndash;12, 16 &middot; 158 sq ft balcony",
+   "pdf": "~/Desktop/South Forest Hill/Crown Collection.pdf",
+   "page": 2,
+   "half": "F"
+  },
+  {
+   "slug": "sfh-2",
+   "type": "Townhome",
+   "name": "Dunvegan 1148",
+   "sqft": 1148,
+   "beds": "2",
+   "level": "Two-level townhome &middot; 142 sq ft patio",
+   "pdf": "~/Desktop/South Forest Hill/Crown Collection.pdf",
+   "page": 10,
+   "half": "F"
+  },
+  {
+   "slug": "sfh-3",
+   "type": "Suite",
+   "name": "Frybrook 1216",
+   "sqft": 1216,
+   "beds": "2 + den",
+   "baths": 2,
+   "level": "East tower &middot; levels 19&ndash;21 &middot; 178 sq ft balcony",
+   "pdf": "~/Desktop/South Forest Hill/Crown Collection.pdf",
+   "page": 3,
+   "half": "F"
+  },
+  {
+   "slug": "sfh-4",
+   "type": "Suite",
+   "name": "Frybrook 1301",
+   "sqft": 1301,
+   "beds": "2 + den",
+   "baths": 2,
+   "level": "East tower &middot; levels 19&ndash;21 &middot; 199 sq ft balcony",
+   "pdf": "~/Desktop/South Forest Hill/Crown Collection.pdf",
+   "page": 4,
+   "half": "F"
+  },
+  {
+   "slug": "sfh-5",
+   "type": "Suite",
+   "name": "Frybrook 1356",
+   "sqft": 1356,
+   "beds": "2 + den",
+   "baths": 2.5,
+   "level": "East tower &middot; levels 22, 23 &amp; 25 &middot; 77 sq ft balcony",
+   "pdf": "~/Desktop/South Forest Hill/Crown Collection.pdf",
+   "page": 5,
+   "half": "F"
+  },
+  {
+   "slug": "sfh-6",
+   "type": "Townhome",
+   "name": "Frybrook 1374",
+   "sqft": 1374,
+   "beds": "2 + den",
+   "level": "Two-level townhome &middot; 212 sq ft patio",
+   "pdf": "~/Desktop/South Forest Hill/Crown Collection.pdf",
+   "page": 11,
+   "half": "F"
+  },
+  {
+   "slug": "sfh-7",
+   "type": "Suite",
+   "name": "Warren 1745",
+   "sqft": 1745,
+   "beds": "3 + den",
+   "baths": 2.5,
+   "level": "East tower &middot; levels 22, 23 &amp; 25 &middot; 299 sq ft balcony",
+   "pdf": "~/Desktop/South Forest Hill/Crown Collection.pdf",
+   "page": 7,
+   "half": "F"
+  },
+  {
+   "slug": "sfh-8",
+   "type": "Suite",
+   "name": "Frybrook 1878",
+   "sqft": 1878,
+   "beds": "2 + den",
+   "baths": 2.5,
+   "level": "East tower &middot; levels 18&ndash;22 &middot; 202 sq ft balcony",
+   "pdf": "~/Desktop/South Forest Hill/Crown Collection.pdf",
+   "page": 8,
+   "half": "F"
+  },
+  {
+   "slug": "sfh-9",
+   "type": "Suite",
+   "name": "Warren 2391",
+   "sqft": 2391,
+   "beds": "3 + den",
+   "baths": 2.5,
+   "level": "Lower tower &middot; level 8 &middot; 1,260 sq ft terrace",
+   "pdf": "~/Desktop/South Forest Hill/Crown Collection.pdf",
+   "page": 6,
+   "half": "F"
+  },
+  {
+   "slug": "sfh-10",
+   "type": "Suite",
+   "name": "Dunvegan 2423",
+   "sqft": 2423,
+   "beds": "2 + den",
+   "baths": 2.5,
+   "level": "East tower &middot; level 25 &middot; 200 sq ft balcony",
+   "pdf": "~/Desktop/South Forest Hill/Crown Collection.pdf",
+   "page": 9,
+   "half": "F"
+  },
+  {
+   "slug": "sfh-11",
+   "type": "Penthouse",
+   "name": "Frybrook 3009 PH01-W",
+   "sqft": 3009,
+   "beds": "2 + den",
+   "level": "West tower penthouse &middot; 570 sq ft outdoor",
+   "pdf": "~/Desktop/South Forest Hill/P01-West Frybrook 3009.pdf",
+   "page": 2,
+   "half": "F",
+   "page_crop": {
+    "top": 0.25,
+    "bottom": 0.88,
+    "left": 0.25,
+    "right": 0.97
+   }
+  },
+  {
+   "slug": "sfh-12",
+   "type": "Penthouse",
+   "name": "Frybrook 2118 SPH01-E",
+   "sqft": 2118,
+   "beds": "2 + den",
+   "level": "Sub-penthouse &middot; North West &middot; 262 sq ft outdoor",
+   "pdf": "~/Desktop/South Forest Hill/2118.pdf",
+   "page": 1,
+   "half": "F",
+   "page_crop": {
+    "top": 0.225,
+    "bottom": 0.86,
+    "left": 0.03,
+    "right": 0.97
+   },
+   "mask": [
+    [
+     0,
+     0.82,
+     0.16,
+     1
+    ]
+   ]
+  },
+  {
+   "slug": "sfh-13",
+   "type": "Penthouse",
+   "name": "Frybrook 2126 SPH02-E",
+   "sqft": 2126,
+   "beds": "2 + den",
+   "level": "Sub-penthouse &middot; North East &middot; 352 sq ft outdoor",
+   "pdf": "~/Desktop/South Forest Hill/2126.pdf",
+   "page": 1,
+   "half": "F",
+   "page_crop": {
+    "top": 0.225,
+    "bottom": 0.86,
+    "left": 0.03,
+    "right": 0.97
+   },
+   "mask": [
+    [
+     0,
+     0.82,
+     0.16,
+     1
+    ]
+   ]
+  },
+  {
+   "slug": "sfh-14",
+   "type": "Penthouse",
+   "name": "Dunvegan 2423 PH02-E",
+   "sqft": 2423,
+   "beds": "2 + den",
+   "level": "East tower penthouse &middot; South East &middot; 200 sq ft balcony",
+   "pdf": "~/Desktop/South Forest Hill/2423.pdf",
+   "page": 1,
+   "half": "F"
+  },
+  {
+   "slug": "sfh-15",
+   "type": "Penthouse",
+   "name": "Frybrook 2630 SPH02-W",
+   "sqft": 2630,
+   "beds": "2 + den",
+   "level": "Sub-penthouse &middot; South East &amp; West &middot; 157 sq ft balcony",
+   "pdf": "~/Desktop/South Forest Hill/2630.pdf",
+   "page": 1,
+   "half": "F",
+   "page_crop": {
+    "top": 0.33,
+    "bottom": 0.835,
+    "left": 0.1,
+    "right": 0.98
+   }
+  },
+  {
+   "slug": "sfh-16",
+   "type": "Penthouse",
+   "name": "Warren 3196 PH01-E",
+   "sqft": 3196,
+   "beds": "3 + den",
+   "level": "East tower penthouse &middot; North West &amp; East &middot; 585 sq ft outdoor",
+   "pdf": "~/Desktop/South Forest Hill/3196.pdf",
+   "page": 1,
+   "half": "F"
+  }
+ ]
+}

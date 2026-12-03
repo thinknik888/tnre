@@ -3,108 +3,352 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>South Forest Hill Residences &mdash; Forest Hill | CondosAround.com</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
+  <title>South Forest Hill Residences &mdash; Parallax &amp; Westdale Properties &middot; Forest Hill | CondosAround.com</title>
+  <meta name="description" content="South Forest Hill Residences by Parallax and Westdale Properties at 63 Montclair Avenue, Forest Hill. 16 Crown Collection suites, townhomes and penthouses from 1,079 to 3,196 sq ft, two to three bedrooms plus study, from $1,750,990. Price list, floor plans and deposit structure." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" type="image/avif" media="(min-width: 701px) and (max-width: 1600px)" imagesizes="100vw" imagesrcset="images/towns/south-forest-hill-hero-480.avif 480w, images/towns/south-forest-hill-hero-800.avif 800w, images/towns/south-forest-hill-hero-1280.avif 1280w">
   <style>
-    :root { --gold: #c8a96e; --gold-light: #e8d5b0; --gold-pale: #f7f0e4; --white: #ffffff; --off-white: #faf8f4; --cream: #f3ede2; --text: #1a1a18; --text-mid: #4a4a46; --text-muted: #8a8a84; --border: rgba(200,169,110,0.2); }
+    :root { --navy: #002244; --navy-deep: #001a35; --gold: #c9a84c; --gold-soft: #e2c684;
+             --white: #fff; --off-white: #faf8f4; --cream: #f3ede2; --text: #1a1a18;
+             --text-mid: #4a4a46; --text-muted: #8a8a84; --border: rgba(0,34,68,0.13); }
     * { margin: 0; padding: 0; box-sizing: border-box; }
     html { scroll-behavior: smooth; }
+    html, body { overflow-x: hidden; max-width: 100%; }
     body { font-family: 'Outfit', sans-serif; background: var(--off-white); color: var(--text); }
-    nav { display: flex; align-items: center; justify-content: space-between; padding: 1.25rem 3rem; background: rgba(250,248,244,0.95); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
+    img { max-width: 100%; display: block; }
+
+    nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+           padding: 1.15rem 3rem; background: rgba(250,248,244,0.95); backdrop-filter: blur(12px);
+           border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
     .nav-logo { font-family: 'Cormorant Garamond', serif; font-size: 1.25rem; color: var(--text); text-decoration: none; }
-    .nav-back { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); text-decoration: none; transition: color 0.2s; }
-    .nav-back:hover { color: var(--gold); }
-    .nav-cta { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; background: var(--gold); color: var(--white); border: none; padding: 0.6rem 1.4rem; border-radius: 2px; font-family: 'Outfit', sans-serif; text-decoration: none; }
+    .nav-logo em { font-style: italic; color: var(--navy); }
+    .nav-back { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase;
+                 color: var(--text-muted); text-decoration: none; }
+    .nav-back:hover { color: var(--navy); }
+    .nav-cta { background: var(--navy); color: #fff; padding: 0.6rem 1.4rem; border-radius: 2px;
+                text-decoration: none; font-size: 0.82rem; white-space: nowrap; }
+    nav > a { white-space: nowrap; }
+    .nav-back .nb-short { display: none; }
 
-    .page-header { padding: 4rem 3rem 3rem; border-bottom: 1px solid var(--border); }
-    .page-header h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 300; color: var(--text); margin-bottom: 0.3rem; }
-    .page-header h1 em { font-style: italic; color: var(--gold); }
-    .page-header .subtitle { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 0.3rem; }
-    .page-header .address { font-size: 0.78rem; color: var(--text-mid); margin-bottom: 2rem; }
-    .page-header .desc { font-size: 0.88rem; line-height: 1.85; color: var(--text-mid); font-weight: 300; max-width: 740px; margin-bottom: 2rem; }
-    .stats-bar { display: flex; gap: 3rem; padding: 0; flex-wrap: wrap; }
-    .stat-item .stat-val { font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: var(--gold); }
-    .stat-item .stat-lbl { font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); margin-top: 0.2rem; }
+    .hero { position: relative; min-height: 66vh; display: flex; align-items: flex-end; background: var(--navy-deep); }
+    .hero picture, .hero .hero-img { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .hero .hero-img { object-fit: cover; object-position: center 55%; }
+    .hero::after { content: ''; position: absolute; inset: 0; z-index: 1;
+      background: linear-gradient(180deg, rgba(0,18,38,0.25) 0%, rgba(0,18,38,0.55) 45%, rgba(0,18,38,0.93) 100%); }
+    .hero-inner { position: relative; z-index: 2; padding: 5rem 3rem 2.5rem; width: 100%; }
+    .hero-builder { font-size: 0.66rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.9rem; }
+    .hero-status { display: inline-block; background: rgba(122,38,38,0.95); color: #fff; font-size: 0.66rem;
+                    font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; padding: 0.42rem 0.9rem;
+                    border-radius: 2px; margin-bottom: 1rem; }
+    .hero-status.new { background: rgba(201,168,76,0.96); color: #17130a; }
+    .hero-status.live { background: rgba(0,34,68,0.92); color: #fff; }
+    .hero-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.4rem, 5.5vw, 4.4rem);
+                   font-weight: 300; line-height: 1.02; color: #fff; margin-bottom: 0.7rem; }
+    .hero-tag { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.35rem; color: var(--gold-soft); margin-bottom: 0.9rem; }
+    .hero-addr { font-size: 0.88rem; color: rgba(255,255,255,0.62); }
+    .hero-credit { position: absolute; right: 1rem; bottom: 0.45rem; z-index: 2; font-size: 0.56rem; color: rgba(255,255,255,0.32); }
 
-    .filter-bar { display: flex; gap: 0.75rem; padding: 1.5rem 3rem; border-bottom: 1px solid var(--border); flex-wrap: wrap; }
-    .filter-btn { font-family: 'Outfit', sans-serif; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; background: none; border: 1px solid var(--border); color: var(--text-muted); padding: 0.55rem 1.4rem; border-radius: 2px; cursor: pointer; transition: all 0.2s; }
-    .filter-btn:hover { border-color: var(--gold); color: var(--gold); }
-    .filter-btn.active { background: var(--gold); color: var(--white); border-color: var(--gold); }
-
-    .fp-row { position: relative; display: grid; grid-template-columns: 55% 1fr; cursor: pointer; transition: background 0.2s; margin-bottom: 48px; }
-    .fp-row::after { content: ''; position: absolute; bottom: -24px; left: 3rem; right: 3rem; height: 0; border-bottom: 0.5px solid var(--border); }
-    .fp-row:last-child::after { display: none; }
-    .fp-row:hover { background: var(--cream); }
-    .fp-row-image { min-height: 400px; overflow: hidden; border-right: 1px solid var(--border); padding: 1.5rem; display: flex; align-items: center; justify-content: center; background: var(--white); }
-    .fp-row-image img { max-width: 100%; max-height: 500px; object-fit: contain; }
-    .fp-row-details { padding: 2.5rem 3rem; display: flex; flex-direction: column; justify-content: center; }
-
-    .cta-strip { background: var(--gold); padding: 4rem 3rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
-    .cta-headline { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.6rem, 2.5vw, 2.4rem); font-weight: 300; color: var(--white); }
-    .cta-headline em { font-style: italic; color: var(--gold-pale); }
-    .cta-actions { display: flex; gap: 1rem; }
-    .btn-white { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; background: var(--white); color: var(--text); border: none; padding: 0.85rem 2rem; border-radius: 2px; font-family: 'Outfit', sans-serif; font-weight: 500; text-decoration: none; display: inline-block; }
-    .btn-outline { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; background: none; color: var(--white); border: 1px solid rgba(255,255,255,0.5); padding: 0.85rem 2rem; border-radius: 2px; font-family: 'Outfit', sans-serif; text-decoration: none; display: inline-block; }
-
-    footer { background: var(--text); border-top: 1px solid rgba(255,255,255,0.06); padding: 2rem 3rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; font-size: 0.72rem; color: rgba(250,248,244,0.3); }
-    .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: rgba(250,248,244,0.5); }
-
-    .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(26,26,24,0.85); z-index: 200; align-items: center; justify-content: center; padding: 2rem; }
-    .modal-overlay.active { display: flex; }
-    .modal { background: var(--off-white); width: 95vw; max-width: 1600px; height: 92vh; display: flex; flex-direction: column; border-radius: 3px; overflow: hidden; }
-    .modal-header { display: flex; justify-content: space-between; align-items: flex-start; padding: 1rem 2rem; border-bottom: 1px solid var(--border); flex-shrink: 0; }
-    .modal-eyebrow { font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.3rem; }
-    .modal-title { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; color: var(--text); }
-    .modal-close { background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--text-muted); padding: 0.25rem; line-height: 1; }
-    .modal-body { display: grid; grid-template-columns: 70% 30%; flex: 1; min-height: 0; }
-    .modal-image { position: relative; overflow: hidden; background: var(--white); display: flex; align-items: center; justify-content: center; min-height: 0; }
-    .modal-image img { max-width: 100%; max-height: 100%; object-fit: contain; cursor: zoom-in; transform-origin: 0 0; user-select: none; -webkit-user-drag: none; }
-    .modal-image.zoomed img { cursor: grab; }
-    .modal-image.zoomed.dragging img { cursor: grabbing; }
-    .modal-details { padding: 2rem; border-left: 1px solid var(--border); overflow-y: auto; }
-    .detail-row { display: flex; justify-content: space-between; padding: 0.75rem 0; border-bottom: 1px solid var(--border); font-size: 0.82rem; }
-    .detail-row:last-of-type { border-bottom: none; }
-    .detail-label { color: var(--text-muted); }
-    .detail-val { font-weight: 500; color: var(--text); text-align: right; max-width: 60%; }
-    .modal-cta { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
-    .modal-cta-text { font-size: 0.78rem; color: var(--text-muted); margin-bottom: 1rem; line-height: 1.5; }
-    .btn-full { display: block; text-align: center; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; background: var(--gold); color: var(--white); border: none; padding: 0.85rem; border-radius: 2px; cursor: pointer; font-family: 'Outfit', sans-serif; text-decoration: none; margin-bottom: 0.75rem; }
-    .btn-full-outline { display: block; text-align: center; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; background: none; color: var(--text-mid); border: 1px solid var(--border); padding: 0.85rem; border-radius: 2px; cursor: pointer; font-family: 'Outfit', sans-serif; text-decoration: none; }
-
-    .modal-nav { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(200,169,110,0.6); border: none; color: var(--white); font-size: 1.5rem; cursor: pointer; padding: 0.75rem; border-radius: 2px; z-index: 10; transition: background 0.2s; }
-    .modal-nav:hover { background: rgba(200,169,110,0.9); }
-    .modal-nav-prev { left: 0.5rem; }
-    .modal-nav-next { right: 0.5rem; }
-
-    @media (max-width: 900px) {
-      nav { padding: 1rem 1.5rem; }
-      .page-header { padding: 2.5rem 1.5rem 2rem; }
-      .filter-bar { padding: 1rem 1.5rem; }
-      .fp-row { grid-template-columns: 1fr; }
-      .fp-row-image { min-height: 250px; border-right: none; border-bottom: 1px solid var(--border); }
-      .fp-row-details { padding: 1.5rem; }
-      .modal { width: 100%; height: 100vh; border-radius: 0; }
-      .modal-body { grid-template-columns: 1fr; overflow-y: auto; }
-      .modal-image { min-height: 300px; border-bottom: 1px solid var(--border); }
-      .modal-details { border-left: none; }
-      .cta-strip { padding: 3rem 1.5rem; }
-      footer { padding: 1.5rem; }
+    /* split hero (desktop only): for portrait renderings that a full-bleed band would butcher */
+    @media (min-width: 1000px) {
+      .hero.split { display: grid; grid-template-columns: 1.25fr 1fr; align-items: stretch; min-height: 72vh;
+                     background: linear-gradient(155deg, #001429 0%, #002244 100%); }
+      .hero.split::after { display: none; }
+      .hero.split picture { position: relative; inset: auto; order: 2; width: auto; height: auto; min-height: 72vh; }
+      .hero.split .hero-img { object-position: 62% 88%; }
+      .hero.split .hero-inner { order: 1; display: flex; flex-direction: column; justify-content: center;
+                                 padding: 4rem 4rem 4rem 3rem; }
+      .hero.split .hero-title { font-size: clamp(3.2rem, 5vw, 5.4rem); margin-bottom: 1rem; }
+      .hero.split .hero-tag { font-size: 1.6rem; margin-bottom: 1.4rem; }
+      .hero.split .hero-addr { font-size: 0.95rem; padding-top: 1.4rem; border-top: 1px solid rgba(255,255,255,0.14); max-width: 460px; }
+      .hero.split .hero-status { align-self: flex-start; }
     }
-    @media (max-width: 600px) { .stats-bar { gap: 1.5rem; } }
-    .gallery-strip { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 0.5rem; margin-top: 1.5rem; -ms-overflow-style: none; scrollbar-width: none; }
-    .gallery-strip::-webkit-scrollbar { display: none; }
-    .gallery-strip img { height: 400px; width: auto; object-fit: cover; border-radius: 3px; flex-shrink: 0; cursor: pointer; transition: opacity 0.2s; }
-    .gallery-strip img:hover { opacity: 0.85; }
-    .gallery-lb { display: none; position: fixed; inset: 0; background: rgba(26,26,24,0.92); z-index: 300; align-items: center; justify-content: center; flex-direction: column; }
-    .gallery-lb.open { display: flex; }
-    .gallery-lb img { max-width: 92vw; max-height: 85vh; object-fit: contain; }
-    .gallery-lb-close { position: absolute; top: 1rem; right: 1.5rem; background: none; border: none; color: rgba(255,255,255,0.7); font-size: 2rem; cursor: pointer; z-index: 5; }
-    .gallery-lb-nav { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: #fff; width: 48px; height: 48px; cursor: pointer; font-size: 1.3rem; border-radius: 2px; z-index: 5; display: flex; align-items: center; justify-content: center; }
-    .gallery-lb-prev { left: 1rem; }
-    .gallery-lb-next { right: 1rem; }
-    .gallery-lb-counter { position: absolute; bottom: 1.5rem; left: 50%; transform: translateX(-50%); font-size: 0.8rem; color: rgba(255,255,255,0.5); }
-    @media (max-width: 768px) { .gallery-strip img { height: 280px; } }
-      @media(max-width:768px){.nav-logo{display:none!important;}nav a[href*="stats"]{display:none!important;}.nav-link:not([href*="saved"]){display:none!important;}}
+
+    .hero-cta { display: inline-block; margin-top: 1.6rem; background: var(--gold); color: #17130a; text-decoration: none;
+                 font-size: 0.74rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+                 padding: 0.95rem 1.7rem; border-radius: 2px; align-self: flex-start; transition: background 0.2s; }
+    .hero-cta:hover { background: #d6b85e; }
+
+    section.reg { background: var(--cream); padding-top: 3.5rem; padding-bottom: 3.5rem; scroll-margin-top: 70px; }
+    .reg-inner { display: grid; grid-template-columns: 1fr 1.05fr; gap: 4rem; align-items: center; max-width: 1180px; }
+    .reg-copy .sec-title { margin-bottom: 1rem; }
+    .reg-copy p { font-size: 1rem; line-height: 1.8; color: var(--text-mid); font-weight: 300; max-width: 460px; }
+    .reg-form, .reg-done { background: #fff; border: 1px solid #e3dccb; border-radius: 12px; padding: 1.75rem; }
+    .reg-form label { display: block; font-size: 0.66rem; letter-spacing: 0.11em; text-transform: uppercase;
+                       color: var(--text-muted); margin-bottom: 1rem; }
+    .reg-form label span { text-transform: none; letter-spacing: 0; }
+    .reg-form input[type=text], .reg-form input[type=tel], .reg-form input[type=email] {
+      display: block; width: 100%; margin-top: 0.4rem; padding: 0.85rem 0.9rem; font: inherit; font-size: 16px;
+      letter-spacing: 0; text-transform: none; color: var(--text); background: var(--off-white);
+      border: 1px solid #ddd6c6; border-radius: 4px; }
+    .reg-form input:focus { outline: 2px solid var(--gold); outline-offset: 1px; border-color: var(--gold); }
+    .reg-hp { position: absolute !important; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+    .reg-form button { width: 100%; margin-top: 0.35rem; padding: 1rem; border: none; border-radius: 3px; cursor: pointer;
+                        background: var(--navy); color: #fff; font: inherit; font-size: 0.78rem; font-weight: 500;
+                        letter-spacing: 0.1em; text-transform: uppercase; transition: background 0.2s; }
+    .reg-form button:hover { background: #0b3358; }
+    .reg-form button:disabled { opacity: 0.6; cursor: default; }
+    .reg-msg { min-height: 1.2em; margin-top: 0.7rem; font-size: 0.8rem; color: #7a2626; }
+    .reg-fine { font-size: 0.7rem; color: var(--text-muted); line-height: 1.6; margin-top: 0.35rem; }
+    .reg-done { text-align: center; padding: 2.5rem 1.75rem; }
+    .reg-done[hidden], .reg-form[hidden] { display: none; }
+    .reg-done-mark { width: 46px; height: 46px; line-height: 46px; border-radius: 50%; background: var(--navy); color: var(--gold-soft);
+                      font-size: 1.3rem; margin: 0 auto 1rem; }
+    .reg-done h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.7rem; font-weight: 400; margin-bottom: 0.6rem; }
+    .reg-done p { font-size: 0.92rem; line-height: 1.7; color: var(--text-mid); }
+    .reg-done a { color: var(--navy); font-weight: 600; }
+
+    .facts { display: grid; grid-template-columns: repeat(6, 1fr); background: var(--navy); }
+    .fact { padding: 1.5rem 1.25rem; border-right: 1px solid rgba(255,255,255,0.09); }
+    .fact:last-child { border-right: none; }
+    .fact-lbl { font-size: 0.58rem; letter-spacing: 0.13em; text-transform: uppercase; color: rgba(255,255,255,0.42); margin-bottom: 0.4rem; }
+    .fact-val { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; color: var(--gold-soft); line-height: 1.15; }
+
+    section { padding: 4.5rem 3rem; border-bottom: 1px solid var(--border); }
+    .sec-eyebrow { font-size: 0.63rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.7rem; }
+    .sec-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.9rem, 3vw, 2.7rem); font-weight: 300; line-height: 1.12; margin-bottom: 1.75rem; }
+    .sec-title em { font-style: italic; color: var(--navy); }
+
+    .overview { display: grid; grid-template-columns: 1.35fr 1fr; gap: 4rem; align-items: start; }
+    .overview p { font-size: 1rem; line-height: 1.85; color: var(--text-mid); font-weight: 300; margin-bottom: 1.15rem; }
+    .side-title { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; font-weight: 400; margin-bottom: 1.1rem; }
+    .cm-row { display: flex; gap: 1rem; padding: 0.72rem 0; border-bottom: 1px solid var(--border); font-size: 0.86rem; }
+    .cm-row:last-child { border-bottom: none; }
+    .cm-time { color: var(--navy); font-weight: 600; min-width: 6.5rem; }
+    .cm-place { color: var(--text-mid); }
+
+    .tbl-block { margin-bottom: 3rem; }
+    .tbl-block:last-child { margin-bottom: 0; }
+    .tbl-title { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 400; margin-bottom: 1rem; }
+    .tbl-scroll { overflow-x: auto; border: 1px solid #e8e4dc; border-radius: 10px; background: #fff; }
+    table.dt { width: 100%; border-collapse: collapse; min-width: 660px; font-size: 0.85rem; }
+    table.dt th, table.dt td { text-align: left; padding: 0.85rem 1.15rem; border-bottom: 1px solid #efebe2; }
+    table.dt thead th { background: var(--navy); color: #fff; font-weight: 500; font-size: 0.74rem;
+                         letter-spacing: 0.07em; text-transform: uppercase; border-bottom: none; }
+    table.dt tbody tr:last-child td { border-bottom: none; }
+    table.dt tr.grp td { background: var(--cream); font-size: 0.66rem; letter-spacing: 0.14em;
+                          text-transform: uppercase; color: var(--navy); font-weight: 600; }
+    table.dt td.num { color: var(--navy); font-weight: 600; white-space: nowrap; }
+    table.dt.compact { min-width: 0; }
+    @media (max-width: 700px) {
+      table.dt.compact th, table.dt.compact td { padding: 0.75rem 0.6rem; font-size: 0.8rem; }
+      table.dt.compact thead th { font-size: 0.6rem; letter-spacing: 0.04em; }
+      table.dt.compact td.num { white-space: normal; }
+      table.dt.compact tr.grp td { font-size: 0.6rem; }
+    }
+    .tbl-note { font-size: 0.72rem; color: var(--text-muted); font-style: italic; line-height: 1.65; margin-top: 0.85rem; }
+    .plans-link { margin-top: 1.5rem; }
+    .plans-link a { font-size: 0.72rem; letter-spacing: 0.11em; text-transform: uppercase;
+                     color: var(--navy); text-decoration: none; border-bottom: 1px solid var(--gold); padding-bottom: 3px; }
+
+    .two-col { display: grid; grid-template-columns: 1.2fr 1fr; gap: 3.5rem; align-items: start; }
+    .inc-list { list-style: none; }
+    .inc-list li { position: relative; padding-left: 1.5rem; margin-bottom: 0.85rem; font-size: 0.92rem;
+                    line-height: 1.7; color: var(--text-mid); }
+    .inc-list li::before { content: ''; position: absolute; left: 0; top: 0.62rem; width: 5px; height: 5px;
+                            border-radius: 50%; background: var(--gold); }
+    .dep-card { background: #fff; border: 1px solid #e8e4dc; border-radius: 10px; padding: 1.75rem; }
+    .dep-row { display: flex; justify-content: space-between; gap: 1rem; padding: 0.7rem 0;
+                border-bottom: 1px solid var(--border); font-size: 0.85rem; }
+    .dep-row:last-of-type { border-bottom: none; }
+    .dep-when { color: var(--text-muted); }
+    .dep-amt { color: var(--navy); font-weight: 600; text-align: right; }
+    .dep-amt .dim { color: var(--text-muted); font-weight: 300; font-size: 0.78rem; }
+    .dep-foot { font-size: 0.72rem; color: var(--text-muted); font-style: italic; line-height: 1.65;
+                 margin-top: 1.1rem; padding-top: 1.1rem; border-top: 1px solid var(--border); }
+
+    .dx-intro { font-size: 1rem; line-height: 1.8; color: var(--text-mid); font-weight: 300; max-width: 640px; margin: -0.5rem 0 2.25rem; }
+    .dx-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.75rem; align-items: start; }
+    .dx-card { background: #fff; border: 1px solid #e8e4dc; border-radius: 10px; overflow: hidden; }
+    .dx-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; padding: 1.4rem 1.6rem; background: var(--navy); color: #fff; }
+    .dx-name { font-family: 'Cormorant Garamond', serif; font-size: 1.45rem; line-height: 1.15; }
+    .dx-sub { font-size: 0.7rem; color: rgba(255,255,255,0.55); margin-top: 0.35rem; line-height: 1.5; }
+    .dx-total { font-family: 'Cormorant Garamond', serif; font-size: 1.7rem; color: var(--gold-soft); text-align: right; white-space: nowrap; line-height: 1; }
+    .dx-total span { display: block; font-family: 'Outfit', sans-serif; font-size: 0.56rem; letter-spacing: 0.13em; text-transform: uppercase; color: rgba(255,255,255,0.45); margin-top: 0.4rem; }
+    .dx-list { list-style: none; position: relative; padding: 0.5rem 1.6rem 0.75rem 3.1rem; }
+    .dx-list::before { content: ''; position: absolute; left: 1.95rem; top: 1.6rem; bottom: 2.4rem; width: 1px; background: #d9d3c5; }
+    .dx-step { position: relative; display: grid; grid-template-columns: 1fr auto; gap: 0.55rem 1rem; padding: 0.95rem 0; border-bottom: 1px solid var(--border); }
+    .dx-step:last-child { border-bottom: none; }
+    .dx-step::before { content: ''; position: absolute; left: -1.5rem; top: 1.25rem; width: 11px; height: 11px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 3px #fff; }
+    .dx-step.is-occ::before { background: var(--navy); }
+    .dx-date { font-size: 0.95rem; font-weight: 500; color: var(--text); }
+    .dx-date span, .dx-amt span { display: block; font-size: 0.7rem; font-weight: 300; color: var(--text-muted); margin-top: 0.15rem; }
+    .dx-amt { font-size: 0.95rem; font-weight: 600; color: var(--navy); text-align: right; }
+    .dx-bar { grid-column: 1 / -1; height: 3px; border-radius: 2px; background: var(--cream); overflow: hidden; }
+    .dx-bar i { display: block; height: 100%; background: var(--navy); border-radius: 2px; }
+    .dx-step.is-occ .dx-bar i { background: var(--gold); }
+
+    .gal { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+    .gal-item { margin: 0; border-radius: 10px; overflow: hidden; background: var(--cream); }
+    .gal-item img { width: 100%; aspect-ratio: 16/10; object-fit: cover; transition: transform 0.5s; }
+    .gal-item:hover img { transform: scale(1.03); }
+    .gal-item figcaption { font-size: 0.7rem; color: var(--text-muted); padding: 0.7rem 0.15rem 0; }
+
+    .sibs { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; }
+
+    .video { position: relative; max-width: 960px; aspect-ratio: 16/9; background: #000; border-radius: 10px; overflow: hidden; cursor: pointer; }
+    .video img, .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; }
+    .video-play { position: absolute; inset: 0; margin: auto; width: 74px; height: 74px; border-radius: 50%; border: none; cursor: pointer;
+                   background: rgba(0,34,68,0.92); box-shadow: 0 6px 24px rgba(0,0,0,0.35); transition: transform 0.2s, background 0.2s; }
+    .video-play span { position: absolute; left: 30px; top: 22px; border-style: solid; border-width: 15px 0 15px 24px; border-color: transparent transparent transparent #fff; }
+    .video:hover .video-play { transform: scale(1.06); background: var(--navy); }
+
+    .logo-row { display: flex; align-items: center; gap: 2.25rem; flex-wrap: wrap; margin-top: 2.25rem;
+                 padding-top: 1.75rem; border-top: 1px solid var(--border); }
+    .logo-row img { width: auto; opacity: 0.78; }
+
+    .setting { display: grid; grid-template-columns: minmax(220px, 320px) 1fr; gap: 4.5rem; align-items: center; }
+    .setting p { font-size: 1rem; line-height: 1.85; color: var(--text-mid); font-weight: 300;
+                  margin-bottom: 1.15rem; max-width: 560px; }
+    .setting-media img { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 12px; }
+
+    .siteplan { display: grid; grid-template-columns: 1.3fr 1fr; gap: 3.5rem; align-items: start; }
+    .siteplan figure { margin: 0; border-radius: 10px; overflow: hidden; border: 1px solid #e8e4dc; background: var(--cream); }
+    .siteplan img { width: 100%; height: auto; aspect-ratio: 1/1; }
+    .sib { display: block; background: #fff; border: 1px solid #e8e4dc; border-radius: 10px; overflow: hidden;
+            text-decoration: none; transition: border-color 0.2s, transform 0.2s; }
+    .sib-img img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+    .sib-body { padding: 1.1rem 1.35rem 1.25rem; }
+    .sib:hover { border-color: var(--gold); transform: translateY(-2px); }
+    .sib-lbl { display: block; font-size: 0.6rem; letter-spacing: 0.14em; text-transform: uppercase;
+                color: var(--text-muted); margin-bottom: 0.4rem; }
+    .sib-name { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; color: var(--navy); }
+
+    .cta { background: var(--text); padding: 4rem 3rem; display: flex; align-items: center;
+            justify-content: space-between; gap: 2rem; flex-wrap: wrap; border: none; }
+    .cta-h { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.6rem, 2.5vw, 2.3rem); font-weight: 300; color: #fff; }
+    .cta-h em { font-style: italic; color: var(--gold); }
+    .cta-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn-w { background: #fff; color: var(--text); padding: 0.85rem 2rem; border-radius: 2px; text-decoration: none;
+              font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 500; }
+    .btn-o { color: var(--gold); border: 1px solid var(--gold); padding: 0.85rem 2rem; border-radius: 2px;
+              text-decoration: none; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; }
+
+    .disclaimer { padding: 2.25rem 3rem; background: var(--cream); font-size: 0.7rem; line-height: 1.75;
+                   color: var(--text-muted); font-style: italic; border: none; }
+    footer { background: var(--text); padding: 2rem 3rem; display: flex; justify-content: space-between;
+              align-items: center; flex-wrap: wrap; gap: 1rem; font-size: 0.72rem; color: rgba(255,255,255,0.3); }
+    .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: rgba(255,255,255,0.5); }
+    .footer-logo em { font-style: italic; color: var(--gold); opacity: 0.75; }
+
+    @media (max-width: 1000px) {
+      .facts { grid-template-columns: repeat(3, 1fr); }
+      .fact:nth-child(3n) { border-right: none; }
+      .fact:nth-child(-n+3) { border-bottom: 1px solid rgba(255,255,255,0.09); }
+      .overview, .two-col, .siteplan { grid-template-columns: 1fr; gap: 2.5rem; }
+      .reg-inner { grid-template-columns: 1fr; gap: 1.75rem; }
+      .dx-grid { grid-template-columns: 1fr; }
+      .setting { grid-template-columns: 1fr; gap: 2.5rem; }
+      .setting-media { max-width: 340px; }
+    }
+    @media (max-width: 700px) {
+      nav { padding: 0.8rem 1rem; gap: 0.5rem; }
+      .nav-logo { display: none; }
+      .nav-compare { display: none; }
+      .nav-back .nb-long { display: none; }
+      .nav-back .nb-short { display: inline; }
+      .nav-cta { padding: 0.6rem 0.95rem; font-size: 0.8rem; }
+      .hero { min-height: 50vh; }
+      .hero .hero-img { object-position: center 62%; }
+      .hero-inner { padding: 3.5rem 1.25rem 2rem; }
+      section, .cta, .disclaimer, footer { padding-left: 1.25rem; padding-right: 1.25rem; }
+      section { padding-top: 3rem; padding-bottom: 3rem; }
+      .facts { grid-template-columns: repeat(2, 1fr); }
+      .fact:nth-child(3n) { border-right: 1px solid rgba(255,255,255,0.09); }
+      .fact:nth-child(2n) { border-right: none; }
+      .gal { grid-template-columns: 1fr; }
+      .sibs { grid-template-columns: 1fr 1fr; gap: 0.85rem; }
+      .sib-body { padding: 0.85rem 0.95rem 0.95rem; }
+      .sib-name { font-size: 1.1rem; }
+      .logo-row { gap: 1.5rem; }
+      .dx-head { padding: 1.2rem 1.1rem; }
+      .dx-name { font-size: 1.25rem; }
+      .dx-total { font-size: 1.45rem; }
+      .dx-list { padding: 0.35rem 1.1rem 0.6rem 2.6rem; }
+      .dx-list::before { left: 1.45rem; }
+      .logo-row img { max-height: 22px; }
+    }
+  
+    /* floor plan book */
+    .plans-sec { scroll-margin-top: 70px; }
+    .plans-intro { font-size: 1rem; line-height: 1.8; color: var(--text-mid); font-weight: 300; max-width: 640px; }
+    .plans-bar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin: 1.5rem 0 1.25rem; }
+    .plan-chips { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .plan-chip { border: 1px solid #d9d2c2; background: #fff; border-radius: 999px; padding: 0.45rem 0.9rem; font: inherit;
+                 font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; color: var(--text-mid); }
+    .plan-chip.is-on { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .plans-state { font-size: 0.74rem; color: var(--text-muted); font-style: italic; }
+    .plan-jump { border: 1px solid var(--gold); color: var(--navy); background: #fff; border-radius: 999px; padding: 0.45rem 0.9rem;
+                 font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; margin-left: 0.5rem; }
+    .plan-jump:hover { background: var(--gold); color: #17130a; }
+    .plan-group { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 0.9rem; flex-wrap: wrap;
+                  margin-top: 1.25rem; padding-bottom: 0.5rem; border-bottom: 1px solid #e3dccb; }
+    .plan-group:first-child { margin-top: 0; }
+    .plan-group[hidden] { display: none; }
+    .plan-group span { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; color: var(--navy); }
+    .plan-group small { font-size: 0.72rem; color: var(--text-muted); letter-spacing: 0.02em; }
+    .plan-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
+    .plan { margin: 0; background: #fff; border: 1px solid #e8e4dc; border-radius: 10px; overflow: hidden; cursor: pointer;
+            transition: border-color 0.2s, transform 0.2s; }
+    .plan:hover { border-color: var(--gold); transform: translateY(-2px); }
+    .plan[hidden] { display: none; }
+    .plan-media { position: relative; aspect-ratio: var(--plan-ratio, 4/3); background: #fff; border-bottom: 1px solid #efebe2; overflow: hidden; }
+    .plan-media picture { display: contents; }
+    .plan-media img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .plan-media .plan-blur { filter: blur(7px); transform: scale(1.06); opacity: 0.5; }
+    .plan-lock { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+                 gap: 0.4rem; font-size: 0.6rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--navy); }
+    .plan-lock span { width: 34px; height: 34px; border-radius: 50%; background: var(--navy); color: #fff; display: grid;
+                      place-items: center; font-size: 0.9rem; }
+    .plan figcaption { padding: 0.9rem 1rem 1rem; }
+    .plan-name { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; color: var(--navy); line-height: 1.15; }
+    .plan-spec { font-size: 0.78rem; color: var(--text-mid); margin-top: 0.2rem; }
+    .plan-level { font-size: 0.66rem; color: var(--text-muted); margin-top: 0.15rem; }
+    .plan-price { margin-top: 0.55rem; font-size: 0.8rem; color: var(--text-mid); line-height: 1.45; }
+    .plan-price .plan-net { font-weight: 600; font-size: 0.95rem; color: var(--navy); }
+    .plan-price i { font-style: normal; font-size: 0.68rem; color: var(--text-muted); }
+    .plan-price .plan-list { display: block; font-weight: 400; font-size: 0.8rem; color: var(--text-mid); margin-top: 0.1rem; }
+    .plan-price .plan-blocks { display: block; font-weight: 400; font-size: 0.68rem; color: var(--text-muted); margin-top: 0.3rem; line-height: 1.5; }
+    .plan-price .plan-blocks b { font-weight: 400; color: var(--text-mid); }
+    .plans-gate { margin: 1.5rem 0; }
+    .plans-gate section.reg { border-radius: 12px; padding: 2.75rem 2.5rem; }
+    .plans-gate .reg-inner { max-width: none; }
+    .plan-price.muted { color: var(--text-muted); font-weight: 400; font-size: 0.72rem; line-height: 1.4; }
+    .row-plan { font-size: 0.62rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold);
+                text-decoration: none; margin-left: 0.4rem; white-space: nowrap; }
+    .row-plan:hover { text-decoration: underline; }
+    .plan-lightbox { position: fixed; inset: 0; z-index: 1000; background: rgba(8,18,36,0.95); display: grid;
+                     grid-template-rows: 1fr auto; place-items: center; padding: 3.25rem 1rem 1.25rem; }
+    .plan-lightbox[hidden] { display: none; }
+    .lb-media { width: min(96vw, 1400px); height: 74vh; display: grid; place-items: center; }
+    .lb-media picture { display: contents; }
+    .lb-media img { max-width: 100%; max-height: 74vh; width: auto; height: auto; object-fit: contain; background: #fff; border-radius: 8px; }
+    .lb-cap { color: #fff; font-size: 0.85rem; margin-top: 0.75rem; text-align: center; padding: 0 3.5rem; }
+    .lb-cap b { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 1.3rem; margin-right: 0.5rem; }
+    .lb-close, .lb-prev, .lb-next { position: fixed; background: rgba(255,255,255,0.14); color: #fff; border: none; width: 44px; height: 44px;
+                                    border-radius: 50%; font-size: 1.7rem; line-height: 44px; cursor: pointer; z-index: 1001; }
+    .lb-close { top: 14px; right: 14px; }
+    .lb-prev { left: 10px; top: 50%; transform: translateY(-50%); }
+    .lb-next { right: 10px; top: 50%; transform: translateY(-50%); }
+    /* featured row: two big cards per row */
+    #featured .plan-grid { grid-template-columns: repeat(2, 1fr); gap: 1.75rem; }
+    #featured .plan-name { font-size: 1.5rem; }
+    #featured .plan-spec { font-size: 0.86rem; }
+    @media (max-width: 1100px) { .plan-grid { grid-template-columns: repeat(3, 1fr); } #featured .plan-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 700px) {
+      .plan-grid { grid-template-columns: repeat(2, 1fr); gap: 0.8rem; }
+      .plan figcaption { padding: 0.7rem 0.75rem 0.8rem; }
+      .plan-name { font-size: 1.05rem; }
+      .plan-spec { font-size: 0.72rem; }
+      .plan-level { display: none; }
+      .plans-gate section.reg { padding: 2rem 1.25rem; border-radius: 10px; }
+      .plan-group span { font-size: 1.35rem; }
+      .plan-jump { margin-left: 0; }
+      .lb-media { height: 66vh; }
+      .lb-prev, .lb-next { top: auto; bottom: 14px; transform: none; }
+      .lb-cap { padding: 0 3.5rem 2.75rem; }
+    }
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -125,440 +369,638 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 <!-- End Meta Pixel Code -->
 </head>
 <body>
+
 <nav>
-  <a href="../index.html" class="nav-logo">CondosAround<span style="color:var(--gold)">.</span>com</a>
-  <a href="../neighbourhoods/forest-hill.html" class="nav-back">&larr; Forest Hill Floor Plans</a>
-<a href="../about.html" style="font-size:0.68rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--text-muted); text-decoration:none;" onmouseover="this.style.color='#002244'" onmouseout="this.style.color='var(--text-muted)'">About</a>
+  <a href="../index.html" class="nav-logo">Condos<em>Around</em></a>
+  <a href="../neighbourhoods/forest-hill.html" class="nav-back">&larr; <span class="nb-long">Forest Hill</span><span class="nb-short">Back</span></a>
+  <a href="../neighbourhoods/forest-hill.html" class="nav-back nav-compare">All Forest Hill plans</a>
   <a href="tel:6479240848" class="nav-cta">647-924-0848</a>
 </nav>
 
-<div class="page-header">
-  <h1>South Forest Hill <em>Residences</em></h1>
-  <div class="subtitle">By Parallax &amp; Westdale</div>
-  <div class="address">63 Montclair Ave, Toronto</div>
-  <p class="desc">South Forest Hill Residences is a 19-storey landmark at 63 Montclair Avenue, nestled in the heart of Forest Hill Village. Developed by Parallax and Westdale Properties, with architecture that honours the neighbourhood&rsquo;s heritage character. Steps from Cedarvale Park, Upper Canada College, and the shops of Forest Hill Village.</p>
-  <div class="stats-bar">
-    <div class="stat-item"><div class="stat-val">463</div><div class="stat-lbl">Suites</div></div>
-    <div class="stat-item"><div class="stat-val">From $1.7M</div><div class="stat-lbl">Starting Price</div></div>
-    <div class="stat-item"><div class="stat-val">2026</div><div class="stat-lbl">Closing</div></div>
-    <div class="stat-item"><div class="stat-val">19</div><div class="stat-lbl">Storeys</div></div>
+<header class="hero">
+  <picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="100vw" srcset="images/towns/south-forest-hill-hero-480.avif 480w, images/towns/south-forest-hill-hero-800.avif 800w">
+        <source type="image/avif" sizes="100vw" srcset="images/towns/south-forest-hill-hero-480.avif 480w, images/towns/south-forest-hill-hero-800.avif 800w, images/towns/south-forest-hill-hero-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="100vw" srcset="images/towns/south-forest-hill-hero-480.webp 480w, images/towns/south-forest-hill-hero-800.webp 800w">
+        <source type="image/webp" sizes="100vw" srcset="images/towns/south-forest-hill-hero-480.webp 480w, images/towns/south-forest-hill-hero-800.webp 800w, images/towns/south-forest-hill-hero-1280.webp 1280w">
+        <img src="images/towns/south-forest-hill-hero.jpg" alt="South Forest Hill Residences at dusk" loading="eager" fetchpriority="high" decoding="async" class="hero-img">
+      </picture>
+  <div class="hero-inner">
+    <div class="hero-status live">Now selling &middot; Crown Collection</div>
+    <div class="hero-builder">Parallax &amp; Westdale Properties &middot; Forest Hill</div>
+    <h1 class="hero-title">South Forest Hill Residences</h1>
+    <div class="hero-tag">The Crown Collection on a quiet Forest Hill cul-de-sac, from $1,750,990.</div>
+    <div class="hero-addr">63 Montclair Avenue, Toronto &middot; Forest Hill Village</div>
+    <a class="hero-cta" href="#floor-plans">See floor plans &amp; prices &rarr;</a>
   </div>
-</div>
+  <div class="hero-credit">Artist&rsquo;s concept</div>
+</header>
 
-<!-- GALLERY -->
-<div style="padding:4rem 3rem; border-bottom:1px solid var(--border);">
-  <div style="font-size:0.65rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold); margin-bottom:0.75rem;">Inside the residences</div>
-  <div style="font-family:'Cormorant Garamond',serif; font-size:clamp(1.8rem,2.5vw,2.5rem); font-weight:300; margin-bottom:1.5rem;">Building <em style="font-style:italic; color:var(--gold);">gallery</em></div>
-  <div class="gallery-strip" id="gallery-strip">
-    <img src="../neighbourhoods/images/sfh-se-view.jpg" alt="South Forest Hill SE View" loading="lazy" />
-    <img src="../neighbourhoods/images/sfh-cedarvale.jpg" alt="Cedarvale Park" loading="lazy" />
-    <img src="../neighbourhoods/images/sfh-dusk-hero.jpg" alt="Dusk Hero" loading="lazy" />
-    <img src="../neighbourhoods/images/sfh-fitness.jpg" alt="Fitness Studio" loading="lazy" />
-    <img src="../neighbourhoods/images/sfh-village.jpg" alt="Forest Hill Village" loading="lazy" />
-    <img src="../neighbourhoods/images/sfh-lobby-dusk.jpg" alt="Lobby Dusk" loading="lazy" />
-    <img src="../neighbourhoods/images/sfh-lobby.jpg" alt="Lobby" loading="lazy" />
-    <img src="../neighbourhoods/images/sfh-garden.jpg" alt="Meditation Garden" loading="lazy" />
-    <img src="../neighbourhoods/images/sfh-cochere.jpg" alt="Porte Cochere" loading="lazy" />
-    <img src="../neighbourhoods/images/sfh-superman.jpg" alt="Superman Angle" loading="lazy" />
-    <img src="../neighbourhoods/images/sfh-spa.jpg" alt="Wellness Spa" loading="lazy" />
-    <img src="../neighbourhoods/images/sfh-living-1.jpg" alt="Living Room" loading="lazy" />
-    <img src="../neighbourhoods/images/sfh-living-2.jpg" alt="Living Room" loading="lazy" />
-    <img src="../neighbourhoods/images/sfh-dining.jpg" alt="Dining Room" loading="lazy" />
-    <img src="../neighbourhoods/images/sfh-fireplace.jpg" alt="Fireplace" loading="lazy" />
-    <img src="../neighbourhoods/images/sfh-open-plan.jpg" alt="Open Plan" loading="lazy" />
-    <img src="../neighbourhoods/images/sfh-study.jpg" alt="Study" loading="lazy" />
-    <img src="../neighbourhoods/images/sfh-bathroom.jpg" alt="Bathroom" loading="lazy" />
-    <img src="../neighbourhoods/images/sfh-bedroom.jpg" alt="Bedroom" loading="lazy" />
-    <img src="../neighbourhoods/images/sfh-closet.jpg" alt="Walk-in Closet" loading="lazy" />
+<div class="facts">
+      <div class="fact"><div class="fact-lbl">From</div><div class="fact-val">$1,750,990</div></div>
+      <div class="fact"><div class="fact-lbl">Size</div><div class="fact-val">1,079 &ndash; 3,196 sq ft</div></div>
+      <div class="fact"><div class="fact-lbl">Bedrooms</div><div class="fact-val">2 &ndash; 3 + study</div></div>
+      <div class="fact"><div class="fact-lbl">Suites</div><div class="fact-val">463</div></div>
+      <div class="fact"><div class="fact-lbl">Deposit</div><div class="fact-val">$10K, then 15% total</div></div>
+      <div class="fact"><div class="fact-lbl">Occupancy</div><div class="fact-val">2026</div></div>
+</div>
+<section id="floor-plans" class="plans-sec" style="--plan-ratio: 1 / 1" data-param="type">
+  <div class="sec-eyebrow">Floor plans &amp; prices</div>
+  <h2 class="sec-title">16 Crown Collection <em>residences</em></h2>
+  <p class="plans-intro">Suites, two-level townhomes and penthouses, from the 1,079 sq ft two bedroom plus den to the 3,196 sq ft Warren penthouse. Grouped by collection; tap any plan to see it full size.</p>
+  <div class="plans-bar">
+    <div class="plan-chips"><button type="button" class="plan-chip is-on" data-filter="all">All 16</button><button type="button" class="plan-chip" data-filter="suite">Crown Collection 8</button><button type="button" class="plan-chip" data-filter="townhome">Townhomes 2</button><button type="button" class="plan-chip" data-filter="penthouse">Penthouses 6</button><a class="plan-jump" href="#gallery">See images &darr;</a></div>
+    <div class="plans-state" id="plans-state">16 plans &middot; tap to enlarge</div>
   </div>
-</div>
-<div class="gallery-lb" id="gallery-lb">
-  <button class="gallery-lb-close" onclick="closeGalleryLb()">&times;</button>
-  <button class="gallery-lb-nav gallery-lb-prev" onclick="navGalleryLb(-1)">&#8249;</button>
-  <img id="gallery-lb-img" src="" alt="" />
-  <button class="gallery-lb-nav gallery-lb-next" onclick="navGalleryLb(1)">&#8250;</button>
-  <div class="gallery-lb-counter" id="gallery-lb-counter"></div>
-</div>
+  <div class="plan-grid">
+    <div class="plan-group" data-key="suite" id="plans-suite"><span>Crown Collection suites</span><small>8 plans &middot; 1,079 &ndash; 2,423 sq ft &middot; from $1,799,425</small></div>
+    <figure class="plan is-open" id="plan-sfh-1" data-beds="2" data-type="suite" data-key="suite" data-base="images/plans/south-forest-hill/sfh-1" data-widths="480,800,1280,1920" data-name="Dunvegan 1079" data-spec="2 bed + den · 2 bath · 1,079 sq ft">
+      <div class="plan-media"><picture><source type="image/avif" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-1-480.avif 480w, images/plans/south-forest-hill/sfh-1-800.avif 800w"><source type="image/webp" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-1-480.webp 480w, images/plans/south-forest-hill/sfh-1-800.webp 800w"><img src="images/plans/south-forest-hill/sfh-1.jpg" alt="Dunvegan 1079 floor plan" loading="lazy" decoding="async"></picture></div>
+      <figcaption>
+        <div class="plan-name">Dunvegan 1079</div>
+        <div class="plan-spec">2 bed + den &middot; 2 bath &middot; 1,079 sq ft</div>
+        <div class="plan-level">East tower &middot; levels 10&ndash;12, 16 &middot; 158 sq ft balcony</div>
+        <div class="plan-price"><b class="plan-net">$1,799,425</b></div>
+      </figcaption>
+    </figure>
+    <figure class="plan is-open" id="plan-sfh-3" data-beds="2" data-type="suite" data-key="suite" data-base="images/plans/south-forest-hill/sfh-3" data-widths="480,800,1280,1920" data-name="Frybrook 1216" data-spec="2 bed + den · 2 bath · 1,216 sq ft">
+      <div class="plan-media"><picture><source type="image/avif" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-3-480.avif 480w, images/plans/south-forest-hill/sfh-3-800.avif 800w"><source type="image/webp" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-3-480.webp 480w, images/plans/south-forest-hill/sfh-3-800.webp 800w"><img src="images/plans/south-forest-hill/sfh-3.jpg" alt="Frybrook 1216 floor plan" loading="lazy" decoding="async"></picture></div>
+      <figcaption>
+        <div class="plan-name">Frybrook 1216</div>
+        <div class="plan-spec">2 bed + den &middot; 2 bath &middot; 1,216 sq ft</div>
+        <div class="plan-level">East tower &middot; levels 19&ndash;21 &middot; 178 sq ft balcony</div>
+        <div class="plan-price"><b class="plan-net">$2,094,240</b></div>
+      </figcaption>
+    </figure>
+    <figure class="plan is-open" id="plan-sfh-4" data-beds="2" data-type="suite" data-key="suite" data-base="images/plans/south-forest-hill/sfh-4" data-widths="480,800,1280,1920" data-name="Frybrook 1301" data-spec="2 bed + den · 2 bath · 1,301 sq ft">
+      <div class="plan-media"><picture><source type="image/avif" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-4-480.avif 480w, images/plans/south-forest-hill/sfh-4-800.avif 800w"><source type="image/webp" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-4-480.webp 480w, images/plans/south-forest-hill/sfh-4-800.webp 800w"><img src="images/plans/south-forest-hill/sfh-4.jpg" alt="Frybrook 1301 floor plan" loading="lazy" decoding="async"></picture></div>
+      <figcaption>
+        <div class="plan-name">Frybrook 1301</div>
+        <div class="plan-spec">2 bed + den &middot; 2 bath &middot; 1,301 sq ft</div>
+        <div class="plan-level">East tower &middot; levels 19&ndash;21 &middot; 199 sq ft balcony</div>
+        <div class="plan-price"><b class="plan-net">$2,344,225</b></div>
+      </figcaption>
+    </figure>
+    <figure class="plan is-open" id="plan-sfh-5" data-beds="2" data-type="suite" data-key="suite" data-base="images/plans/south-forest-hill/sfh-5" data-widths="480,800,1280,1920" data-name="Frybrook 1356" data-spec="2 bed + den · 2.5 bath · 1,356 sq ft">
+      <div class="plan-media"><picture><source type="image/avif" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-5-480.avif 480w, images/plans/south-forest-hill/sfh-5-800.avif 800w"><source type="image/webp" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-5-480.webp 480w, images/plans/south-forest-hill/sfh-5-800.webp 800w"><img src="images/plans/south-forest-hill/sfh-5.jpg" alt="Frybrook 1356 floor plan" loading="lazy" decoding="async"></picture></div>
+      <figcaption>
+        <div class="plan-name">Frybrook 1356</div>
+        <div class="plan-spec">2 bed + den &middot; 2.5 bath &middot; 1,356 sq ft</div>
+        <div class="plan-level">East tower &middot; levels 22, 23 &amp; 25 &middot; 77 sq ft balcony</div>
+        <div class="plan-price"><b class="plan-net">$2,337,400</b></div>
+      </figcaption>
+    </figure>
+    <figure class="plan is-open" id="plan-sfh-7" data-beds="3" data-type="suite" data-key="suite" data-base="images/plans/south-forest-hill/sfh-7" data-widths="480,800,1280,1920" data-name="Warren 1745" data-spec="3 bed + den · 2.5 bath · 1,745 sq ft">
+      <div class="plan-media"><picture><source type="image/avif" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-7-480.avif 480w, images/plans/south-forest-hill/sfh-7-800.avif 800w"><source type="image/webp" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-7-480.webp 480w, images/plans/south-forest-hill/sfh-7-800.webp 800w"><img src="images/plans/south-forest-hill/sfh-7.jpg" alt="Warren 1745 floor plan" loading="lazy" decoding="async"></picture></div>
+      <figcaption>
+        <div class="plan-name">Warren 1745</div>
+        <div class="plan-spec">3 bed + den &middot; 2.5 bath &middot; 1,745 sq ft</div>
+        <div class="plan-level">East tower &middot; levels 22, 23 &amp; 25 &middot; 299 sq ft balcony</div>
+        <div class="plan-price"><b class="plan-net">$3,153,750</b></div>
+      </figcaption>
+    </figure>
+    <figure class="plan is-open" id="plan-sfh-8" data-beds="2" data-type="suite" data-key="suite" data-base="images/plans/south-forest-hill/sfh-8" data-widths="480,800,1280,1920" data-name="Frybrook 1878" data-spec="2 bed + den · 2.5 bath · 1,878 sq ft">
+      <div class="plan-media"><picture><source type="image/avif" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-8-480.avif 480w, images/plans/south-forest-hill/sfh-8-800.avif 800w"><source type="image/webp" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-8-480.webp 480w, images/plans/south-forest-hill/sfh-8-800.webp 800w"><img src="images/plans/south-forest-hill/sfh-8.jpg" alt="Frybrook 1878 floor plan" loading="lazy" decoding="async"></picture></div>
+      <figcaption>
+        <div class="plan-name">Frybrook 1878</div>
+        <div class="plan-spec">2 bed + den &middot; 2.5 bath &middot; 1,878 sq ft</div>
+        <div class="plan-level">East tower &middot; levels 18&ndash;22 &middot; 202 sq ft balcony</div>
+        <div class="plan-price"><b class="plan-net">$3,527,350</b></div>
+      </figcaption>
+    </figure>
+    <figure class="plan is-open" id="plan-sfh-9" data-beds="3" data-type="suite" data-key="suite" data-base="images/plans/south-forest-hill/sfh-9" data-widths="480,800,1280,1920" data-name="Warren 2391" data-spec="3 bed + den · 2.5 bath · 2,391 sq ft">
+      <div class="plan-media"><picture><source type="image/avif" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-9-480.avif 480w, images/plans/south-forest-hill/sfh-9-800.avif 800w"><source type="image/webp" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-9-480.webp 480w, images/plans/south-forest-hill/sfh-9-800.webp 800w"><img src="images/plans/south-forest-hill/sfh-9.jpg" alt="Warren 2391 floor plan" loading="lazy" decoding="async"></picture></div>
+      <figcaption>
+        <div class="plan-name">Warren 2391</div>
+        <div class="plan-spec">3 bed + den &middot; 2.5 bath &middot; 2,391 sq ft</div>
+        <div class="plan-level">Lower tower &middot; level 8 &middot; 1,260 sq ft terrace</div>
+        <div class="plan-price"><b class="plan-net">$4,432,990</b></div>
+      </figcaption>
+    </figure>
+    <figure class="plan is-open" id="plan-sfh-10" data-beds="2" data-type="suite" data-key="suite" data-base="images/plans/south-forest-hill/sfh-10" data-widths="480,800,1280,1920" data-name="Dunvegan 2423" data-spec="2 bed + den · 2.5 bath · 2,423 sq ft">
+      <div class="plan-media"><picture><source type="image/avif" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-10-480.avif 480w, images/plans/south-forest-hill/sfh-10-800.avif 800w"><source type="image/webp" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-10-480.webp 480w, images/plans/south-forest-hill/sfh-10-800.webp 800w"><img src="images/plans/south-forest-hill/sfh-10.jpg" alt="Dunvegan 2423 floor plan" loading="lazy" decoding="async"></picture></div>
+      <figcaption>
+        <div class="plan-name">Dunvegan 2423</div>
+        <div class="plan-spec">2 bed + den &middot; 2.5 bath &middot; 2,423 sq ft</div>
+        <div class="plan-level">East tower &middot; level 25 &middot; 200 sq ft balcony</div>
+        <div class="plan-price"><b class="plan-net">$4,461,400</b></div>
+      </figcaption>
+    </figure>
+    <div class="plan-group" data-key="townhome" id="plans-townhome"><span>Crown townhomes</span><small>2 plans &middot; 1,148 &ndash; 1,374 sq ft &middot; from $1,750,990</small></div>
+    <figure class="plan is-open" id="plan-sfh-2" data-beds="2" data-type="townhome" data-key="townhome" data-base="images/plans/south-forest-hill/sfh-2" data-widths="480,800,1280,1920" data-name="Dunvegan 1148" data-spec="2 bed · 1,148 sq ft">
+      <div class="plan-media"><picture><source type="image/avif" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-2-480.avif 480w, images/plans/south-forest-hill/sfh-2-800.avif 800w"><source type="image/webp" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-2-480.webp 480w, images/plans/south-forest-hill/sfh-2-800.webp 800w"><img src="images/plans/south-forest-hill/sfh-2.jpg" alt="Dunvegan 1148 floor plan" loading="lazy" decoding="async"></picture></div>
+      <figcaption>
+        <div class="plan-name">Dunvegan 1148</div>
+        <div class="plan-spec">2 bed &middot; 1,148 sq ft</div>
+        <div class="plan-level">Two-level townhome &middot; 142 sq ft patio</div>
+        <div class="plan-price"><b class="plan-net">$1,750,990</b></div>
+      </figcaption>
+    </figure>
+    <figure class="plan is-open" id="plan-sfh-6" data-beds="2" data-type="townhome" data-key="townhome" data-base="images/plans/south-forest-hill/sfh-6" data-widths="480,800,1280,1920" data-name="Frybrook 1374" data-spec="2 bed + den · 1,374 sq ft">
+      <div class="plan-media"><picture><source type="image/avif" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-6-480.avif 480w, images/plans/south-forest-hill/sfh-6-800.avif 800w"><source type="image/webp" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-6-480.webp 480w, images/plans/south-forest-hill/sfh-6-800.webp 800w"><img src="images/plans/south-forest-hill/sfh-6.jpg" alt="Frybrook 1374 floor plan" loading="lazy" decoding="async"></picture></div>
+      <figcaption>
+        <div class="plan-name">Frybrook 1374</div>
+        <div class="plan-spec">2 bed + den &middot; 1,374 sq ft</div>
+        <div class="plan-level">Two-level townhome &middot; 212 sq ft patio</div>
+        <div class="plan-price"><b class="plan-net">$2,080,990</b></div>
+      </figcaption>
+    </figure>
+    <div class="plan-group" data-key="penthouse" id="plans-penthouse"><span>Crown penthouses</span><small>6 plans &middot; 2,118 &ndash; 3,196 sq ft &middot; from $4,065,625</small></div>
+    <figure class="plan is-open" id="plan-sfh-12" data-beds="2" data-type="penthouse" data-key="penthouse" data-base="images/plans/south-forest-hill/sfh-12" data-widths="480,800,1280,1920" data-name="Frybrook 2118 SPH01-E" data-spec="2 bed + den · 2,118 sq ft">
+      <div class="plan-media"><picture><source type="image/avif" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-12-480.avif 480w, images/plans/south-forest-hill/sfh-12-800.avif 800w"><source type="image/webp" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-12-480.webp 480w, images/plans/south-forest-hill/sfh-12-800.webp 800w"><img src="images/plans/south-forest-hill/sfh-12.jpg" alt="Frybrook 2118 SPH01-E floor plan" loading="lazy" decoding="async"></picture></div>
+      <figcaption>
+        <div class="plan-name">Frybrook 2118 SPH01-E</div>
+        <div class="plan-spec">2 bed + den &middot; 2,118 sq ft</div>
+        <div class="plan-level">Sub-penthouse &middot; North West &middot; 262 sq ft outdoor</div>
+        <div class="plan-price"><b class="plan-net">$4,065,625</b></div>
+      </figcaption>
+    </figure>
+    <figure class="plan is-open" id="plan-sfh-13" data-beds="2" data-type="penthouse" data-key="penthouse" data-base="images/plans/south-forest-hill/sfh-13" data-widths="480,800,1280,1920" data-name="Frybrook 2126 SPH02-E" data-spec="2 bed + den · 2,126 sq ft">
+      <div class="plan-media"><picture><source type="image/avif" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-13-480.avif 480w, images/plans/south-forest-hill/sfh-13-800.avif 800w"><source type="image/webp" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-13-480.webp 480w, images/plans/south-forest-hill/sfh-13-800.webp 800w"><img src="images/plans/south-forest-hill/sfh-13.jpg" alt="Frybrook 2126 SPH02-E floor plan" loading="lazy" decoding="async"></picture></div>
+      <figcaption>
+        <div class="plan-name">Frybrook 2126 SPH02-E</div>
+        <div class="plan-spec">2 bed + den &middot; 2,126 sq ft</div>
+        <div class="plan-level">Sub-penthouse &middot; North East &middot; 352 sq ft outdoor</div>
+        <div class="plan-price"><b class="plan-net">$4,086,250</b></div>
+      </figcaption>
+    </figure>
+    <figure class="plan is-open" id="plan-sfh-14" data-beds="2" data-type="penthouse" data-key="penthouse" data-base="images/plans/south-forest-hill/sfh-14" data-widths="480,800,1280,1920" data-name="Dunvegan 2423 PH02-E" data-spec="2 bed + den · 2,423 sq ft">
+      <div class="plan-media"><picture><source type="image/avif" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-14-480.avif 480w, images/plans/south-forest-hill/sfh-14-800.avif 800w"><source type="image/webp" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-14-480.webp 480w, images/plans/south-forest-hill/sfh-14-800.webp 800w"><img src="images/plans/south-forest-hill/sfh-14.jpg" alt="Dunvegan 2423 PH02-E floor plan" loading="lazy" decoding="async"></picture></div>
+      <figcaption>
+        <div class="plan-name">Dunvegan 2423 PH02-E</div>
+        <div class="plan-spec">2 bed + den &middot; 2,423 sq ft</div>
+        <div class="plan-level">East tower penthouse &middot; South East &middot; 200 sq ft balcony</div>
+        <div class="plan-price"><b class="plan-net">$4,946,000</b></div>
+      </figcaption>
+    </figure>
+    <figure class="plan is-open" id="plan-sfh-15" data-beds="2" data-type="penthouse" data-key="penthouse" data-base="images/plans/south-forest-hill/sfh-15" data-widths="480,800,1280,1920" data-name="Frybrook 2630 SPH02-W" data-spec="2 bed + den · 2,630 sq ft">
+      <div class="plan-media"><picture><source type="image/avif" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-15-480.avif 480w, images/plans/south-forest-hill/sfh-15-800.avif 800w"><source type="image/webp" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-15-480.webp 480w, images/plans/south-forest-hill/sfh-15-800.webp 800w"><img src="images/plans/south-forest-hill/sfh-15.jpg" alt="Frybrook 2630 SPH02-W floor plan" loading="lazy" decoding="async"></picture></div>
+      <figcaption>
+        <div class="plan-name">Frybrook 2630 SPH02-W</div>
+        <div class="plan-spec">2 bed + den &middot; 2,630 sq ft</div>
+        <div class="plan-level">Sub-penthouse &middot; South East &amp; West &middot; 157 sq ft balcony</div>
+        <div class="plan-price"><b class="plan-net">$4,899,750</b></div>
+      </figcaption>
+    </figure>
+    <figure class="plan is-open" id="plan-sfh-11" data-beds="2" data-type="penthouse" data-key="penthouse" data-base="images/plans/south-forest-hill/sfh-11" data-widths="480,800,1280,1920" data-name="Frybrook 3009 PH01-W" data-spec="2 bed + den · 3,009 sq ft">
+      <div class="plan-media"><picture><source type="image/avif" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-11-480.avif 480w, images/plans/south-forest-hill/sfh-11-800.avif 800w"><source type="image/webp" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-11-480.webp 480w, images/plans/south-forest-hill/sfh-11-800.webp 800w"><img src="images/plans/south-forest-hill/sfh-11.jpg" alt="Frybrook 3009 PH01-W floor plan" loading="lazy" decoding="async"></picture></div>
+      <figcaption>
+        <div class="plan-name">Frybrook 3009 PH01-W</div>
+        <div class="plan-spec">2 bed + den &middot; 3,009 sq ft</div>
+        <div class="plan-level">West tower penthouse &middot; 570 sq ft outdoor</div>
+        <div class="plan-price"><b class="plan-net">$6,062,525</b></div>
+      </figcaption>
+    </figure>
+    <figure class="plan is-open" id="plan-sfh-16" data-beds="3" data-type="penthouse" data-key="penthouse" data-base="images/plans/south-forest-hill/sfh-16" data-widths="480,800,1280,1920" data-name="Warren 3196 PH01-E" data-spec="3 bed + den · 3,196 sq ft">
+      <div class="plan-media"><picture><source type="image/avif" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-16-480.avif 480w, images/plans/south-forest-hill/sfh-16-800.avif 800w"><source type="image/webp" sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" srcset="images/plans/south-forest-hill/sfh-16-480.webp 480w, images/plans/south-forest-hill/sfh-16-800.webp 800w"><img src="images/plans/south-forest-hill/sfh-16.jpg" alt="Warren 3196 PH01-E floor plan" loading="lazy" decoding="async"></picture></div>
+      <figcaption>
+        <div class="plan-name">Warren 3196 PH01-E</div>
+        <div class="plan-spec">3 bed + den &middot; 3,196 sq ft</div>
+        <div class="plan-level">East tower penthouse &middot; North West &amp; East &middot; 585 sq ft outdoor</div>
+        <div class="plan-price"><b class="plan-net">$6,084,875</b></div>
+      </figcaption>
+    </figure>
+  </div>
+  <p class="tbl-note">Plans from the South Forest Hill Crown Collection floor plans; prices from the Crown Collection price list (December 2025) and the sub-penthouse and penthouse price sheet. Floor, exposure and exterior conditions apply. Layouts and dimensions are approximate and subject to change without notice. E.&amp;O.E.</p>
+  <div class="plan-lightbox" id="plan-lb" hidden>
+    <button type="button" class="lb-close" aria-label="Close">&times;</button>
+    <button type="button" class="lb-prev" aria-label="Previous plan">&#8249;</button>
+    <div class="lb-media"></div>
+    <button type="button" class="lb-next" aria-label="Next plan">&#8250;</button>
+    <div class="lb-cap"></div>
+  </div>
+<script>
+(function () {
+  var sec = document.getElementById('floor-plans');
+  if (!sec) return;
+  var param = sec.getAttribute('data-param') || 'beds';   // ?beds=2 or ?type=townhome, per page
+  function registered() { try { return localStorage.getItem('ca_registered') === 'true'; } catch (e) { return false; } }
+  function pictureFor(fig, big) {
+    var base = fig.getAttribute('data-base'), ws = fig.getAttribute('data-widths').split(',');
+    var pic = document.createElement('picture');
+    ['avif', 'webp'].forEach(function (ext) {
+      var s = document.createElement('source'); s.type = 'image/' + ext;
+      s.sizes = big ? '96vw' : '(max-width: 700px) 50vw, 25vw';
+      s.srcset = ws.map(function (w) { return base + '-' + w + '.' + ext + ' ' + w + 'w'; }).join(', ');
+      pic.appendChild(s);
+    });
+    var img = document.createElement('img');
+    img.src = base + '.jpg'; img.alt = fig.getAttribute('data-name') + ' floor plan'; img.decoding = 'async';
+    if (!big) img.loading = 'lazy';
+    pic.appendChild(img);
+    return pic;
+  }
+  function open(fig) {
+    var media = fig.querySelector('.plan-media');
+    media.innerHTML = ''; media.appendChild(pictureFor(fig, false)); fig.classList.add('is-open');
+  }
+  window.caUnlockPlans = function () {
+    var locked = sec.querySelectorAll('.plan:not(.is-open)');
+    if (!locked.length) return;                       // nothing is gated on this page
+    sec.classList.add('is-unlocked');
+    Array.prototype.forEach.call(locked, open);
+    var st = document.getElementById('plans-state');
+    if (st) st.textContent = 'All plans unlocked — tap any plan to enlarge.';
+  };
+  if (registered()) window.caUnlockPlans();
 
-<div class="filter-bar" id="floor-plans">
-  <button class="filter-btn active" onclick="filterPlans('all')">All Plans</button>
-  <button class="filter-btn" onclick="filterPlans('crown')">Crown Collection</button>
-  <button class="filter-btn" onclick="filterPlans('penthouse')">Crown Penthouse</button>
-</div>
+  // The chosen filter lives in the link (?beds=3#floor-plans), so a shared link opens the same view.
+  function applyFilter(t, remember) {
+    var chip = sec.querySelector('.plan-chip[data-filter="' + t + '"]');
+    if (!chip) return false;
+    Array.prototype.forEach.call(sec.querySelectorAll('.plan-chip'), function (c) { c.classList.toggle('is-on', c === chip); });
+    Array.prototype.forEach.call(sec.querySelectorAll('.plan, .plan-group'), function (f) {
+      var v = f.getAttribute('data-key');
+      f.hidden = (t !== 'all' && v !== t);
+    });
+    if (remember) setParam(param, t === 'all' ? null : t);
+    return true;
+  }
+  // Keep the address bar in step with what is on screen, so the link can be shared as-is.
+  function setParam(key, value) {
+    if (!window.history || !history.replaceState) return;
+    var u = new URL(location.href);
+    if (value === null) u.searchParams.delete(key); else u.searchParams.set(key, value);
+    history.replaceState(null, '', u.pathname + u.search);
+  }
+  // Jump without the page's smooth-scroll animation (which a late layout shift can cancel).
+  function jump(el) {
+    var y = el.getBoundingClientRect().top + (document.scrollingElement || document.documentElement).scrollTop - 70;
+    try { (document.scrollingElement || document.documentElement).scrollTo({ top: y, behavior: 'instant' }); }
+    catch (e) { window.scrollTo(0, y); }
+  }
+  Array.prototype.forEach.call(sec.querySelectorAll('.plan-chip'), function (ch) {
+    ch.addEventListener('click', function () { applyFilter(ch.getAttribute('data-filter'), true); });
+  });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href="#floor-plans"]');
+    if (!a) return;
+    e.preventDefault(); jump(sec);
+    if (window.history && history.replaceState) history.replaceState(null, '', location.pathname + location.search);
+  });
 
-    <div class="fp-row" data-collection="crown" onclick="openModal('sfh-1')">
-      <div class="fp-row-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-2-600.avif 600w, ../neighbourhoods/images/sfh-crown-2-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-2-600.webp 600w, ../neighbourhoods/images/sfh-crown-2-1200.webp 1200w"><img src="../neighbourhoods/images/sfh-crown-2.jpg" alt="Dunvegan 1079 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-row-details">
-        <div style="font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:0.5rem;">Crown Collection</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:400; color:var(--text); margin-bottom:0.3rem;">Dunvegan 1079</div>
-        <div style="font-size:0.85rem; color:var(--text-mid); margin-bottom:0.3rem;">2 Bed + Den</div>
-        <div style="font-size:0.85rem; color:var(--gold); margin-bottom:1rem;">1,079 sq ft</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.2rem; color:var(--text); margin-bottom:0.5rem;">From $1,799,425</div>
-        <div style="font-size:0.72rem; color:var(--text-muted); font-style:italic;">No HST rebate applicable</div>
+  var lb = document.getElementById('plan-lb'), lbMedia = lb.querySelector('.lb-media'), lbCap = lb.querySelector('.lb-cap'), current = null, before = null;
+  function visible() { return Array.prototype.filter.call(document.querySelectorAll('.plans-sec .plan.is-open'), function (f) { return !f.hidden; }); }
+  function show(fig) {
+    if (lb.hidden) before = location.pathname + location.search + location.hash;   // what to go back to on close
+    current = fig; lbMedia.innerHTML = ''; lbMedia.appendChild(pictureFor(fig, true));
+    lbCap.innerHTML = '<b>' + fig.getAttribute('data-name') + '</b>' + fig.getAttribute('data-spec');
+    lb.hidden = false; document.body.style.overflow = 'hidden';
+    setParam('plan', fig.id.replace(/^plan-/, ''));
+  }
+  function close() {
+    lb.hidden = true; document.body.style.overflow = '';
+    // back to the exact link the visitor had before opening the plan (minus any plan= they arrived with)
+    var u = new URL(before || (location.pathname + location.search), location.origin);
+    u.searchParams.delete('plan');
+    if (window.history && history.replaceState) history.replaceState(null, '', u.pathname + u.search);
+    before = null;
+  }
+  function step(d) { var v = visible(), i = v.indexOf(current); if (i < 0 || v.length < 2) return; show(v[(i + d + v.length) % v.length]); }
+  document.addEventListener('click', function (e) {
+    var fig = e.target.closest('.plans-sec .plan'); if (!fig) return;
+    if (!fig.classList.contains('is-open')) {
+      var reg = document.getElementById('register');
+      if (reg) { reg.scrollIntoView({ behavior: 'smooth', block: 'start' }); var inp = reg.querySelector('input[name=name]'); if (inp) setTimeout(function () { inp.focus({ preventScroll: true }); }, 700); }
+      return;
+    }
+    show(fig);
+  });
+  lb.addEventListener('click', function (e) {
+    if (e.target.closest('.lb-next')) return step(1);
+    if (e.target.closest('.lb-prev')) return step(-1);
+    if (e.target.closest('.lb-close') || e.target === lb || e.target === lbMedia) close();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (lb.hidden) return;
+    if (e.key === 'Escape') close(); else if (e.key === 'ArrowRight') step(1); else if (e.key === 'ArrowLeft') step(-1);
+  });
+
+  // A shared link: ?beds=3 opens that bedroom group, ?plan=sky-towns-1238 opens that drawing.
+  var q = new URLSearchParams(location.search), wantBeds = q.get(param), wantPlan = q.get('plan');
+  var fig = wantPlan && document.getElementById('plan-' + wantPlan);
+  if (fig && !fig.classList.contains('is-open')) fig = null;          // still locked
+  var filtered = wantBeds && applyFilter(wantBeds, false);
+  if (fig && fig.hidden) applyFilter('all', false);
+  if (location.hash === '#floor-plans' && window.history && history.replaceState) {
+    history.replaceState(null, '', location.pathname + location.search);   // keep the link clean
+    if (!fig && !filtered) { jump(sec); window.addEventListener('load', function () { jump(sec); }); }
+  }
+  if (fig || filtered) {
+    var target = fig || sec, land = function () { jump(target); };
+    land(); window.addEventListener('load', land); setTimeout(land, 600);
+    if (fig) show(fig);
+  }
+})();
+</script>
+</section>
+
+<section>
+  <div class="overview">
+    <div>
+      <div class="sec-eyebrow">Overview</div>
+      <h2 class="sec-title">About <em>South Forest Hill Residences</em></h2>
+      <div class="cm-row"><span class="cm-time">Developers</span><span class="cm-place">Parallax &amp; Westdale Properties</span></div>
+      <div class="cm-row"><span class="cm-time">Architect</span><span class="cm-place">IBI Group</span></div>
+      <div class="cm-row"><span class="cm-time">Interiors</span><span class="cm-place">Figure3 &middot; landscape by Land Art Design</span></div>
+      <div class="cm-row"><span class="cm-time">Arrival</span><span class="cm-place">Two-storey lobby, spiral staircase &amp; porte coch&egrave;re</span></div>
+      <div class="cm-row"><span class="cm-time">Service</span><span class="cm-place">24-hour concierge &middot; six high-speed elevators</span></div>
+      <div class="cm-row"><span class="cm-time">Ceilings</span><span class="cm-place">About 9&rsquo; in principal rooms</span></div>
+      <div class="cm-row"><span class="cm-time">Transit</span><span class="cm-place">Under 200 m to the St. Clair West Heath St subway entrance</span></div>
+      <div class="cm-row"><span class="cm-time">Fees</span><span class="cm-place">About $0.69 / sq ft &middot; taxes est. 1% of price</span></div>
+      <div class="cm-row"><span class="cm-time">Parking</span><span class="cm-place">1 spot included with each Crown Collection suite</span></div>
+      <div style="height:1.5rem"></div>
+    </div>
+    <div>
+      <h3 class="side-title">Getting around</h3>
+        <div class="cm-row"><span class="cm-time">Under 200 m</span><span class="cm-place">St. Clair West subway, Heath St entrance</span></div>
+        <div class="cm-row"><span class="cm-time">Short walk</span><span class="cm-place">Forest Hill Village shops &amp; caf&eacute;s</span></div>
+        <div class="cm-row"><span class="cm-time">Short walk</span><span class="cm-place">Cedarvale Park &amp; ravine</span></div>
+        <div class="cm-row"><span class="cm-time">Short walk</span><span class="cm-place">Upper Canada College</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="two-col">
+    <div>
+      <div class="sec-eyebrow">What&rsquo;s included</div>
+      <h2 class="sec-title">Deposit <em>structure</em></h2>
+      <ul class="inc-list">
+        <li>One parking spot included with every Crown Collection residence</li>
+        <li>Customize your design choices within the Crown Collection suites</li>
+      </ul>
+    </div>
+    <div>
+      <div class="dep-card">
+        <h3 class="side-title">Deposit structure</h3>
+          <div class="dep-row"><span class="dep-when">On signing</span><span class="dep-amt">$10,000</span></div>
+          <div class="dep-row"><span class="dep-when">30 days</span><span class="dep-amt">Balance to 5%</span></div>
+          <div class="dep-row"><span class="dep-when">April 2, 2026</span><span class="dep-amt">5%</span></div>
+          <div class="dep-row"><span class="dep-when">Occupancy</span><span class="dep-amt">5%</span></div>
+          <div class="dep-row"><span class="dep-when">Total</span><span class="dep-amt">15%</span></div>
+        <p class="dep-foot">From the Crown Collection price list, December 2025. Deposit cheques payable to Brattys LLP in Trust. Ask Nikhil what applies today.</p>
       </div>
     </div>
-    <div class="fp-row" data-collection="crown" onclick="openModal('sfh-2')">
-      <div class="fp-row-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-10-600.avif 600w, ../neighbourhoods/images/sfh-crown-10-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-10-600.webp 600w, ../neighbourhoods/images/sfh-crown-10-1200.webp 1200w"><img src="../neighbourhoods/images/sfh-crown-10.jpg" alt="Dunvegan 1148 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-row-details">
-        <div style="font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:0.5rem;">Crown Collection</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:400; color:var(--text); margin-bottom:0.3rem;">Dunvegan 1148</div>
-        <div style="font-size:0.85rem; color:var(--text-mid); margin-bottom:0.3rem;">2 Bed Townhome</div>
-        <div style="font-size:0.85rem; color:var(--gold); margin-bottom:1rem;">1,148 sq ft</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.2rem; color:var(--text); margin-bottom:0.5rem;">From $1,750,990</div>
-        <div style="font-size:0.72rem; color:var(--text-muted); font-style:italic;">No HST rebate applicable</div>
-      </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="sec-eyebrow">Gallery</div>
+  <h2 class="sec-title">Renderings &amp; <em>interiors</em></h2>
+  <div class="gal">
+      <figure class="gal-item"><picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-cochere-480.avif 480w, images/towns/south-forest-hill-cochere-800.avif 800w">
+        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-cochere-480.avif 480w, images/towns/south-forest-hill-cochere-800.avif 800w, images/towns/south-forest-hill-cochere-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-cochere-480.webp 480w, images/towns/south-forest-hill-cochere-800.webp 800w">
+        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-cochere-480.webp 480w, images/towns/south-forest-hill-cochere-800.webp 800w, images/towns/south-forest-hill-cochere-1280.webp 1280w">
+        <img src="images/towns/south-forest-hill-cochere.jpg" alt="Porte coch&amp;egrave;re" loading="lazy" decoding="async">
+      </picture><figcaption>Porte coch&egrave;re</figcaption></figure>
+      <figure class="gal-item"><picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-lobby-480.avif 480w, images/towns/south-forest-hill-lobby-800.avif 800w">
+        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-lobby-480.avif 480w, images/towns/south-forest-hill-lobby-800.avif 800w, images/towns/south-forest-hill-lobby-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-lobby-480.webp 480w, images/towns/south-forest-hill-lobby-800.webp 800w">
+        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-lobby-480.webp 480w, images/towns/south-forest-hill-lobby-800.webp 800w, images/towns/south-forest-hill-lobby-1280.webp 1280w">
+        <img src="images/towns/south-forest-hill-lobby.jpg" alt="Two-storey lobby with spiral staircase" loading="lazy" decoding="async">
+      </picture><figcaption>Two-storey lobby with spiral staircase</figcaption></figure>
+      <figure class="gal-item"><picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-living-480.avif 480w, images/towns/south-forest-hill-living-800.avif 800w">
+        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-living-480.avif 480w, images/towns/south-forest-hill-living-800.avif 800w, images/towns/south-forest-hill-living-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-living-480.webp 480w, images/towns/south-forest-hill-living-800.webp 800w">
+        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-living-480.webp 480w, images/towns/south-forest-hill-living-800.webp 800w, images/towns/south-forest-hill-living-1280.webp 1280w">
+        <img src="images/towns/south-forest-hill-living.jpg" alt="Crown Collection living room" loading="lazy" decoding="async">
+      </picture><figcaption>Crown Collection living room</figcaption></figure>
+      <figure class="gal-item"><picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-dining-480.avif 480w, images/towns/south-forest-hill-dining-800.avif 800w">
+        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-dining-480.avif 480w, images/towns/south-forest-hill-dining-800.avif 800w, images/towns/south-forest-hill-dining-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-dining-480.webp 480w, images/towns/south-forest-hill-dining-800.webp 800w">
+        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-dining-480.webp 480w, images/towns/south-forest-hill-dining-800.webp 800w, images/towns/south-forest-hill-dining-1280.webp 1280w">
+        <img src="images/towns/south-forest-hill-dining.jpg" alt="Kitchen and dining" loading="lazy" decoding="async">
+      </picture><figcaption>Kitchen and dining</figcaption></figure>
+      <figure class="gal-item"><picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-fireplace-480.avif 480w, images/towns/south-forest-hill-fireplace-800.avif 800w">
+        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-fireplace-480.avif 480w, images/towns/south-forest-hill-fireplace-800.avif 800w, images/towns/south-forest-hill-fireplace-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-fireplace-480.webp 480w, images/towns/south-forest-hill-fireplace-800.webp 800w">
+        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-fireplace-480.webp 480w, images/towns/south-forest-hill-fireplace-800.webp 800w, images/towns/south-forest-hill-fireplace-1280.webp 1280w">
+        <img src="images/towns/south-forest-hill-fireplace.jpg" alt="Living room with fireplace" loading="lazy" decoding="async">
+      </picture><figcaption>Living room with fireplace</figcaption></figure>
+      <figure class="gal-item"><picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-study-480.avif 480w, images/towns/south-forest-hill-study-800.avif 800w">
+        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-study-480.avif 480w, images/towns/south-forest-hill-study-800.avif 800w, images/towns/south-forest-hill-study-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-study-480.webp 480w, images/towns/south-forest-hill-study-800.webp 800w">
+        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-study-480.webp 480w, images/towns/south-forest-hill-study-800.webp 800w, images/towns/south-forest-hill-study-1280.webp 1280w">
+        <img src="images/towns/south-forest-hill-study.jpg" alt="Study" loading="lazy" decoding="async">
+      </picture><figcaption>Study</figcaption></figure>
+      <figure class="gal-item"><picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-bedroom-480.avif 480w, images/towns/south-forest-hill-bedroom-800.avif 800w">
+        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-bedroom-480.avif 480w, images/towns/south-forest-hill-bedroom-800.avif 800w, images/towns/south-forest-hill-bedroom-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-bedroom-480.webp 480w, images/towns/south-forest-hill-bedroom-800.webp 800w">
+        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-bedroom-480.webp 480w, images/towns/south-forest-hill-bedroom-800.webp 800w, images/towns/south-forest-hill-bedroom-1280.webp 1280w">
+        <img src="images/towns/south-forest-hill-bedroom.jpg" alt="Primary bedroom" loading="lazy" decoding="async">
+      </picture><figcaption>Primary bedroom</figcaption></figure>
+      <figure class="gal-item"><picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-bathroom-480.avif 480w, images/towns/south-forest-hill-bathroom-800.avif 800w">
+        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-bathroom-480.avif 480w, images/towns/south-forest-hill-bathroom-800.avif 800w, images/towns/south-forest-hill-bathroom-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-bathroom-480.webp 480w, images/towns/south-forest-hill-bathroom-800.webp 800w">
+        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-bathroom-480.webp 480w, images/towns/south-forest-hill-bathroom-800.webp 800w, images/towns/south-forest-hill-bathroom-1280.webp 1280w">
+        <img src="images/towns/south-forest-hill-bathroom.jpg" alt="Ensuite" loading="lazy" decoding="async">
+      </picture><figcaption>Ensuite</figcaption></figure>
+      <figure class="gal-item"><picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-spa-480.avif 480w, images/towns/south-forest-hill-spa-800.avif 800w">
+        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-spa-480.avif 480w, images/towns/south-forest-hill-spa-800.avif 800w, images/towns/south-forest-hill-spa-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-spa-480.webp 480w, images/towns/south-forest-hill-spa-800.webp 800w">
+        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-spa-480.webp 480w, images/towns/south-forest-hill-spa-800.webp 800w, images/towns/south-forest-hill-spa-1280.webp 1280w">
+        <img src="images/towns/south-forest-hill-spa.jpg" alt="Wellness spa" loading="lazy" decoding="async">
+      </picture><figcaption>Wellness spa</figcaption></figure>
+      <figure class="gal-item"><picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-fitness-480.avif 480w, images/towns/south-forest-hill-fitness-800.avif 800w">
+        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-fitness-480.avif 480w, images/towns/south-forest-hill-fitness-800.avif 800w, images/towns/south-forest-hill-fitness-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-fitness-480.webp 480w, images/towns/south-forest-hill-fitness-800.webp 800w">
+        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-fitness-480.webp 480w, images/towns/south-forest-hill-fitness-800.webp 800w, images/towns/south-forest-hill-fitness-1280.webp 1280w">
+        <img src="images/towns/south-forest-hill-fitness.jpg" alt="Fitness studio" loading="lazy" decoding="async">
+      </picture><figcaption>Fitness studio</figcaption></figure>
+      <figure class="gal-item"><picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-garden-480.avif 480w, images/towns/south-forest-hill-garden-800.avif 800w">
+        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-garden-480.avif 480w, images/towns/south-forest-hill-garden-800.avif 800w, images/towns/south-forest-hill-garden-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-garden-480.webp 480w, images/towns/south-forest-hill-garden-800.webp 800w">
+        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-garden-480.webp 480w, images/towns/south-forest-hill-garden-800.webp 800w, images/towns/south-forest-hill-garden-1280.webp 1280w">
+        <img src="images/towns/south-forest-hill-garden.jpg" alt="Podium zen garden" loading="lazy" decoding="async">
+      </picture><figcaption>Podium zen garden</figcaption></figure>
+      <figure class="gal-item"><picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-view-480.avif 480w, images/towns/south-forest-hill-view-800.avif 800w">
+        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-view-480.avif 480w, images/towns/south-forest-hill-view-800.avif 800w, images/towns/south-forest-hill-view-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-view-480.webp 480w, images/towns/south-forest-hill-view-800.webp 800w">
+        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-forest-hill-view-480.webp 480w, images/towns/south-forest-hill-view-800.webp 800w, images/towns/south-forest-hill-view-1280.webp 1280w">
+        <img src="images/towns/south-forest-hill-view.jpg" alt="View over the Forest Hill canopy" loading="lazy" decoding="async">
+      </picture><figcaption>View over the Forest Hill canopy</figcaption></figure>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="sec-eyebrow">Pricing</div>
+  <h2 class="sec-title">Crown Collection <em>price list</em></h2>
+  <div class="tbl-block">
+    <h3 class="tbl-title">Crown Collection suites &amp; townhomes</h3>
+    <div class="tbl-scroll">
+      <table class="dt">
+        <thead><tr><th>Model</th><th>Type</th><th>Sq ft</th><th>Outdoor</th><th>Bath</th><th>Exposure</th><th>From</th></tr></thead>
+        <tbody>
+        <tr class="grp"><td colspan="7">Crown Collection</td></tr>
+        <tr><td>Dunvegan 1079 <a class="row-plan" href="#plan-sfh-1">plan &rarr;</a></td><td>2 bed + den</td><td>1,079</td><td>158</td><td>2</td><td>South East</td><td class="num">$1,799,425</td></tr>
+        <tr><td>Frybrook 1216 <a class="row-plan" href="#plan-sfh-3">plan &rarr;</a></td><td>2 bed + study</td><td>1,216</td><td>178</td><td>2</td><td>North West</td><td class="num">$2,094,240</td></tr>
+        <tr><td>Frybrook 1301 <a class="row-plan" href="#plan-sfh-4">plan &rarr;</a></td><td>2 bed + study</td><td>1,301</td><td>199</td><td>2</td><td>North East</td><td class="num">$2,344,225</td></tr>
+        <tr><td>Frybrook 1356 <a class="row-plan" href="#plan-sfh-5">plan &rarr;</a></td><td>2 bed + study</td><td>1,356</td><td>77</td><td>2.5</td><td>North West</td><td class="num">$2,337,400</td></tr>
+        <tr class="grp"><td colspan="7">Crown Grandeur &amp; Terrace</td></tr>
+        <tr><td>Warren 1745 <a class="row-plan" href="#plan-sfh-7">plan &rarr;</a></td><td>3 bed + study</td><td>1,745</td><td>299</td><td>2.5</td><td>North East</td><td class="num">$3,153,750</td></tr>
+        <tr><td>Frybrook 1878 <a class="row-plan" href="#plan-sfh-8">plan &rarr;</a></td><td>2 bed + study</td><td>1,878</td><td>202</td><td>2.5</td><td>South East</td><td class="num">$3,527,350</td></tr>
+        <tr><td>Warren 2391 <a class="row-plan" href="#plan-sfh-9">plan &rarr;</a></td><td>3 bed + study &middot; terrace</td><td>2,391</td><td>1,260</td><td>2.5</td><td>North West</td><td class="num">$4,432,990</td></tr>
+        <tr><td>Dunvegan 2423 <a class="row-plan" href="#plan-sfh-10">plan &rarr;</a></td><td>2 bed + study</td><td>2,423</td><td>200</td><td>2.5</td><td>South East</td><td class="num">$4,461,400</td></tr>
+        <tr class="grp"><td colspan="7">Crown Townhomes</td></tr>
+        <tr><td>Dunvegan 1148 <a class="row-plan" href="#plan-sfh-2">plan &rarr;</a></td><td>2 bed &middot; two levels</td><td>1,148</td><td>142</td><td>&ndash;</td><td>North</td><td class="num">$1,750,990</td></tr>
+        <tr><td>Frybrook 1374 <a class="row-plan" href="#plan-sfh-6">plan &rarr;</a></td><td>2 bed + den &middot; two levels</td><td>1,374</td><td>212</td><td>&ndash;</td><td>North</td><td class="num">$2,080,990</td></tr>
+        </tbody>
+      </table>
     </div>
-    <div class="fp-row" data-collection="crown" onclick="openModal('sfh-3')">
-      <div class="fp-row-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-3-600.avif 600w, ../neighbourhoods/images/sfh-crown-3-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-3-600.webp 600w, ../neighbourhoods/images/sfh-crown-3-1200.webp 1200w"><img src="../neighbourhoods/images/sfh-crown-3.jpg" alt="Frybrook 1216 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-row-details">
-        <div style="font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:0.5rem;">Crown Collection</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:400; color:var(--text); margin-bottom:0.3rem;">Frybrook 1216</div>
-        <div style="font-size:0.85rem; color:var(--text-mid); margin-bottom:0.3rem;">2 Bed + Study</div>
-        <div style="font-size:0.85rem; color:var(--gold); margin-bottom:1rem;">1,216 sq ft</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.2rem; color:var(--text); margin-bottom:0.5rem;">From $2,094,240</div>
-        <div style="font-size:0.72rem; color:var(--text-muted); font-style:italic;">No HST rebate applicable</div>
-      </div>
+    <p class="tbl-note">Starting prices from the Crown Collection price list, December 2025. One parking spot included. Floor, exposure and exterior conditions apply. E.&amp;O.E.</p>
+  </div>
+  <div class="tbl-block">
+    <h3 class="tbl-title">Sub-penthouses &amp; penthouses</h3>
+    <div class="tbl-scroll">
+      <table class="dt">
+        <thead><tr><th>Model</th><th>Type</th><th>Sq ft</th><th>Outdoor</th><th>Exposure</th><th>Price</th></tr></thead>
+        <tbody>
+        <tr><td>Frybrook 2118 SPH01-E <a class="row-plan" href="#plan-sfh-12">plan &rarr;</a></td><td>2 bed + study</td><td>2,118</td><td>262</td><td>North West</td><td class="num">$4,065,625</td></tr>
+        <tr><td>Frybrook 2126 SPH02-E <a class="row-plan" href="#plan-sfh-13">plan &rarr;</a></td><td>2 bed + study</td><td>2,126</td><td>352</td><td>North East</td><td class="num">$4,086,250</td></tr>
+        <tr><td>Frybrook 2630 SPH02-W <a class="row-plan" href="#plan-sfh-15">plan &rarr;</a></td><td>2 bed + den</td><td>2,630</td><td>157</td><td>South East &amp; West</td><td class="num">$4,899,750</td></tr>
+        <tr><td>Dunvegan 2423 PH02-E <a class="row-plan" href="#plan-sfh-14">plan &rarr;</a></td><td>2 bed + 2 studies</td><td>2,423</td><td>200</td><td>South East</td><td class="num">$4,946,000</td></tr>
+        <tr><td>Warren 3196 PH01-E <a class="row-plan" href="#plan-sfh-16">plan &rarr;</a></td><td>3 bed + study</td><td>3,196</td><td>585</td><td>North West &amp; East</td><td class="num">$6,084,875</td></tr>
+        <tr><td>Frybrook 3009 PH01-W <a class="row-plan" href="#plan-sfh-11">plan &rarr;</a></td><td>2 bed + study</td><td>3,009</td><td>570</td><td>West tower</td><td class="num">$6,062,525</td></tr>
+        </tbody>
+      </table>
     </div>
-    <div class="fp-row" data-collection="crown" onclick="openModal('sfh-4')">
-      <div class="fp-row-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-4-600.avif 600w, ../neighbourhoods/images/sfh-crown-4-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-4-600.webp 600w, ../neighbourhoods/images/sfh-crown-4-1200.webp 1200w"><img src="../neighbourhoods/images/sfh-crown-4.jpg" alt="Frybrook 1301 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-row-details">
-        <div style="font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:0.5rem;">Crown Collection</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:400; color:var(--text); margin-bottom:0.3rem;">Frybrook 1301</div>
-        <div style="font-size:0.85rem; color:var(--text-mid); margin-bottom:0.3rem;">2 Bed + Study</div>
-        <div style="font-size:0.85rem; color:var(--gold); margin-bottom:1rem;">1,301 sq ft</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.2rem; color:var(--text); margin-bottom:0.5rem;">From $2,344,225</div>
-        <div style="font-size:0.72rem; color:var(--text-muted); font-style:italic;">No HST rebate applicable</div>
-      </div>
+    <p class="tbl-note">From the South Forest Hill sub-penthouse and penthouse price sheet; each includes one parking spot. Frybrook 3009 (West tower PH01) price as previously published on this page. E.&amp;O.E.</p>
+  </div>
+  <div class="tbl-block">
+    <h3 class="tbl-title">Fees &amp; extras</h3>
+    <div class="tbl-scroll">
+      <table class="dt compact">
+        <thead><tr><th>Item</th><th>Detail</th></tr></thead>
+        <tbody>
+        <tr><td>Maintenance fees</td><td class="num">$0.69 per sq ft; hydro, water, heating &amp; cooling metered separately</td></tr>
+        <tr><td>Property taxes</td><td class="num">Estimated at 1% of the purchase price</td></tr>
+        <tr><td>Parking</td><td class="num">1 spot included</td></tr>
+        <tr><td>Locker</td><td class="num">Waitlisted</td></tr>
+        </tbody>
+      </table>
     </div>
-    <div class="fp-row" data-collection="crown" onclick="openModal('sfh-5')">
-      <div class="fp-row-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-5-600.avif 600w, ../neighbourhoods/images/sfh-crown-5-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-5-600.webp 600w, ../neighbourhoods/images/sfh-crown-5-1200.webp 1200w"><img src="../neighbourhoods/images/sfh-crown-5.jpg" alt="Frybrook 1356 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-row-details">
-        <div style="font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:0.5rem;">Crown Collection</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:400; color:var(--text); margin-bottom:0.3rem;">Frybrook 1356</div>
-        <div style="font-size:0.85rem; color:var(--text-mid); margin-bottom:0.3rem;">2 Bed + Study</div>
-        <div style="font-size:0.85rem; color:var(--gold); margin-bottom:1rem;">1,356 sq ft</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.2rem; color:var(--text); margin-bottom:0.5rem;">From $2,337,400</div>
-        <div style="font-size:0.72rem; color:var(--text-muted); font-style:italic;">No HST rebate applicable</div>
-      </div>
-    </div>
-    <div class="fp-row" data-collection="crown" onclick="openModal('sfh-6')">
-      <div class="fp-row-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-11-600.avif 600w, ../neighbourhoods/images/sfh-crown-11-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-11-600.webp 600w, ../neighbourhoods/images/sfh-crown-11-1200.webp 1200w"><img src="../neighbourhoods/images/sfh-crown-11.jpg" alt="Frybrook 1374 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-row-details">
-        <div style="font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:0.5rem;">Crown Collection</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:400; color:var(--text); margin-bottom:0.3rem;">Frybrook 1374</div>
-        <div style="font-size:0.85rem; color:var(--text-mid); margin-bottom:0.3rem;">2 Bed + Den Townhome</div>
-        <div style="font-size:0.85rem; color:var(--gold); margin-bottom:1rem;">1,374 sq ft</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.2rem; color:var(--text); margin-bottom:0.5rem;">From $2,080,990</div>
-        <div style="font-size:0.72rem; color:var(--text-muted); font-style:italic;">No HST rebate applicable</div>
-      </div>
-    </div>
-    <div class="fp-row" data-collection="crown" onclick="openModal('sfh-7')">
-      <div class="fp-row-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-7-600.avif 600w, ../neighbourhoods/images/sfh-crown-7-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-7-600.webp 600w, ../neighbourhoods/images/sfh-crown-7-1200.webp 1200w"><img src="../neighbourhoods/images/sfh-crown-7.jpg" alt="Warren 1745 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-row-details">
-        <div style="font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:0.5rem;">Crown Collection</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:400; color:var(--text); margin-bottom:0.3rem;">Warren 1745</div>
-        <div style="font-size:0.85rem; color:var(--text-mid); margin-bottom:0.3rem;">3 Bed + Study</div>
-        <div style="font-size:0.85rem; color:var(--gold); margin-bottom:1rem;">1,745 sq ft</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.2rem; color:var(--text); margin-bottom:0.5rem;">From $3,153,750</div>
-        <div style="font-size:0.72rem; color:var(--text-muted); font-style:italic;">No HST rebate applicable</div>
-      </div>
-    </div>
-    <div class="fp-row" data-collection="crown" onclick="openModal('sfh-8')">
-      <div class="fp-row-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-8-600.avif 600w, ../neighbourhoods/images/sfh-crown-8-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-8-600.webp 600w, ../neighbourhoods/images/sfh-crown-8-1200.webp 1200w"><img src="../neighbourhoods/images/sfh-crown-8.jpg" alt="Frybrook 1878 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-row-details">
-        <div style="font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:0.5rem;">Crown Collection</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:400; color:var(--text); margin-bottom:0.3rem;">Frybrook 1878</div>
-        <div style="font-size:0.85rem; color:var(--text-mid); margin-bottom:0.3rem;">2 Bed + Study</div>
-        <div style="font-size:0.85rem; color:var(--gold); margin-bottom:1rem;">1,878 sq ft</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.2rem; color:var(--text); margin-bottom:0.5rem;">From $3,527,350</div>
-        <div style="font-size:0.72rem; color:var(--text-muted); font-style:italic;">No HST rebate applicable</div>
-      </div>
-    </div>
-    <div class="fp-row" data-collection="crown" onclick="openModal('sfh-9')">
-      <div class="fp-row-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-6-600.avif 600w, ../neighbourhoods/images/sfh-crown-6-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-6-600.webp 600w, ../neighbourhoods/images/sfh-crown-6-1200.webp 1200w"><img src="../neighbourhoods/images/sfh-crown-6.jpg" alt="Warren 2391 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-row-details">
-        <div style="font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:0.5rem;">Crown Collection</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:400; color:var(--text); margin-bottom:0.3rem;">Warren 2391</div>
-        <div style="font-size:0.85rem; color:var(--text-mid); margin-bottom:0.3rem;">3 Bed + Study</div>
-        <div style="font-size:0.85rem; color:var(--gold); margin-bottom:1rem;">2,391 sq ft</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.2rem; color:var(--text); margin-bottom:0.5rem;">From $4,432,990</div>
-        <div style="font-size:0.72rem; color:var(--text-muted); font-style:italic;">No HST rebate applicable</div>
-      </div>
-    </div>
-    <div class="fp-row" data-collection="crown" onclick="openModal('sfh-10')">
-      <div class="fp-row-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-9-600.avif 600w, ../neighbourhoods/images/sfh-crown-9-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-9-600.webp 600w, ../neighbourhoods/images/sfh-crown-9-1200.webp 1200w"><img src="../neighbourhoods/images/sfh-crown-9.jpg" alt="Dunvegan 2423 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-row-details">
-        <div style="font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:0.5rem;">Crown Collection</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:400; color:var(--text); margin-bottom:0.3rem;">Dunvegan 2423</div>
-        <div style="font-size:0.85rem; color:var(--text-mid); margin-bottom:0.3rem;">2 Bed + Study</div>
-        <div style="font-size:0.85rem; color:var(--gold); margin-bottom:1rem;">2,423 sq ft</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.2rem; color:var(--text); margin-bottom:0.5rem;">From $4,461,400</div>
-        <div style="font-size:0.72rem; color:var(--text-muted); font-style:italic;">No HST rebate applicable</div>
-      </div>
-    </div>
-    <div class="fp-row" data-collection="crown" onclick="openModal('sfh-11')">
-      <div class="fp-row-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-3009-600.avif 600w, ../neighbourhoods/images/sfh-crown-3009-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-crown-3009-600.webp 600w, ../neighbourhoods/images/sfh-crown-3009-1200.webp 1200w"><img src="../neighbourhoods/images/sfh-crown-3009.jpg" alt="Frybrook 3009 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-row-details">
-        <div style="font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:0.5rem;">Crown Collection</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:400; color:var(--text); margin-bottom:0.3rem;">Frybrook 3009</div>
-        <div style="font-size:0.85rem; color:var(--text-mid); margin-bottom:0.3rem;">2 Bed + Study</div>
-        <div style="font-size:0.85rem; color:var(--gold); margin-bottom:1rem;">3,009 sq ft</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.2rem; color:var(--text); margin-bottom:0.5rem;">From $6,062,525</div>
-        <div style="font-size:0.72rem; color:var(--text-muted); font-style:italic;">No HST rebate applicable</div>
-      </div>
-    </div>
-    <div class="fp-row" data-collection="penthouse" onclick="openModal('sfh-12')">
-      <div class="fp-row-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-ph-2118-600.avif 600w, ../neighbourhoods/images/sfh-ph-2118-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-ph-2118-600.webp 600w, ../neighbourhoods/images/sfh-ph-2118-1200.webp 1200w"><img src="../neighbourhoods/images/sfh-ph-2118.jpg" alt="Frybrook 2118 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-row-details">
-        <div style="font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:0.5rem;">Crown Penthouse</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:400; color:var(--text); margin-bottom:0.3rem;">Frybrook 2118</div>
-        <div style="font-size:0.85rem; color:var(--text-mid); margin-bottom:0.3rem;">2 Bed + Study</div>
-        <div style="font-size:0.85rem; color:var(--gold); margin-bottom:1rem;">2,118 sq ft</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.2rem; color:var(--text); margin-bottom:0.5rem;">From $4,065,625</div>
-        <div style="font-size:0.72rem; color:var(--text-muted); font-style:italic;">No HST rebate applicable</div>
-      </div>
-    </div>
-    <div class="fp-row" data-collection="penthouse" onclick="openModal('sfh-13')">
-      <div class="fp-row-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-ph-2126-600.avif 600w, ../neighbourhoods/images/sfh-ph-2126-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-ph-2126-600.webp 600w, ../neighbourhoods/images/sfh-ph-2126-1200.webp 1200w"><img src="../neighbourhoods/images/sfh-ph-2126.jpg" alt="Frybrook 2126 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-row-details">
-        <div style="font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:0.5rem;">Crown Penthouse</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:400; color:var(--text); margin-bottom:0.3rem;">Frybrook 2126</div>
-        <div style="font-size:0.85rem; color:var(--text-mid); margin-bottom:0.3rem;">2 Bed + Study</div>
-        <div style="font-size:0.85rem; color:var(--gold); margin-bottom:1rem;">2,126 sq ft</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.2rem; color:var(--text); margin-bottom:0.5rem;">From $4,086,250</div>
-        <div style="font-size:0.72rem; color:var(--text-muted); font-style:italic;">No HST rebate applicable</div>
-      </div>
-    </div>
-    <div class="fp-row" data-collection="penthouse" onclick="openModal('sfh-14')">
-      <div class="fp-row-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-ph-2423-600.avif 600w, ../neighbourhoods/images/sfh-ph-2423-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-ph-2423-600.webp 600w, ../neighbourhoods/images/sfh-ph-2423-1200.webp 1200w"><img src="../neighbourhoods/images/sfh-ph-2423.jpg" alt="Dunvegan 2423 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-row-details">
-        <div style="font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:0.5rem;">Crown Penthouse</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:400; color:var(--text); margin-bottom:0.3rem;">Dunvegan 2423</div>
-        <div style="font-size:0.85rem; color:var(--text-mid); margin-bottom:0.3rem;">2 Bed + Study</div>
-        <div style="font-size:0.85rem; color:var(--gold); margin-bottom:1rem;">2,423 sq ft</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.2rem; color:var(--text); margin-bottom:0.5rem;">From $4,946,000</div>
-        <div style="font-size:0.72rem; color:var(--text-muted); font-style:italic;">No HST rebate applicable</div>
-      </div>
-    </div>
-    <div class="fp-row" data-collection="penthouse" onclick="openModal('sfh-15')">
-      <div class="fp-row-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-ph-2630-600.avif 600w, ../neighbourhoods/images/sfh-ph-2630-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-ph-2630-600.webp 600w, ../neighbourhoods/images/sfh-ph-2630-1200.webp 1200w"><img src="../neighbourhoods/images/sfh-ph-2630.jpg" alt="Frybrook 2630 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-row-details">
-        <div style="font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:0.5rem;">Crown Penthouse</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:400; color:var(--text); margin-bottom:0.3rem;">Frybrook 2630</div>
-        <div style="font-size:0.85rem; color:var(--text-mid); margin-bottom:0.3rem;">2 Bed + Den</div>
-        <div style="font-size:0.85rem; color:var(--gold); margin-bottom:1rem;">2,630 sq ft</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.2rem; color:var(--text); margin-bottom:0.5rem;">From $6,062,525</div>
-        <div style="font-size:0.72rem; color:var(--text-muted); font-style:italic;">No HST rebate applicable</div>
-      </div>
-    </div>
-    <div class="fp-row" data-collection="penthouse" onclick="openModal('sfh-16')">
-      <div class="fp-row-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-ph-3196-600.avif 600w, ../neighbourhoods/images/sfh-ph-3196-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/sfh-ph-3196-600.webp 600w, ../neighbourhoods/images/sfh-ph-3196-1200.webp 1200w"><img src="../neighbourhoods/images/sfh-ph-3196.jpg" alt="Warren 3196 Floor Plan" loading="lazy" decoding="async"></picture></div>
-      <div class="fp-row-details">
-        <div style="font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:0.5rem;">Crown Penthouse</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; font-weight:400; color:var(--text); margin-bottom:0.3rem;">Warren 3196</div>
-        <div style="font-size:0.85rem; color:var(--text-mid); margin-bottom:0.3rem;">3 Bed + Study</div>
-        <div style="font-size:0.85rem; color:var(--gold); margin-bottom:1rem;">3,196 sq ft</div>
-        <div style="font-family:'Cormorant Garamond',serif; font-size:1.2rem; color:var(--text); margin-bottom:0.5rem;">From $6,084,875</div>
-        <div style="font-size:0.72rem; color:var(--text-muted); font-style:italic;">No HST rebate applicable</div>
-      </div>
-    </div>
+    <p class="tbl-note">From the Crown Collection price list, December 2025.</p>
+  </div>
+</section>
 
 
-<div class="cta-strip">
-  <div class="cta-headline">Private inquiries<br><em>welcome.</em></div>
+<section class="reg" id="register">
+  <div class="reg-inner">
+    <div class="reg-copy">
+      <div class="sec-eyebrow">Register</div>
+      <h2 class="sec-title">Interested in <em>South Forest Hill?</em></h2>
+      <p>Leave your number and Nikhil will confirm which Crown Collection residences are still available and arrange a private viewing. No pressure, no spam.</p>
+    </div>
+    <form class="reg-form" id="reg-form" novalidate>
+      <label>Full name<input type="text" name="name" autocomplete="name" required></label>
+      <label>Phone<input type="tel" name="phone" autocomplete="tel" inputmode="tel" required></label>
+      <label>Email <span>(optional)</span><input type="email" name="email" autocomplete="email"></label>
+      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="reg-hp">
+      <button type="submit">Check availability</button>
+      <p class="reg-msg" id="reg-msg" role="status"></p>
+      <p class="reg-fine">No spam. Your details go only to Nikhil Oberoi, the broker behind CondosAround. <a href="../privacy.html" style="color:inherit">Privacy policy</a>.</p>
+    </form>
+    <div class="reg-done" id="reg-done" hidden>
+      <div class="reg-done-mark">&#10003;</div>
+      <h3>Got it.</h3>
+      <p>Nikhil will be in touch shortly. Sooner? Call or text <a href="tel:6479240848">647-924-0848</a>.</p>
+    </div>
+  </div>
+</section>
+<script>
+(function () {
+  var form = document.getElementById('reg-form');
+  if (!form) return;
+  var msg = document.getElementById('reg-msg');
+  var qs = new URLSearchParams(location.search);
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = form.name.value.trim(), phone = form.phone.value.trim(), email = form.email.value.trim();
+    if (name.length < 2) { msg.textContent = 'Please enter your name.'; form.name.focus(); return; }
+    if (phone.replace(/\D/g, '').length < 10) { msg.textContent = 'Please enter a 10-digit phone number.'; form.phone.focus(); return; }
+    var btn = form.querySelector('button'); btn.disabled = true; msg.textContent = 'Sending…';
+    fetch('/.netlify/functions/save-lead', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ name: name, phone: phone, email: email, building: 'South Forest Hill Residences',
+        date: new Date().toISOString(), website: form.website.value,
+        utm_source: qs.get('utm_source') || '', utm_campaign: qs.get('utm_campaign') || '' })
+    }).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      try { localStorage.setItem('ca_registered', 'true'); } catch (err) {}
+      if (window.fbq) fbq('track', 'Lead', { content_name: 'South Forest Hill Residences' });
+      form.hidden = true; document.getElementById('reg-done').hidden = false;
+      if (window.caUnlockPlans) window.caUnlockPlans();
+    }).catch(function () {
+      btn.disabled = false;
+      msg.textContent = 'That did not go through. Please try again, or text 647-924-0848.';
+    });
+  });
+})();
+</script>
+
+<section>
+  <div class="setting">
+    <div class="setting-media"><picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 1000px) 80vw, 320px" srcset="images/towns/south-forest-hill-spa-480.avif 480w, images/towns/south-forest-hill-spa-800.avif 800w">
+        <source type="image/avif" sizes="(max-width: 1000px) 80vw, 320px" srcset="images/towns/south-forest-hill-spa-480.avif 480w, images/towns/south-forest-hill-spa-800.avif 800w, images/towns/south-forest-hill-spa-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 1000px) 80vw, 320px" srcset="images/towns/south-forest-hill-spa-480.webp 480w, images/towns/south-forest-hill-spa-800.webp 800w">
+        <source type="image/webp" sizes="(max-width: 1000px) 80vw, 320px" srcset="images/towns/south-forest-hill-spa-480.webp 480w, images/towns/south-forest-hill-spa-800.webp 800w, images/towns/south-forest-hill-spa-1280.webp 1280w">
+        <img src="images/towns/south-forest-hill-spa.jpg" alt="Wellness spa at South Forest Hill Residences" loading="lazy" decoding="async">
+      </picture></div>
+    <div>
+      <div class="sec-eyebrow">Amenities</div>
+      <h2 class="sec-title">Hotel-inspired, <em>every day</em></h2>
+      <p>A double-height wellness spa with plunge pool, steam room, sauna and a private treatment room, and a fitness studio with a private training room, spin room and yoga studio.</p>
+      <p>A double-height co-working space, residents&rsquo; social lounge and private dining room, games and media lounges, a screening room, two landscaped zen gardens and a children&rsquo;s playground.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-eyebrow">Nearby</div>
+  <h2 class="sec-title">More in <em>Forest Hill</em></h2>
+  <div class="sibs">
+      <a class="sib" href="../neighbourhoods/forest-hill.html"><div class="sib-img"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 50vw, 25vw" srcset="images/towns/south-forest-hill-village-480.avif 480w, images/towns/south-forest-hill-village-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 50vw, 25vw" srcset="images/towns/south-forest-hill-village-480.avif 480w, images/towns/south-forest-hill-village-800.avif 800w, images/towns/south-forest-hill-village-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 50vw, 25vw" srcset="images/towns/south-forest-hill-village-480.webp 480w, images/towns/south-forest-hill-village-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 50vw, 25vw" srcset="images/towns/south-forest-hill-village-480.webp 480w, images/towns/south-forest-hill-village-800.webp 800w, images/towns/south-forest-hill-village-1280.webp 1280w">  <img src="images/towns/south-forest-hill-village.jpg" alt="Forest Hill" loading="lazy" decoding="async"></picture></div><div class="sib-body"><span class="sib-lbl">The neighbourhood</span><span class="sib-name">All Forest Hill plans &rarr;</span></div></a>
+  </div>
+</section>
+
+<div class="cta">
+  <div class="cta-h">Interested in South Forest Hill Residences?<br><em>Let&rsquo;s talk residences.</em></div>
   <div class="cta-actions">
-    <a href="tel:6479240848" class="btn-white">Call 647-924-0848</a>
-    <a href="sms:6479240848?body=Hi%2C%20I%27d%20like%20to%20inquire%20about%20South%20Forest%20Hill%20Residences." class="btn-outline">Send a Message</a>
+    <a href="tel:6479240848" class="btn-w">Call 647-924-0848</a>
+    <a href="sms:6479240848?body=Hi%2C%20I%27d%20like%20information%20on%20South%20Forest%20Hill%20Residences." class="btn-o">Text for details</a>
   </div>
 </div>
+
+<div class="disclaimer">
+  Source: Parallax / Westdale South Forest Hill Crown Collection price list and floor plans (December 2025), sub-penthouse and penthouse price sheet, and Crown Collection brochure. Renderings are artist&rsquo;s concept. Prices, sizes, incentives,
+  specifications and availability are subject to change without notice and may not reflect
+  the current release. Any GST/HST rebate reference depends on purchaser eligibility and on
+  legislation being enacted as anticipated. Confirm all figures with the sales office before
+  relying on them. Brokers protected. E.&amp;O.E.
+</div>
+
 <footer>
-  <div class="footer-logo">CondosAround<span style="color:var(--gold)">.</span>com</div>
+  <div class="footer-logo">Condos<em>Around</em></div>
   <div>CondosAround.com &middot; &copy; 2025</div>
 </footer>
 
-<div class="modal-overlay" id="modal" onclick="closeModalOutside(event)">
-  <div class="modal">
-    <div class="modal-header">
-      <div><div class="modal-eyebrow" id="modal-eyebrow"></div><div class="modal-title" id="modal-title"></div></div>
-      <button class="modal-close" onclick="closeModal()">&#x2715;</button>
-    </div>
-    <div class="modal-body">
-      <div class="modal-image">
-        <button class="modal-nav modal-nav-prev" onclick="modalNav(-1); event.stopPropagation();">&#8249;</button>
-        <img id="modal-img" alt="Floor Plan" />
-        <button class="modal-nav modal-nav-next" onclick="modalNav(1); event.stopPropagation();">&#8250;</button>
-      </div>
-      <div class="modal-details">
-        <div class="detail-row"><span class="detail-label">Building</span><span class="detail-val" id="m-building"></span></div>
-        <div class="detail-row"><span class="detail-label">Collection</span><span class="detail-val" id="m-collection"></span></div>
-        <div class="detail-row"><span class="detail-label">Residence</span><span class="detail-val" id="m-name"></span></div>
-        <div class="detail-row"><span class="detail-label">Type</span><span class="detail-val" id="m-type"></span></div>
-        <div class="detail-row"><span class="detail-label">Interior</span><span class="detail-val" id="m-size"></span></div>
-        <div class="detail-row"><span class="detail-label">Price</span><span class="detail-val" id="m-price"></span></div>
-        <div class="modal-cta">
-          <div class="modal-cta-text">Private viewings available by appointment. Reach out to discuss availability and pricing.</div>
-          <a href="tel:6479240848" class="btn-full">Call 647-924-0848</a>
-          <a href="sms:6479240848?body=Hi%2C%20I%27d%20like%20to%20inquire%20about%20South%20Forest%20Hill%20Residences." class="btn-full-outline">Send a Message</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<script>
-  var plans = {
-    'sfh-1': { name: 'Dunvegan 1079', type: '2 Bed + Den', size: '1,079 sq ft', collection: 'Crown Collection', price: 'From $1,799,425', img: '../neighbourhoods/images/sfh-crown-2.jpg' },
-    'sfh-2': { name: 'Dunvegan 1148', type: '2 Bed Townhome', size: '1,148 sq ft', collection: 'Crown Collection', price: 'From $1,750,990', img: '../neighbourhoods/images/sfh-crown-10.jpg' },
-    'sfh-3': { name: 'Frybrook 1216', type: '2 Bed + Study', size: '1,216 sq ft', collection: 'Crown Collection', price: 'From $2,094,240', img: '../neighbourhoods/images/sfh-crown-3.jpg' },
-    'sfh-4': { name: 'Frybrook 1301', type: '2 Bed + Study', size: '1,301 sq ft', collection: 'Crown Collection', price: 'From $2,344,225', img: '../neighbourhoods/images/sfh-crown-4.jpg' },
-    'sfh-5': { name: 'Frybrook 1356', type: '2 Bed + Study', size: '1,356 sq ft', collection: 'Crown Collection', price: 'From $2,337,400', img: '../neighbourhoods/images/sfh-crown-5.jpg' },
-    'sfh-6': { name: 'Frybrook 1374', type: '2 Bed + Den Townhome', size: '1,374 sq ft', collection: 'Crown Collection', price: 'From $2,080,990', img: '../neighbourhoods/images/sfh-crown-11.jpg' },
-    'sfh-7': { name: 'Warren 1745', type: '3 Bed + Study', size: '1,745 sq ft', collection: 'Crown Collection', price: 'From $3,153,750', img: '../neighbourhoods/images/sfh-crown-7.jpg' },
-    'sfh-8': { name: 'Frybrook 1878', type: '2 Bed + Study', size: '1,878 sq ft', collection: 'Crown Collection', price: 'From $3,527,350', img: '../neighbourhoods/images/sfh-crown-8.jpg' },
-    'sfh-9': { name: 'Warren 2391', type: '3 Bed + Study', size: '2,391 sq ft', collection: 'Crown Collection', price: 'From $4,432,990', img: '../neighbourhoods/images/sfh-crown-6.jpg' },
-    'sfh-10': { name: 'Dunvegan 2423', type: '2 Bed + Study', size: '2,423 sq ft', collection: 'Crown Collection', price: 'From $4,461,400', img: '../neighbourhoods/images/sfh-crown-9.jpg' },
-    'sfh-11': { name: 'Frybrook 3009', type: '2 Bed + Study', size: '3,009 sq ft', collection: 'Crown Collection', price: 'From $6,062,525', img: '../neighbourhoods/images/sfh-crown-3009.jpg' },
-    'sfh-12': { name: 'Frybrook 2118', type: '2 Bed + Study', size: '2,118 sq ft', collection: 'Crown Penthouse', price: 'From $4,065,625', img: '../neighbourhoods/images/sfh-ph-2118.jpg' },
-    'sfh-13': { name: 'Frybrook 2126', type: '2 Bed + Study', size: '2,126 sq ft', collection: 'Crown Penthouse', price: 'From $4,086,250', img: '../neighbourhoods/images/sfh-ph-2126.jpg' },
-    'sfh-14': { name: 'Dunvegan 2423', type: '2 Bed + Study', size: '2,423 sq ft', collection: 'Crown Penthouse', price: 'From $4,946,000', img: '../neighbourhoods/images/sfh-ph-2423.jpg' },
-    'sfh-15': { name: 'Frybrook 2630', type: '2 Bed + Den', size: '2,630 sq ft', collection: 'Crown Penthouse', price: 'From $6,062,525', img: '../neighbourhoods/images/sfh-ph-2630.jpg' },
-    'sfh-16': { name: 'Warren 3196', type: '3 Bed + Study', size: '3,196 sq ft', collection: 'Crown Penthouse', price: 'From $6,084,875', img: '../neighbourhoods/images/sfh-ph-3196.jpg' }
-  };
-  var planKeys = Object.keys(plans);
-  var currentPlanIdx = 0;
-
-  function openModal(id) {
-    var p = plans[id]; if (!p) return;
-    currentPlanIdx = planKeys.indexOf(id);
-    showPlan(p);
-    document.getElementById('modal').classList.add('active');
-    document.body.style.overflow = 'hidden';
-  }
-  function showPlan(p) {
-    document.getElementById('modal-eyebrow').textContent = 'Forest Hill \u00b7 South Forest Hill';
-    document.getElementById('modal-title').textContent = p.name;
-    var img = document.getElementById('modal-img');
-    img.src = p.img;
-    if (window.resetModalZoom) window.resetModalZoom();
-    document.getElementById('m-building').textContent = 'South Forest Hill Residences';
-    document.getElementById('m-collection').textContent = p.collection;
-    document.getElementById('m-name').textContent = p.name;
-    document.getElementById('m-type').textContent = p.type;
-    document.getElementById('m-size').textContent = p.size;
-    document.getElementById('m-price').textContent = p.price;
-  }
-  function modalNav(dir) {
-    currentPlanIdx = (currentPlanIdx + dir + planKeys.length) % planKeys.length;
-    showPlan(plans[planKeys[currentPlanIdx]]);
-  }
-  function closeModal() { document.getElementById('modal').classList.remove('active'); document.body.style.overflow = ''; if (window.resetModalZoom) window.resetModalZoom(); }
-  function closeModalOutside(e) { if (e.target === document.getElementById('modal')) closeModal(); }
-
-  // Filter
-  function filterPlans(col) {
-    var rows = document.querySelectorAll('.fp-row');
-    rows.forEach(function(r) {
-      if (col === 'all') { r.style.display = ''; }
-      else { r.style.display = r.getAttribute('data-collection') === col ? '' : 'none'; }
-    });
-    var btns = document.querySelectorAll('.filter-btn');
-    btns.forEach(function(b) { b.classList.remove('active'); });
-    event.target.classList.add('active');
-  }
-
-  // Keyboard nav
-  document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') { closeModal(); }
-    if (document.getElementById('modal').classList.contains('active')) {
-      if (e.key === 'ArrowLeft') modalNav(-1);
-      if (e.key === 'ArrowRight') modalNav(1);
-    }
-  });
-
-  // Modal image zoom + drag-to-pan
-  (function() {
-    var img = document.getElementById('modal-img');
-    var container = img.parentElement;
-    var scale = 1, panX = 0, panY = 0;
-    var isDragging = false, didDrag = false, startX = 0, startY = 0, startPanX = 0, startPanY = 0;
-
-    function updateTransform(animate) {
-      img.style.transition = animate ? 'transform 0.3s' : 'none';
-      img.style.transform = 'scale(' + scale + ') translate(' + panX + 'px, ' + panY + 'px)';
-    }
-
-    function resetZoom() {
-      scale = 1; panX = 0; panY = 0;
-      container.classList.remove('zoomed', 'dragging');
-      updateTransform(true);
-    }
-
-    img.addEventListener('mousedown', function(e) {
-      if (scale <= 1) return;
-      e.preventDefault();
-      isDragging = true; didDrag = false;
-      startX = e.clientX; startY = e.clientY;
-      startPanX = panX; startPanY = panY;
-      container.classList.add('dragging');
-    });
-
-    document.addEventListener('mousemove', function(e) {
-      if (!isDragging) return;
-      var dx = (e.clientX - startX) / scale;
-      var dy = (e.clientY - startY) / scale;
-      if (Math.abs(dx) > 3 || Math.abs(dy) > 3) didDrag = true;
-      panX = startPanX + dx;
-      panY = startPanY + dy;
-      updateTransform(false);
-    });
-
-    document.addEventListener('mouseup', function() {
-      if (!isDragging) return;
-      isDragging = false;
-      container.classList.remove('dragging');
-    });
-
-    img.addEventListener('click', function(e) {
-      e.stopPropagation();
-      if (didDrag) { didDrag = false; return; }
-      if (scale <= 1) {
-        scale = 1.8; panX = 0; panY = 0;
-        container.classList.add('zoomed');
-        updateTransform(true);
-      } else {
-        resetZoom();
-      }
-    });
-
-    window.resetModalZoom = resetZoom;
-  })();
-
-  // Gallery lightbox
-  (function() {
-    var imgs = document.querySelectorAll('#gallery-strip img');
-    var srcs = Array.from(imgs).map(function(i) { return i.src; });
-    var idx = 0;
-    function show() { document.getElementById('gallery-lb-img').src = srcs[idx]; document.getElementById('gallery-lb-counter').textContent = (idx+1) + ' / ' + srcs.length; }
-    imgs.forEach(function(img, i) {
-      img.addEventListener('click', function() { idx = i; show(); document.getElementById('gallery-lb').classList.add('open'); document.body.style.overflow = 'hidden'; });
-    });
-    window.navGalleryLb = function(dir) { idx = (idx + dir + srcs.length) % srcs.length; show(); };
-    window.closeGalleryLb = function() { document.getElementById('gallery-lb').classList.remove('open'); document.body.style.overflow = ''; };
-    document.getElementById('gallery-lb').addEventListener('click', function(e) { if (e.target === this) closeGalleryLb(); });
-    document.addEventListener('keydown', function(e) {
-      if (!document.getElementById('gallery-lb').classList.contains('open')) return;
-      if (e.key === 'Escape') closeGalleryLb();
-      if (e.key === 'ArrowLeft') navGalleryLb(-1);
-      if (e.key === 'ArrowRight') navGalleryLb(1);
-    });
-  })();
-</script>
-<script src="../js/modal-touch.js"></script>
-<script src="../js/deeplink.js"></script>
 <script src="../js/save.js"></script>
-<script src="../js/register.js"></script>
 <script src="../js/sofia.js"></script>
 <script src="../js/protect.js"></script>
-<script src="../js/modal-full-plan.js"></script>
 </body>
 </html>

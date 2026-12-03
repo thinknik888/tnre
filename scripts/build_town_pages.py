@@ -2067,6 +2067,190 @@ PROJECTS = {
         "source": "Lifetime Developments / Pinedale Properties XO2 inventory floor plans; prices as previously "
                   "published on this page.",
     },
+    "south-forest-hill": {
+        "name": "South Forest Hill Residences",
+        "builder": "Parallax &amp; Westdale Properties",
+        "hub": {"name": "Forest Hill", "href": "../neighbourhoods/forest-hill.html",
+                "extra_label": "All Forest Hill plans",
+                "extra_href": "../neighbourhoods/forest-hill.html"},
+        "status": "Now selling &middot; Crown Collection",
+        "status_kind": "live",
+        "tagline": "The Crown Collection on a quiet Forest Hill cul-de-sac, from $1,750,990.",
+        "address": "63 Montclair Avenue, Toronto &middot; Forest Hill Village",
+        "area": "Forest Hill",
+        "hero": "south-forest-hill-hero",
+        "hero_alt": "South Forest Hill Residences at dusk",
+        "meta": "South Forest Hill Residences by Parallax and Westdale Properties at 63 Montclair Avenue, Forest "
+                "Hill. 16 Crown Collection suites, townhomes and penthouses from 1,079 to 3,196 sq ft, two to three "
+                "bedrooms plus study, from $1,750,990. Price list, floor plans and deposit structure.",
+        "facts": [
+            ("From", "$1,750,990"),
+            ("Size", "1,079 &ndash; 3,196 sq ft"),
+            ("Bedrooms", "2 &ndash; 3 + study"),
+            ("Suites", "463"),
+            ("Deposit", "$10K, then 15% total"),
+            ("Occupancy", "2026"),
+        ],
+        "intro": [
+            "South Forest Hill Residences sits on a quiet, tree-lined cul-de-sac at 63 Montclair Avenue, steps "
+            "from Forest Hill Village, Cedarvale Park and Upper Canada College. The Crown Collection is its "
+            "largest suites, townhomes and penthouses.",
+        ],
+        "about_rows": [
+            ("Developers", "Parallax &amp; Westdale Properties"),
+            ("Architect", "IBI Group"),
+            ("Interiors", "Figure3 &middot; landscape by Land Art Design"),
+            ("Arrival", "Two-storey lobby, spiral staircase &amp; porte coch&egrave;re"),
+            ("Service", "24-hour concierge &middot; six high-speed elevators"),
+            ("Ceilings", "About 9&rsquo; in principal rooms"),
+            ("Transit", "Under 200 m to the St. Clair West Heath St subway entrance"),
+            ("Fees", "About $0.69 / sq ft &middot; taxes est. 1% of price"),
+            ("Parking", "1 spot included with each Crown Collection suite"),
+        ],
+        "plans": "scripts/manifests/south-forest-hill-plans.json",
+        "plans_only_priced": True,
+        "plans_gate": False,
+        "plans_ratio": "1 / 1",
+        "plans_group_by": "type",
+        "plans_type_order": ["Suite", "Townhome", "Penthouse"],
+        "plans_type_labels": {"Suite": "Crown Collection suites", "Townhome": "Crown townhomes",
+                              "Penthouse": "Crown penthouses"},
+        "plans_type_chips": {"Suite": "Crown Collection", "Townhome": "Townhomes", "Penthouse": "Penthouses"},
+        "plans_title": "16 Crown Collection <em>residences</em>",
+        "plans_intro": "Suites, two-level townhomes and penthouses, from the 1,079 sq ft two bedroom plus den to "
+                       "the 3,196 sq ft Warren penthouse.",
+        "plans_price_label": "From",
+        "plans_note": "Plans from the South Forest Hill Crown Collection floor plans; prices from the Crown "
+                      "Collection price list (December 2025) and the sub-penthouse and penthouse price sheet. "
+                      "Floor, exposure and exterior conditions apply. Layouts and dimensions are approximate and "
+                      "subject to change without notice. E.&amp;O.E.",
+        "order": ["plans", "overview", "incentives", "gallery", "pricing", "register", "setting", "nearby"],
+        "register": {
+            "title": "Interested in <em>South Forest Hill?</em>",
+            "text": "Leave your number and Nikhil will confirm which Crown Collection residences are still "
+                    "available and arrange a private viewing. No pressure, no spam.",
+            "button": "Check availability",
+            "hero_button": "See floor plans &amp; prices",
+            "hero_href": "#floor-plans",
+            "done_title": "Got it.",
+            "done_text": "Nikhil will be in touch shortly. Sooner? Call or text "
+                         "<a href=\"tel:6479240848\">647-924-0848</a>.",
+        },
+        "pricing_title": "Crown Collection <em>price list</em>",
+        "tables": [
+            {
+                "title": "Crown Collection suites &amp; townhomes",
+                "note": "Starting prices from the Crown Collection price list, December 2025. One parking spot "
+                        "included. Floor, exposure and exterior conditions apply. E.&amp;O.E.",
+                "cols": ["Model", "Type", "Sq ft", "Outdoor", "Bath", "Exposure", "From"],
+                "plan_cols": {"model": 0, "sqft": 2, "price": 6},
+                "groups": [
+                    ("Crown Collection", [
+                        ["Dunvegan 1079", "2 bed + den", "1,079", "158", "2", "South East", "$1,799,425"],
+                        ["Frybrook 1216", "2 bed + study", "1,216", "178", "2", "North West", "$2,094,240"],
+                        ["Frybrook 1301", "2 bed + study", "1,301", "199", "2", "North East", "$2,344,225"],
+                        ["Frybrook 1356", "2 bed + study", "1,356", "77", "2.5", "North West", "$2,337,400"],
+                    ]),
+                    ("Crown Grandeur &amp; Terrace", [
+                        ["Warren 1745", "3 bed + study", "1,745", "299", "2.5", "North East", "$3,153,750"],
+                        ["Frybrook 1878", "2 bed + study", "1,878", "202", "2.5", "South East", "$3,527,350"],
+                        ["Warren 2391", "3 bed + study &middot; terrace", "2,391", "1,260", "2.5", "North West", "$4,432,990"],
+                        ["Dunvegan 2423", "2 bed + study", "2,423", "200", "2.5", "South East", "$4,461,400"],
+                    ]),
+                    ("Crown Townhomes", [
+                        ["Dunvegan 1148", "2 bed &middot; two levels", "1,148", "142", "&ndash;", "North", "$1,750,990"],
+                        ["Frybrook 1374", "2 bed + den &middot; two levels", "1,374", "212", "&ndash;", "North", "$2,080,990"],
+                    ]),
+                ],
+            },
+            {
+                "title": "Sub-penthouses &amp; penthouses",
+                "note": "From the South Forest Hill sub-penthouse and penthouse price sheet; each includes one "
+                        "parking spot. Frybrook 3009 (West tower PH01) price as previously published on this page. "
+                        "E.&amp;O.E.",
+                "cols": ["Model", "Type", "Sq ft", "Outdoor", "Exposure", "Price"],
+                "plan_cols": {"model": 0, "sqft": 2, "price": 5},
+                "groups": [("", [
+                    ["Frybrook 2118 SPH01-E", "2 bed + study", "2,118", "262", "North West", "$4,065,625"],
+                    ["Frybrook 2126 SPH02-E", "2 bed + study", "2,126", "352", "North East", "$4,086,250"],
+                    ["Frybrook 2630 SPH02-W", "2 bed + den", "2,630", "157", "South East &amp; West", "$4,899,750"],
+                    ["Dunvegan 2423 PH02-E", "2 bed + 2 studies", "2,423", "200", "South East", "$4,946,000"],
+                    ["Warren 3196 PH01-E", "3 bed + study", "3,196", "585", "North West &amp; East", "$6,084,875"],
+                    ["Frybrook 3009 PH01-W", "2 bed + study", "3,009", "570", "West tower", "$6,062,525"],
+                ])],
+            },
+            {
+                "title": "Fees &amp; extras",
+                "compact": True,
+                "note": "From the Crown Collection price list, December 2025.",
+                "cols": ["Item", "Detail"],
+                "groups": [("", [
+                    ["Maintenance fees", "$0.69 per sq ft; hydro, water, heating &amp; cooling metered separately"],
+                    ["Property taxes", "Estimated at 1% of the purchase price"],
+                    ["Parking", "1 spot included"],
+                    ["Locker", "Waitlisted"],
+                ])],
+            },
+        ],
+        "incentives_title": "Deposit <em>structure</em>",
+        "incentives": [
+            "One parking spot included with every Crown Collection residence",
+            "Customize your design choices within the Crown Collection suites",
+        ],
+        "deposit": {
+            "title": "Deposit structure",
+            "rows": [
+                ("On signing", "$10,000"),
+                ("30 days", "Balance to 5%"),
+                ("April 2, 2026", "5%"),
+                ("Occupancy", "5%"),
+                ("Total", "15%"),
+            ],
+            "foot": "From the Crown Collection price list, December 2025. Deposit cheques payable to Brattys LLP "
+                    "in Trust. Ask Nikhil what applies today.",
+        },
+        "commute": [
+            ("Under 200 m", "St. Clair West subway, Heath St entrance"),
+            ("Short walk", "Forest Hill Village shops &amp; caf&eacute;s"),
+            ("Short walk", "Cedarvale Park &amp; ravine"),
+            ("Short walk", "Upper Canada College"),
+        ],
+        "setting": {
+            "image": "south-forest-hill-spa",
+            "image_alt": "Wellness spa at South Forest Hill Residences",
+            "eyebrow": "Amenities",
+            "title": "Hotel-inspired, <em>every day</em>",
+            "text": [
+                "A double-height wellness spa with plunge pool, steam room, sauna and a private treatment room, "
+                "and a fitness studio with a private training room, spin room and yoga studio.",
+                "A double-height co-working space, residents&rsquo; social lounge and private dining room, games "
+                "and media lounges, a screening room, two landscaped zen gardens and a children&rsquo;s playground.",
+            ],
+        },
+        "gallery_title": "Renderings &amp; <em>interiors</em>",
+        "gallery": [
+            ("south-forest-hill-cochere", "Porte coch&egrave;re"),
+            ("south-forest-hill-lobby", "Two-storey lobby with spiral staircase"),
+            ("south-forest-hill-living", "Crown Collection living room"),
+            ("south-forest-hill-dining", "Kitchen and dining"),
+            ("south-forest-hill-fireplace", "Living room with fireplace"),
+            ("south-forest-hill-study", "Study"),
+            ("south-forest-hill-bedroom", "Primary bedroom"),
+            ("south-forest-hill-bathroom", "Ensuite"),
+            ("south-forest-hill-spa", "Wellness spa"),
+            ("south-forest-hill-fitness", "Fitness studio"),
+            ("south-forest-hill-garden", "Podium zen garden"),
+            ("south-forest-hill-view", "View over the Forest Hill canopy"),
+        ],
+        "nearby_title": "More in <em>Forest Hill</em>",
+        "nearby": [
+            {"href": "../neighbourhoods/forest-hill.html", "image": "south-forest-hill-village",
+             "alt": "Forest Hill", "label": "The neighbourhood", "name": "All Forest Hill plans"},
+        ],
+        "cta_line": "Let&rsquo;s talk residences.",
+        "source": "Parallax / Westdale South Forest Hill Crown Collection price list and floor plans (December "
+                  "2025), sub-penthouse and penthouse price sheet, and Crown Collection brochure.",
+    },
 }
 
 # Condo towers in this neighbourhood. Their suites live on their own building page;
@@ -2096,7 +2280,7 @@ SIBLINGS = {slug: PROJECTS[slug]["name"] for slug in ORDER}
 
 # Pages built the same way that belong to another neighbourhood hub: written like the
 # rest, but kept out of the Dixie & Lakeshore cards, compare table and counts.
-EXTRA_PAGES = ["8-temple", "exhale", "50-scollard", "101-spadina", "akra", "xo2"]
+EXTRA_PAGES = ["8-temple", "exhale", "50-scollard", "101-spadina", "akra", "xo2", "south-forest-hill"]
 DEFAULT_HUB = {"name": "Dixie &amp; Lakeshore", "href": "../neighbourhoods/dixie-lakeshore.html#townhomes",
                "extra_label": "Compare townhomes", "extra_href": "../neighbourhoods/dixie-lakeshore.html#compare"}
 

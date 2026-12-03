@@ -1,0 +1,19 @@
+{
+ "source_dir": "/Users/nik/tnre/neighbourhoods/images",
+ "images": [
+  {"name": "south-forest-hill-hero", "file": "sfh-dusk-hero.jpg", "widths": [480, 800, 1280]},
+  {"name": "south-forest-hill-lobby", "file": "sfh-lobby-dusk.jpg"},
+  {"name": "south-forest-hill-cochere", "file": "sfh-cochere.jpg"},
+  {"name": "south-forest-hill-living", "file": "sfh-living-1.jpg"},
+  {"name": "south-forest-hill-dining", "file": "sfh-dining.jpg"},
+  {"name": "south-forest-hill-fireplace", "file": "sfh-fireplace.jpg"},
+  {"name": "south-forest-hill-study", "file": "sfh-study.jpg"},
+  {"name": "south-forest-hill-bedroom", "file": "sfh-bedroom.jpg"},
+  {"name": "south-forest-hill-bathroom", "file": "sfh-bathroom.jpg"},
+  {"name": "south-forest-hill-spa", "file": "sfh-spa.jpg"},
+  {"name": "south-forest-hill-fitness", "file": "sfh-fitness.jpg"},
+  {"name": "south-forest-hill-garden", "file": "sfh-garden.jpg"},
+  {"name": "south-forest-hill-view", "file": "sfh-superman.jpg"},
+  {"name": "south-forest-hill-village", "file": "sfh-village.jpg"}
+ ]
+}
