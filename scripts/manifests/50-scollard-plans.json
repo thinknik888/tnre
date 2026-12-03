@@ -1,0 +1,174 @@
+{
+ "pdf": "~/Downloads/50 Scollard Floor Plans December 1, 2025.pdf",
+ "out": "buildings/images/plans/50-scollard",
+ "crop": {
+  "top": 0.0,
+  "bottom": 0.945,
+  "left": 0.17,
+  "right": 1.0
+ },
+ "plans": [
+  {
+   "slug": "6-7jn",
+   "type": "Suite",
+   "name": "Suite 6-7 JN",
+   "sqft": 1209,
+   "beds": "1 + den / 2",
+   "level": "Floors 6&ndash;7 &middot; West",
+   "page": 1,
+   "half": "F"
+  },
+  {
+   "slug": "20-22bn",
+   "type": "Suite",
+   "name": "Suite 20-22 BN",
+   "sqft": 1293,
+   "beds": "1 + den",
+   "level": "Floors 20&ndash;22 &middot; West",
+   "page": 2,
+   "half": "F"
+  },
+  {
+   "slug": "6hn",
+   "type": "Suite",
+   "name": "Suite 6 HN",
+   "sqft": 1393,
+   "beds": "1 + den",
+   "level": "Floor 6 &middot; West",
+   "page": 3,
+   "half": "F"
+  },
+  {
+   "slug": "13-17fn",
+   "type": "Suite",
+   "name": "Suite 13-14 & 17 FN",
+   "sqft": 1306,
+   "beds": "2",
+   "level": "Floors 13&ndash;14 &amp; 17 &middot; East / West",
+   "page": 4,
+   "half": "F"
+  },
+  {
+   "slug": "5an",
+   "type": "Suite",
+   "name": "Suite 5 AN",
+   "sqft": 1793,
+   "beds": "2",
+   "level": "Floor 5 &middot; East / West",
+   "page": 5,
+   "half": "F"
+  },
+  {
+   "slug": "7hn",
+   "type": "Suite",
+   "name": "Suite 7 HN",
+   "sqft": 1393,
+   "beds": "2",
+   "level": "Floor 7 &middot; West",
+   "page": 6,
+   "half": "F"
+  },
+  {
+   "slug": "36ds",
+   "type": "Suite",
+   "name": "Suite 36 DS",
+   "sqft": 2414,
+   "beds": "2",
+   "level": "Floor 36 &middot; East / West",
+   "page": 7,
+   "half": "F"
+  },
+  {
+   "slug": "40an",
+   "type": "Suite",
+   "name": "Suite 40 AN",
+   "sqft": 1453,
+   "beds": "3",
+   "level": "Floors 40&ndash;41 duplex &middot; East / West",
+   "page": 8,
+   "half": "F"
+  },
+  {
+   "slug": "6-8in",
+   "type": "Suite",
+   "name": "Suite 6-8 IN",
+   "sqft": 1425,
+   "beds": "2 + den",
+   "level": "Floors 6&ndash;8 &middot; East / West",
+   "page": 9,
+   "half": "F"
+  },
+  {
+   "slug": "23-25an",
+   "type": "Suite",
+   "name": "Suite 23-25 AN",
+   "sqft": 2166,
+   "beds": "3",
+   "level": "Floors 23&ndash;25 &middot; East / West",
+   "page": 10,
+   "half": "F"
+  },
+  {
+   "slug": "14bf",
+   "type": "Suite",
+   "name": "Suite 14 BF",
+   "sqft": 2620,
+   "beds": "3",
+   "level": "Floor 14 &middot; East / West",
+   "page": 11,
+   "half": "F",
+   "page_crop": {
+    "top": 0.3,
+    "bottom": 0.66,
+    "left": 0.02,
+    "right": 0.98
+   }
+  },
+  {
+   "slug": "21bn-as",
+   "type": "Suite",
+   "name": "Suite 21 BN + AS",
+   "sqft": 2649,
+   "beds": "3",
+   "level": "Floors 21&ndash;22 &middot; West",
+   "page": 12,
+   "half": "F",
+   "page_crop": {
+    "top": 0.12,
+    "bottom": 0.66
+   }
+  },
+  {
+   "slug": "35n",
+   "type": "Penthouse",
+   "name": "Suite 35 N",
+   "sqft": 3451,
+   "beds": "3",
+   "level": "Floor 35 &middot; full floor &middot; 510 sq ft outdoor",
+   "page": 13,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.945,
+    "left": 0.145,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "28n",
+   "type": "Penthouse",
+   "name": "Suite 28 N",
+   "sqft": 5190,
+   "beds": "3",
+   "level": "Floor 28 &middot; full floor &middot; 510 sq ft outdoor",
+   "page": 14,
+   "half": "F",
+   "page_crop": {
+    "top": 0.3,
+    "bottom": 0.63,
+    "left": 0.02,
+    "right": 0.98
+   }
+  }
+ ]
+}

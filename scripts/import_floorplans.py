@@ -78,6 +78,10 @@ def main():
             im = cache[key]
             w, h = im.size
             x0, x1 = {"L": (0.0, 0.5), "R": (0.5, 1.0), "F": (0.0, 1.0)}[p["half"]]
+            # a page laid out differently from the rest of the book can carry its own crop
+            pc = p.get("page_crop")
+            top, bottom = (pc["top"], pc["bottom"]) if pc else (crop["top"], crop["bottom"])
+            left, right = (pc.get("left", 0.0), pc.get("right", 1.0)) if pc else (crop.get("left", 0.0), crop.get("right", 1.0))
             # optional side crop (e.g. a builder's info column beside every drawing)
             x0, x1 = left + (right - left) * x0, left + (right - left) * x1
             plan = im.crop((round(w * x0), round(h * top), round(w * x1), round(h * bottom)))

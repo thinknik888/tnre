@@ -1,0 +1,16 @@
+{
+ "source_dir": "/Users/nik/tnre/buildings",
+ "images": [
+  {"name": "50-scollard-hero", "file": "dining-room.jpg", "widths": "hero"},
+  {"name": "50-scollard-exterior", "file": "building-exterior.jpg", "crop": [0.0, 0.03, 1.0, 1.0]},
+  {"name": "50-scollard-kitchen", "file": "gourmet-kitchen.jpg", "crop": [0.0, 0.06, 1.0, 1.0]},
+  {"name": "50-scollard-terrace", "file": "indoor-outdoor.jpg"},
+  {"name": "50-scollard-lobby", "file": "lobby.jpg"},
+  {"name": "50-scollard-ensuite", "file": "master-ensuite.jpg"},
+  {"name": "50-scollard-ensuite-2", "file": "master-ensuite-2.jpg"},
+  {"name": "50-scollard-pool", "file": "pool.jpg", "crop": [0.0, 0.0, 1.0, 0.83]},
+  {"name": "50-scollard-porte-cochere", "file": "porte-cochere.jpg"},
+  {"name": "50-scollard-amenity-plan", "file": "amenities-floor-plan.jpg", "widths": [480, 800, 1200]},
+  {"name": "50-scollard-dining", "file": "dining-room.jpg"}
+ ]
+}

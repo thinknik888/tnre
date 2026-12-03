@@ -103,9 +103,14 @@ TOWNS = {   # page slug -> neighbourhood
     'south-banks': 'Dixie & Lakeshore', 'westshore-long-branch': 'Dixie & Lakeshore',
     'exhale-towns': 'Dixie & Lakeshore', 'aura-lakeview-towns': 'Dixie & Lakeshore',
     'pier-house-towns': 'Dixie & Lakeshore',
+    # condo buildings rebuilt from the builder's floor plan book (South Banks style)
+    '50-scollard': 'Yorkville',
 }
+CONDOS = {'50-scollard'}
 FIG = re.compile(r'<figure class="plan is-open" id="plan-(?P<id>[^"]+)"[^>]*?data-base="(?P<base>[^"]+)"'
                  r'[^>]*?data-name="(?P<name>[^"]*)" data-spec="(?P<spec>[^"]*)">(?P<body>.*?)</figure>', re.S)
+_rebuilt = {re.sub(r'\.html$', '', v.split('/')[-1]) for v in PAGE.values()} & set(TOWNS)
+plans = [x for x in plans if re.sub(r'\.html$', '', x['u'].split('/')[-1]) not in _rebuilt]
 for slug, hood in TOWNS.items():
     path = os.path.join(ROOT, 'buildings', slug + '.html')
     if not os.path.exists(path):
@@ -123,11 +128,11 @@ for slug, hood in TOWNS.items():
         bits = [x.strip() for x in spec.split('·')]
         plans.append({
             'b': name, 'h': hood, 'n': unesc(m.group('name')),
-            't': 'Townhome · ' + ' · '.join(bits[:2]),
+            't': ('' if slug in CONDOS else 'Townhome · ') + ' · '.join([x for x in bits if 'sq ft' not in x][:2]),
             's': int(sq.group(1).replace(',', '')), 'p': int(price.group(1).replace(',', '')),
             'c': year.group(1) if year else '',
             'img': 'buildings/' + m.group('base'), 'v': 2,
-            'hst': 2 if 'net of HST rebate' in m.group('body') else 1,
+            'hst': 2 if 'net of HST rebate' in m.group('body') else (1 if int(price.group(1).replace(',', '')) < 1800000 else 0),
             'u': 'buildings/%s.html?plan=%s' % (slug, m.group('id')),
         })
 

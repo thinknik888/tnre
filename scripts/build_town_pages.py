@@ -1159,6 +1159,191 @@ PROJECTS = {
 
     # -- Exhale Residences (the condo tower above the Townhome Collection) -- featured suites first,
     # then renderings, then every other plan; the drawings reuse the ladders already on disk.
+    "50-scollard": {
+        "name": "50 Scollard",
+        "builder": "Lanterra Developments",
+        "hub": {"name": "Yorkville", "href": "../neighbourhoods/yorkville.html",
+                "extra_label": "All Yorkville plans",
+                "extra_href": "../neighbourhoods/yorkville.html"},
+        "status": "Now selling &middot; Client promotion",
+        "status_kind": "live",
+        "tagline": "Norman Foster&rsquo;s 64-residence tower in the heart of Yorkville, from $3,341,900.",
+        "address": "50 Scollard Street, Toronto &middot; Bay &amp; Scollard, Yorkville",
+        "area": "Yorkville",
+        "hero": "50-scollard-hero",
+        "hero_alt": "Dining room at 50 Scollard, interiors by Studio Munge",
+        "meta": "50 Scollard by Lanterra Developments: a 41-storey, 64-residence tower in Yorkville designed by "
+                "Foster + Partners with interiors by Studio Munge. 14 floor plans from 1,209 to 5,190 sq ft, "
+                "one bedroom plus den to three bedrooms, from $3,341,900. Full price list and floor plans.",
+        "facts": [
+            ("From", "$3,341,900"),
+            ("Size", "1,209 &ndash; 5,190 sq ft"),
+            ("Bedrooms", "1 + den &ndash; 3"),
+            ("Residences", "64 &middot; 41 storeys"),
+            ("Deposit", "$25K, then 17.5%"),
+            ("Occupancy", "2026"),
+        ],
+        "intro": [
+            "50 Scollard is a 41-storey tower of only 64 residences at Bay and Scollard in Yorkville, "
+            "designed by Foster + Partners with interiors by Studio Munge.",
+        ],
+        "about_rows": [
+            ("Developer", "Lanterra Developments"),
+            ("Architect", "Foster + Partners (Norman Foster)"),
+            ("Interiors", "Studio Munge &middot; landscape by Stoss"),
+            ("Building", "41 storeys &middot; only 64 residences"),
+            ("Ceilings", "10&rsquo;2&rdquo; &middot; floor-to-ceiling windows"),
+            ("Arrival", "Porte-coch&egrave;re off Bay St &middot; 24-hour valet &amp; concierge"),
+            ("Some suites", "Direct elevator access"),
+            ("Parking", "1 valet spot included"),
+            ("Occupancy", "Projected Q1 2026"),
+        ],
+        "plans": "scripts/manifests/50-scollard-plans.json",
+        "plans_only_priced": True,
+        "plans_gate": False,
+        "plans_ratio": "3 / 2",
+        "plans_title": "14 residences on the <em>price list</em>",
+        "plans_intro": "Every residence on the current price list, from the 1,209 sq ft one bedroom plus den to the "
+                       "5,190 sq ft full-floor penthouse on the 28th floor.",
+        "plans_price_label": "From",
+        "plans_note": "Plans from the 50 Scollard floor plan set; prices from the starting-from price list dated "
+                      "December 1, 2025. Prices are starting points and vary by floor. Layouts and dimensions are "
+                      "approximate and subject to change without notice. E.&amp;O.E.",
+        "order": ["plans", "overview", "incentives", "gallery", "pricing", "register", "setting",
+                  "site_plan", "nearby"],
+        "register": {
+            "title": "Interested in <em>50 Scollard?</em>",
+            "text": "Leave your number and Nikhil will confirm what is still available, the floor premiums, "
+                    "and arrange a private viewing. No pressure, no spam.",
+            "button": "Check availability",
+            "hero_button": "See floor plans &amp; prices",
+            "hero_href": "#floor-plans",
+            "done_title": "Got it.",
+            "done_text": "Nikhil will be in touch shortly. Sooner? Call or text "
+                         "<a href=\"tel:6479240848\">647-924-0848</a>.",
+        },
+        "pricing_title": "Starting-from <em>price list</em>",
+        "tables": [
+            {
+                "title": "All 14 residences",
+                "note": "Starting-from prices from the 50 Scollard price list, December 1, 2025. Penthouse sizes "
+                        "exclude 510 sq ft of outdoor space. Subject to change without notice. E.&amp;O.E.",
+                "cols": ["Model", "Type", "Levels", "Sq ft", "Exposure", "From"],
+                "plan_cols": {"model": 0, "sqft": 3, "price": 5},
+                "groups": [
+                    ("One bedroom + den", [
+                        ["Suite 6-7 JN", "1 bed + den / 2 bed", "6&ndash;7", "1,209", "West", "$3,341,900"],
+                        ["Suite 20-22 BN", "1 bed + den", "20&ndash;22", "1,293", "West", "$3,675,900"],
+                        ["Suite 6 HN", "1 bed + den", "6", "1,393", "West", "$3,659,900"],
+                    ]),
+                    ("Two bedroom", [
+                        ["Suite 13-14 &amp; 17 FN", "2 bed", "13&ndash;14, 17", "1,306", "East / West", "$3,501,900"],
+                        ["Suite 7 HN", "2 bed", "7", "1,393", "West", "$3,709,900"],
+                        ["Suite 6-8 IN", "2 bed + den", "6&ndash;8", "1,425", "East / West", "$3,763,900"],
+                        ["Suite 5 AN", "2 bed", "5", "1,793", "East / West", "$4,549,900"],
+                        ["Suite 36 DS", "2 bed", "36", "2,414", "East / West", "$7,951,900"],
+                    ]),
+                    ("Three bedroom", [
+                        ["Suite 40 AN", "3 bed &middot; duplex", "40&ndash;41", "1,453", "East / West", "$4,796,900"],
+                        ["Suite 23-25 AN", "3 bed", "23&ndash;25", "2,166", "East / West", "$5,620,900"],
+                        ["Suite 14 BF", "3 bed", "14", "2,620", "East / West", "$6,995,900"],
+                        ["Suite 21 BN + AS", "3 bed", "21&ndash;22", "2,649", "West", "$7,089,900"],
+                    ]),
+                    ("Full-floor penthouses", [
+                        ["Suite 35 N", "3 bed &middot; + 510 sq ft outdoor", "35", "3,451", "East / West", "$12,295,900"],
+                        ["Suite 28 N", "3 bed &middot; + 510 sq ft outdoor", "28", "5,190", "East / West", "$18,318,900"],
+                    ]),
+                ],
+            },
+            {
+                "title": "Fees, parking &amp; occupancy",
+                "compact": True,
+                "note": "From the 50 Scollard information package, December 1, 2025.",
+                "cols": ["Item", "Detail"],
+                "groups": [("", [
+                    ["Maintenance fees", "$1.12 per sq ft per month, plus hydro, water &amp; gas"],
+                    ["Property taxes", "Approx. 0.77% of the purchase price per year"],
+                    ["Parking", "1 valet spot included"],
+                    ["Occupancy", "Projected Q1 2026"],
+                ])],
+            },
+        ],
+        "incentives_title": "Client <em>promotion</em>",
+        "incentives": [
+            "Special deposit structure: $25,000 on signing, then 17.5% in total",
+            "Right to lease during interim occupancy",
+            "$0 assignment fee",
+            "One valet parking spot included",
+        ],
+        "deposit": {
+            "title": "Special deposit structure",
+            "rows": [
+                ("On signing", "$25,000"),
+                ("30 days", "Balance to 5%"),
+                ("90 days", "5%"),
+                ("30 days before occupancy", "7.5%"),
+                ("Total", "17.5%"),
+            ],
+            "foot": "Client promotion from the 50 Scollard information package, December 1, 2025. Promotions "
+                    "may change or end without notice.",
+        },
+        "commute": [
+            ("At the door", "Yorkville Village, Hazelton Lanes &amp; the Bloor St boutiques"),
+            ("About 5 min walk", "Bay station (Line 2)"),
+            ("About 10 min walk", "Bloor&ndash;Yonge station (Lines 1 &amp; 2)"),
+            ("About 10 min walk", "Royal Ontario Museum &amp; Royal Conservatory"),
+            ("About 15 min walk", "Queen&rsquo;s Park &amp; the University of Toronto"),
+            ("About 15 min", "Union Station by subway"),
+        ],
+        "setting": {
+            "image": "50-scollard-pool",
+            "image_alt": "Indoor/outdoor pool at 50 Scollard",
+            "eyebrow": "Amenities",
+            "title": "Five-star living, <em>every day</em>",
+            "text": [
+                "A heated indoor/outdoor pool, a European-style water circuit with whirlpool, sauna and steam "
+                "room, and a fitness centre with a dedicated yoga studio.",
+                "A private dining room with a chef&rsquo;s kitchen, a tasting room for a curated wine and spirits "
+                "collection, 24-hour concierge and valet, and a private porte-coch&egrave;re off Bay Street.",
+            ],
+        },
+        "site_plan": {
+            "image": "50-scollard-amenity-plan",
+            "ratio": "1200 / 739",
+            "alt": "50 Scollard amenity floor plan",
+            "title": "The amenity <em>floor</em>",
+            "side_title": "What&rsquo;s where",
+            "rows": [
+                ("Pool", "Heated indoor/outdoor pool"),
+                ("Water circuit", "Whirlpool, sauna &amp; steam room"),
+                ("Fitness", "Fitness centre &amp; yoga studio"),
+                ("Dining", "Private dining room &amp; chef&rsquo;s kitchen"),
+                ("Wine", "Tasting room &amp; wine vault"),
+                ("Arrival", "Porte-coch&egrave;re, 24-hour valet &amp; concierge"),
+            ],
+        },
+        "gallery_title": "Renderings &amp; <em>interiors</em>",
+        "gallery": [
+            ("50-scollard-exterior", "50 Scollard from Bay Street"),
+            ("50-scollard-lobby", "Lobby"),
+            ("50-scollard-porte-cochere", "Porte-coch&egrave;re"),
+            ("50-scollard-dining", "Dining room"),
+            ("50-scollard-kitchen", "Kitchen"),
+            ("50-scollard-terrace", "Living room and terrace"),
+            ("50-scollard-ensuite", "Primary ensuite"),
+            ("50-scollard-ensuite-2", "Primary ensuite and dressing room"),
+            ("50-scollard-pool", "Indoor/outdoor pool"),
+        ],
+        "nearby_title": "More in <em>Yorkville</em>",
+        "nearby": [
+            {"href": "../neighbourhoods/yorkville.html", "image": "50-scollard-exterior",
+             "alt": "Yorkville", "label": "The neighbourhood", "name": "All Yorkville plans"},
+        ],
+        "cta_line": "Let&rsquo;s talk residences.",
+        "source": "Lanterra Developments starting-from price list, floor plan set and information package for "
+                  "50 Scollard, December 1, 2025.",
+        "plan_aliases": {"23-25an-b": "23-25an"},
+    },
     "exhale": {
         "name": "Exhale Residences",
         "builder": "Brixen Developments",
@@ -1401,7 +1586,7 @@ SIBLINGS = {slug: PROJECTS[slug]["name"] for slug in ORDER}
 
 # Pages built the same way that belong to another neighbourhood hub: written like the
 # rest, but kept out of the Dixie & Lakeshore cards, compare table and counts.
-EXTRA_PAGES = ["8-temple", "exhale"]
+EXTRA_PAGES = ["8-temple", "exhale", "50-scollard"]
 DEFAULT_HUB = {"name": "Dixie &amp; Lakeshore", "href": "../neighbourhoods/dixie-lakeshore.html#townhomes",
                "extra_label": "Compare townhomes", "extra_href": "../neighbourhoods/dixie-lakeshore.html#compare"}
 
