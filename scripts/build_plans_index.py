@@ -172,6 +172,10 @@ for x in plans:
         linked += 1
 print('deep-linked %d of %d plans' % (linked, len(plans)))
 
+# hidden for now (see HIDDEN in build_town_pages.py)
+HIDDEN = {'50-scollard', 'xo2'}
+plans = [x for x in plans if re.sub(r'\.html.*$', '', x['u'].split('/')[-1]) not in HIDDEN]
+
 plans.sort(key=lambda x: (x['h'], x['b'], x['s']))
 out = os.path.join(ROOT, 'js', 'plans-index.json')
 json.dump(plans, open(out, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

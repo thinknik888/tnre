@@ -1141,8 +1141,6 @@ PROJECTS = {
         ],
         "nearby_title": "More in <em>Liberty Village</em>",
         "nearby": [
-            {"href": "xo2.html", "image": "xo2-card", "alt": "XO2 Condos, Liberty Village",
-             "label": "Also in Liberty Village", "name": "XO2 Condos"},
             {"href": "../neighbourhoods/liberty-village.html", "image": "8-temple-archway",
              "alt": "Liberty Village", "label": "The neighbourhood", "name": "All Liberty Village plans"},
         ],
@@ -2395,6 +2393,8 @@ SIBLINGS = {slug: PROJECTS[slug]["name"] for slug in ORDER}
 
 # Pages built the same way that belong to another neighbourhood hub: written like the
 # rest, but kept out of the Dixie & Lakeshore cards, compare table and counts.
+# Built but hidden from the site for now (no listings, links or homepage cards; noindex).
+HIDDEN = {"50-scollard", "xo2"}
 EXTRA_PAGES = ["8-temple", "exhale", "50-scollard", "101-spadina", "akra", "xo2", "south-forest-hill", "aqualuna"]
 DEFAULT_HUB = {"name": "Dixie &amp; Lakeshore", "href": "../neighbourhoods/dixie-lakeshore.html#townhomes",
                "extra_label": "Compare townhomes", "extra_href": "../neighbourhoods/dixie-lakeshore.html#compare"}
@@ -4123,8 +4123,12 @@ def update_neighbourhood():
 def main():
     for slug in ORDER + EXTRA_PAGES:
         path = os.path.join(OUT_DIR, slug + ".html")
+        page = build(slug, PROJECTS[slug])
+        if slug in HIDDEN:
+            # hidden for now: the page still opens from an old link, but search engines skip it
+            page = page.replace("<head>", '<head>\n  <meta name="robots" content="noindex, nofollow" />', 1)
         with open(path, "w", encoding="utf-8") as fh:
-            fh.write(build(slug, PROJECTS[slug]))
+            fh.write(page)
         print("  wrote buildings/%s.html  (%.1f KB)" % (slug, os.path.getsize(path) / 1024))
     update_neighbourhood()
 
