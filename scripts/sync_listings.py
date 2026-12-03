@@ -335,8 +335,9 @@ def showcase(page, src):
     for t, items in sorted(groups.items(), key=lambda kv: -len(kv[1])):
         sq = sorted(int(re.search(r'data-sqft="(\d+)"', c).group(1) or 0) for _, c in items if re.search(r'data-sqft="(\d+)"', c))
         mid = sq[len(sq) // 2] if sq else 0
-        clean = [x for x in items if "/images/plans/" in x[1]]
-        rest = [x for x in items if "/images/plans/" not in x[1]]
+        big = lambda x: int((re.search(r'data-sqft="(\d+)"', x[1]) or re.search("(0)", "0")).group(1)) >= SC_MIN_SQFT
+        clean = [x for x in items if "/images/plans/" in x[1] and big(x)]
+        rest = [x for x in items if "/images/plans/" not in x[1] and big(x)]
         key = lambda x: abs(int((re.search(r'data-sqft="(\d+)"', x[1]) or re.search("()", "")).group(1) or 0) - mid)
         queues.append(sorted(clean, key=key) + sorted(rest, key=key))
     picked = []
@@ -410,6 +411,8 @@ def tidy(page):
         open(path, "w", encoding="utf-8").write(src)
 
 
+SC_MIN_SQFT = 895          # the floor plan squares only show plans this size and up
+
 # homepage order: Toronto first, then Mississauga, then Pickering
 REGION = {"Square One": 1, "Dixie & Lakeshore": 1, "Pickering GO": 2}
 
@@ -443,7 +446,7 @@ def homepage():
             ("From " + B._money(min(prices))) if prices else "Price on request"))
     queues = []
     for b, items in sorted(by.items(), key=order):
-        clean = [x for x in items if x.get("v") == 2 and x["p"]]
+        clean = [x for x in items if x.get("v") == 2 and x["p"] and x["s"] >= SC_MIN_SQFT]
         if not clean:
             continue
         sq = sorted(x["s"] for x in clean)

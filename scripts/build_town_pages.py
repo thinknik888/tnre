@@ -3606,7 +3606,7 @@ def showcase_html(p, plans, plans_dir):
     slides = []
     first = p.get("showcase_first", [])
     rank = lambda x: (first.index(x["slug"]) if x["slug"] in first else len(first), x["sqft"], x["slug"])
-    for pl in sorted(plans, key=rank):
+    for pl in sorted([x for x in plans if x["sqft"] >= 895], key=rank):   # only the bigger plans in the square
         base = "%s/%s" % (plans_dir, pl.get("file", pl["slug"]))
         widths = [w for w in (pl.get("_widths") or [480, 800, 1280]) if w <= 1280]
         beds = str(pl["beds"])
