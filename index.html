@@ -406,6 +406,32 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 <script src="js/sofia.js"></script>
 <script src="js/protect.js"></script>
 
+<div id="plan-lb" hidden>
+  <div class="lb-box">
+    <button type="button" class="lb-x" aria-label="Close">&times;</button>
+    <div class="lb-img"><img alt=""></div>
+    <div class="lb-info">
+      <div><div class="lb-b"></div><div class="lb-n"></div><div class="lb-t"></div></div>
+      <div class="lb-right"><div class="lb-p"></div><a class="lb-go" href="#">See building, prices &amp; details &rarr;</a></div>
+    </div>
+  </div>
+</div>
+<style>
+  #plan-lb { position: fixed; inset: 0; z-index: 1000; background: rgba(0,20,40,0.82); display: flex; align-items: center; justify-content: center; padding: 2vh 2vw; }
+  #plan-lb[hidden] { display: none; }
+  #plan-lb .lb-box { background: #fff; width: min(1200px, 96vw); max-height: 96vh; display: flex; flex-direction: column; position: relative; }
+  #plan-lb .lb-img { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 16px; }
+  #plan-lb .lb-img img { max-width: 100%; max-height: 78vh; object-fit: contain; }
+  #plan-lb .lb-info { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; padding: 16px 24px 20px; border-top: 0.5px solid #ece8e0; font-family: 'Outfit', sans-serif; }
+  #plan-lb .lb-b { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #b8963e; }
+  #plan-lb .lb-n { font-family: 'Cormorant Garamond', serif; font-size: 26px; color: #002244; margin: 2px 0; }
+  #plan-lb .lb-t { font-size: 13px; color: #666; }
+  #plan-lb .lb-right { text-align: right; }
+  #plan-lb .lb-p { font-size: 20px; color: #002244; margin-bottom: 6px; }
+  #plan-lb .lb-go { display: inline-block; background: #002244; color: #fff; text-decoration: none; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; padding: 10px 16px; }
+  #plan-lb .lb-x { position: absolute; top: 8px; right: 12px; border: 0; background: none; font-size: 34px; line-height: 1; color: #002244; cursor: pointer; z-index: 1; }
+  @media (max-width: 700px) { #plan-lb .lb-info { flex-direction: column; align-items: flex-start; } #plan-lb .lb-right { text-align: left; } #plan-lb .lb-img img { max-height: 62vh; } }
+</style>
 <script>
 /* Homepage floor-plan browser. Reads js/plans-index.json, which
    scripts/build_plans_index.py generates from the browser pages in pages/. */
@@ -442,7 +468,7 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         && (sel.year === 'all' || p.c === sel.year);
   }
 
-  function card(p) {
+  function card(p, i) {
     var stem = p.img.replace(/\.(jpg|jpeg|png)$/, '');
     var pic = p.v === 2
       ? '<picture><source type="image/avif" sizes="(max-width:900px) 50vw, 23vw" srcset="' + p.img + '-480.avif 480w, ' + p.img + '-800.avif 800w">'
@@ -453,7 +479,7 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         + '<source type="image/webp" sizes="(max-width:900px) 50vw, 23vw" srcset="' + stem + '-600.webp 600w, ' + stem + '-1200.webp 1200w">'
         + '<img src="' + p.img + '" alt="' + p.n + ' floor plan" loading="lazy" decoding="async"></picture>'
       : '<img src="' + p.img + '" alt="' + p.n + ' floor plan" loading="lazy" decoding="async">';
-    return '<a class="pc" href="' + p.u + '">'
+    return '<a class="pc" data-i="' + i + '" href="' + p.u + '">'
       + '<div class="pc-img">' + pic + '</div>'
       + '<div class="pc-body"><div class="pc-b">' + p.b + '</div>'
       + '<div class="pc-n">' + p.n + '</div>'
@@ -468,7 +494,7 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
     filtered = all.filter(match).sort(cmp);
     countEl.textContent = filtered.length;
     wordEl.textContent = filtered.length === 1 ? 'plan' : 'plans';
-    grid.innerHTML = filtered.slice(0, shown).map(card).join('');
+    grid.innerHTML = filtered.slice(0, shown).map(function (p, i) { return card(p, i); }).join('');
     emptyEl.hidden = filtered.length > 0;
     moreBtn.hidden = filtered.length <= shown;
     moreBtn.textContent = 'Show more (' + (filtered.length - shown) + ' left)';
@@ -487,6 +513,33 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
   }
 
   moreBtn.addEventListener('click', function () { shown += PAGE; render(); });
+
+  /* Clicking a plan opens the drawing big, right here. The building page is one tap away. */
+  var lb = document.getElementById('plan-lb');
+  function big(p) {
+    if (p.v === 2) return p.img + '-1280.webp';
+    if (p.v) return p.img.replace(/\.(jpg|jpeg|png)$/, '') + '-1200.webp';
+    return p.img;
+  }
+  function openLb(p) {
+    lb.querySelector('img').src = big(p);
+    lb.querySelector('img').alt = p.n + ' floor plan';
+    lb.querySelector('.lb-b').textContent = p.b;
+    lb.querySelector('.lb-n').textContent = p.n;
+    lb.querySelector('.lb-t').textContent = p.t + ' · ' + p.s.toLocaleString('en-CA') + ' sq ft'
+      + (p.c ? ' · ' + p.c + ' occupancy' : '');
+    lb.querySelector('.lb-p').textContent = money(p.p);
+    lb.querySelector('.lb-go').href = p.u;
+    lb.hidden = false; document.body.style.overflow = 'hidden';
+  }
+  function closeLb() { lb.hidden = true; document.body.style.overflow = ''; lb.querySelector('img').src = ''; }
+  grid.addEventListener('click', function (e) {
+    var a = e.target.closest('.pc');
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;   // new-tab clicks still go to the page
+    e.preventDefault(); openLb(filtered[+a.getAttribute('data-i')]);
+  });
+  lb.addEventListener('click', function (e) { if (e.target === lb || e.target.closest('.lb-x')) closeLb(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !lb.hidden) closeLb(); });
 
   fetch('js/plans-index.json').then(function (r) { return r.json(); }).then(function (data) {
     all = data;
