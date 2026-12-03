@@ -113,8 +113,10 @@ TOWNS = {   # page slug -> neighbourhood
     'aqualuna': 'Toronto Waterfront East',
     'the-bedford': 'Yorkville',
     'q-tower': 'CN Tower',
+    # hand-built page whose plan cards use the same <figure class="plan is-open"> markup
+    'alba': 'Square One',
 }
-CONDOS = {'50-scollard', '101-spadina', 'akra', 'xo2', 'south-forest-hill', 'aqualuna', 'the-bedford', 'q-tower'}
+CONDOS = {'50-scollard', '101-spadina', 'akra', 'xo2', 'south-forest-hill', 'aqualuna', 'the-bedford', 'q-tower', 'alba'}
 FIG = re.compile(r'<figure class="plan is-open" id="plan-(?P<id>[^"]+)"[^>]*?data-base="(?P<base>[^"]+)"'
                  r'[^>]*?data-name="(?P<name>[^"]*)" data-spec="(?P<spec>[^"]*)">(?P<body>.*?)</figure>', re.S)
 _rebuilt = {re.sub(r'\.html$', '', v.split('/')[-1]) for v in PAGE.values()} & set(TOWNS)
@@ -130,7 +132,7 @@ for slug, hood in TOWNS.items():
     for m in FIG.finditer(html):
         spec = unesc(m.group('spec'))
         sq = re.search(r'([\d,]+) sq ft', spec)
-        price = re.search(r'class="plan-net">(?:From )?\$([\d,]+)', m.group('body'))
+        price = re.search(r'class="plan-net">(?:[Ff]rom )?\$([\d,]+)', m.group('body'))
         if not sq or not price:
             continue
         bits = [x.strip() for x in spec.split('·')]
