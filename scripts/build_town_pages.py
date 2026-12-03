@@ -14,6 +14,7 @@ AVIF/WebP ladder into buildings/images/towns/.
 """
 
 import html
+import re
 import json
 import os
 from urllib.parse import quote
@@ -2906,7 +2907,14 @@ def table_html(t):
     for gname, grows in t["groups"]:
         if gname:
             rows.append('        <tr class="grp"><td colspan="%d">%s</td></tr>' % (ncol, gname))
+        pc = _plan_cols(t)
         for r in grows:
+            if pc and pc.get("sqft") is not None and len(r) > max(pc["model"], pc["sqft"]):
+                r = list(r)
+                head, sep, tail = r[pc["model"]].partition(" <a")
+                sq = re.sub(r"[^\d]", "", html.unescape(str(r[pc["sqft"]])).split("sq")[0])
+                if sq:
+                    r[pc["model"]] = size_name(head, sq) + sep + tail
             cells = "".join("<td%s>%s</td>" % (' class="num"' if i == len(r) - 1 else "", c)
                             for i, c in enumerate(r))
             rows.append("        <tr>%s</tr>" % cells)
@@ -2991,12 +2999,26 @@ def deposit_example_html(ex):
 PLAN_TYPE_ORDER = ["Flats", "Garden Flats", "Garden Towns", "Sky Towns"]
 
 
+# A plan is shown by its size ("1,100 sq ft"), not the builder's suite code ("Suite E1100").
+# Named models (Azure, Dunvegan 1079, The Flats 472, The Aveline) keep their names.
+CODE_NAME = re.compile(r"^\s*(Yorkville \d|Sky \d|Loft \d|Suite\b|Plan\b|Home\b|PH\b|PH\.|Unit\b|TH-|Combo\b|Q\d|[TP]-\d|The \d|\d)", re.I)
+
+
+def size_name(name, sqft):
+    plain = html.unescape(re.sub(r"<[^>]+>", "", str(name))).strip()
+    if sqft and (CODE_NAME.match(plain) or re.fullmatch(r"[A-Z0-9][A-Z0-9+\-.]{0,7}", plain)):
+        return "%s sq ft" % "{:,}".format(int(str(sqft).replace(",", "")))
+    return name
+
+
 def load_plans(p):
     m = json.load(open(os.path.join(ROOT, p["plans"]), encoding="utf-8"))
     order = {t: i for i, t in enumerate(PLAN_TYPE_ORDER)}
     plans = sorted(m["plans"], key=lambda pl: (order.get(pl["type"], 99), pl["sqft"], pl["slug"]))
     for pl in plans:
         pl["_widths"] = m.get("widths")      # a manifest may point at an existing image ladder
+        pl.setdefault("model", pl["name"])     # the builder's name, still used to match price-list rows
+        pl["name"] = size_name(pl["model"], pl["sqft"])
     # image paths are written relative to buildings/
     rel = os.path.relpath(os.path.join(ROOT, m["out"]), OUT_DIR).replace(os.sep, "/")
     return plans, rel
@@ -3020,6 +3042,8 @@ def _plan_lookup(plans):
     by = {}
     for pl in plans:
         by.setdefault(("name", pl["name"].lower()), []).append(pl["slug"])
+        if pl.get("model") and pl["model"] != pl["name"]:
+            by.setdefault(("name", pl["model"].lower()), []).append(pl["slug"])
         for a in pl.get("aliases", []):
             by.setdefault(("name", a.lower()), []).append(pl["slug"])
         by.setdefault((pl["type"].lower(), pl["sqft"]), []).append(pl["slug"])
@@ -3097,7 +3121,9 @@ def link_plan_rows(tables, plans):
                     r = list(r)
                     slugs = _row_slugs(by, r, c)
                     if slugs:
-                        r[c["model"]] = '%s <a class="row-plan" href="#plan-%s">plan &rarr;</a>' % (r[c["model"]], slugs[0])
+                        pl = next(x for x in plans if x["slug"] == slugs[0])
+                        shown = pl["name"] if pl["name"] != pl.get("model", pl["name"]) else r[c["model"]]
+                        r[c["model"]] = '%s <a class="row-plan" href="#plan-%s">plan &rarr;</a>' % (shown, slugs[0])
                     new_rows.append(r)
                 groups.append((gname, new_rows))
             t["groups"] = groups

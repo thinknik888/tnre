@@ -66,7 +66,9 @@ for rel in SRC:
         b, body = unesc(m.group('b')), m.group('body')
         suite = unesc(pick(body, 'fp-suite'))
         sqft = int(m.group('s') or 0)
-        key = (b, suite, sqft)
+        img0 = re.search(r'<img src="([^"]+)"', body)
+        # plans of the same size share a name now, so the drawing tells them apart
+        key = (b, suite, sqft, img0.group(1) if img0 else '')
         if key in seen or not suite:
             continue
         seen.add(key)

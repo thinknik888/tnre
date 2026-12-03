@@ -473,6 +473,11 @@ def homepage():
 
 
 def main():
+    _main()
+    rename_all()
+
+
+def _main():
     pages = sorted(["neighbourhoods/" + f for f in os.listdir(os.path.join(ROOT, "neighbourhoods")) if f.endswith(".html")]
                    + ["pages/" + f for f in os.listdir(os.path.join(ROOT, "pages")) if f.endswith(".html")])
     for page in pages:
@@ -483,6 +488,86 @@ def main():
         if n:
             src = open(os.path.join(ROOT, page), encoding="utf-8").read()
             print("  %-42s %d cards now" % (page, src.count('<div class="fp-card"')))
+
+
+
+
+# ---------- every plan shown by its size, on the hand-built pages too ----------
+NAME_EL = re.compile(r'(<(?:div|span)[^>]*class="(?:fp-suite|fp-name|plan-label|plan-name)"[^>]*>)(.*?)(</(?:div|span)>)', re.S)
+CARD_OPEN = re.compile(r'<div class="fp-card|<figure class="plan|class="fp-row"|class="plan-card"')
+SQFT_TXT = re.compile(r'([\d]{1,2},\d{3}|\d{3,4})\s*(?:sq\.?\s*ft|SF\b|sf\b|square f|ft&sup2;|ft²)', re.I)
+OUTDOOR = re.compile(r"(balcony|terrace|patio|outdoor|yard|garden)\W{0,3}$", re.I)
+
+
+def _rename_first(text, sqft):
+    parts = re.split(r"\s*(?:&middot;|·|\\u00b7)\s*", text)
+    new = B.size_name(parts[0], sqft)
+    if new == parts[0]:
+        return text
+    sep = " &middot; " if "&middot;" in text else " · "
+    # later segments that are codes too ("Home 1202 N", "Plan 05") go; descriptions stay
+    code = lambda x: bool(re.match(r"(Suite|Plan|Home|Unit|PH\b|PH\.|TH-|Q\d)", x)) or (
+        bool(re.fullmatch(r"[A-Z0-9][A-Z0-9+\-.]{0,7}", x)) and not re.fullmatch(r"[NSEW]{1,3}", x) and re.search(r"\d", x) is not None)
+    rest = [x for x in parts[1:] if x and not code(x) and x != new]
+    return sep.join([new] + rest)
+
+
+def rename_codes(path):
+    src = open(path, encoding="utf-8").read()
+    o = src
+    starts = [m.start() for m in CARD_OPEN.finditer(src)]
+
+    def sub(m):
+        pos = m.start()
+        before = [s for s in starts if s <= pos]
+        a = before[-1] if before else max(0, pos - 1500)
+        b = min(len(src), pos + 1500)
+        nxt = [s for s in starts if s > pos]
+        if nxt:
+            b = min(b, nxt[0])
+        win = src[a:b]
+        d = re.search(r'data-sqft="(\d+)"', win)
+        sq = d.group(1) if d else None
+        if not sq:
+            f = re.search(r'class="fp-sqft">\s*([\d,]+)', src[pos:b])
+            sq = f.group(1).replace(",", "") if f else None
+        if not sq:
+            after = re.sub(r"<[^>]+>", " ", src[m.end():b])
+            for t in SQFT_TXT.finditer(after):
+                if not OUTDOOR.search(after[max(0, t.start() - 25):t.start()]):
+                    sq = t.group(1).replace(",", "")
+                    break
+        if not sq:
+            return m.group(0)
+        return m.group(1) + _rename_first(m.group(2), sq) + m.group(3)
+
+    src = NAME_EL.sub(sub, src)
+    # figure data-name next to a size in data-spec (hand-built pages in the generated style)
+    src = re.sub(r'data-name="([^"]*)"( data-spec="[^"]*?([\d,]{3,6}) sq ft)',
+                 lambda m: 'data-name="%s"%s' % (B.size_name(m.group(1), m.group(3)), m.group(2)), src)
+    # pop-up data: suite: 'Suite 2305', ... size: '1,234 sq ft'
+    def js_line(m):
+        line = m.group(0)
+        sz = re.search(r"size:\s*'([\d,]+)\s*sq", line)
+        if not sz:
+            return line
+        return re.sub(r"(suite:\s*')([^']*)(')", lambda k: k.group(1) + _rename_first(k.group(2), sz.group(1)) + k.group(3), line, count=1)
+    src = re.sub(r"^.*suite:\s*'[^']*'.*$", js_line, src, flags=re.M)
+    if src != o:
+        open(path, "w", encoding="utf-8").write(src)
+        return True
+    return False
+
+
+def rename_all():
+    gen = set(B.ORDER + B.EXTRA_PAGES)
+    files = (["buildings/%s" % f for f in os.listdir(os.path.join(ROOT, "buildings"))
+              if f.endswith(".html") and f[:-5] not in gen]
+             + ["neighbourhoods/%s" % f for f in os.listdir(os.path.join(ROOT, "neighbourhoods")) if f.endswith(".html")]
+             + ["pages/%s" % f for f in os.listdir(os.path.join(ROOT, "pages")) if f.endswith(".html")])
+    for f in sorted(files):
+        if rename_codes(os.path.join(ROOT, f)):
+            print("  plan names by size:", f)
 
 
 if __name__ == "__main__":
