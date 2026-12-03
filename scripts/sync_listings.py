@@ -246,14 +246,34 @@ COMPACT = """
 # building page and lead image for buildings without a rebuilt page (paths from neighbourhoods/)
 OLD_PAGES = {
     "11 Yorkville": ("11-yorkville", "images/yorkville-11-view-62.jpg"),
-    "Alba Condos": ("alba", "../buildings/images/towns/alba-hero.jpg"),
     "King Toronto": ("king-toronto", "images/king-ph-2.jpg"),
-    "King Toronto Penthouse": ("king-toronto-penthouse", "images/king-ph-14.jpg"),
+    "King Toronto Penthouse": ("king-toronto-penthouse", "images/king-ph-2.jpg"),
     "The Well": ("the-well", "images/the-well-exterior-signature.jpg"),
     "Concord Canada House": ("concord-canada-house", "images/ch-photo-cn-tower-night.jpg"),
     "The Grand": ("the-grand", "images/the-grand-exterior.jpg"),
     "Universal City East": ("universal-city-east", None),
 }
+# the outside of each building, for the projects square (images/towns names)
+EXTERIOR = {
+    "8-temple": "8-temple-hero", "akra": "akra-exterior", "south-forest-hill": "south-forest-hill-hero",
+    "101-spadina": "101-spadina-tower", "q-tower": "q-tower-exterior", "the-bedford": "the-bedford-tower",
+    "aqualuna": "aqualuna-exterior", "exhale": "exhale-hero", "westshore-long-branch": "westshore-hero",
+    "alba": "alba-hero", "exhale-towns": "exhale-towns-hero", "south-banks": "south-banks-hero",
+    "aura-lakeview-towns": None, "pier-house-towns": None,
+}
+OUTSIDE = re.compile(r"(exterior|tower|street|aerial|archway|evening|portico|cochere|entry|entrance|balconies|hero)", re.I)
+OLD_PAGES_EXT = {"King Toronto Penthouse": "images/king-ph-2.jpg"}
+
+
+def exterior_pic(slug, prefix, alt):
+    """<picture> of the building's outside, or None."""
+    name = EXTERIOR.get(slug) or (B.PROJECTS.get(slug, {}).get("hero") if slug in B.PROJECTS else None)
+    if not name:
+        return None
+    return B.picture(name, alt, "(max-width: 700px) 100vw, 50vw", B.CARD_W, cls="sc-proj-img",
+                     prefix=prefix).replace("\n      ", "")
+
+
 SC_EXTRA = """<style>
   .sc { --navy: #002244; border-bottom: 1px solid var(--border, #e5e0d6); }
   .sc-photos .sc-cap b { color: #fff; }
@@ -288,10 +308,8 @@ def showcase(page, src):
         slug = TAGS.get(t) or TAGS.get(html.unescape(t)) or OLD_PAGES.get(html.unescape(t), (None,))[0]
         if not slug:
             continue
-        if slug in B.PROJECTS:
-            p = B.PROJECTS[slug]
-            img = B.picture(p["hero"], p["hero_alt"], "(max-width: 700px) 100vw, 50vw", B.CARD_W,
-                            cls="sc-proj-img", prefix="../buildings/images/towns/").replace("\n      ", "")
+        if slug in B.PROJECTS or slug in EXTERIOR:
+            img = exterior_pic(slug, "../buildings/images/towns/", html.unescape(t))
         else:
             f = OLD_PAGES[html.unescape(t)][1]
             if not f:
@@ -301,9 +319,10 @@ def showcase(page, src):
         extra = []
         if len(groups) <= 2 and slug in B.PROJECTS:
             # one or two projects: their renderings fill the square instead of a lone slide
+            first = EXTERIOR.get(slug)
             extra = [(B.picture(n, a, "(max-width: 700px) 100vw, 50vw", B.CARD_W, cls="sc-proj-img",
                                 prefix="../buildings/images/towns/").replace("\n      ", ""), a)
-                     for n, a in B.PROJECTS[slug].get("gallery", [])[:8]]
+                     for n, a in B.PROJECTS[slug].get("gallery", []) if OUTSIDE.search(n) and n != first][:6]
         projects.append('      <a class="sc-slide" href="../buildings/%s.html">%s<div class="sc-cap"><b>%s</b>'
                         '<span>%d floor plan%s</span><i>%s</i></div></a>' % (
                             slug, img, t, count, "" if count == 1 else "s",
@@ -408,10 +427,10 @@ def homepage():
     order = lambda kv: (REGION.get(kv[1][0]["h"], 0), -len(kv[1]))
     for b, items in sorted(by.items(), key=order):
         slug = re.sub(r"\.html.*$", "", items[0]["u"].split("/")[-1])
-        if slug in B.PROJECTS:
-            pr = B.PROJECTS[slug]
-            img = B.picture(pr["hero"], pr["hero_alt"], "(max-width: 700px) 100vw, 50vw", B.CARD_W,
-                            cls="sc-proj-img", prefix="buildings/images/towns/").replace("\n      ", "")
+        if slug in B.PROJECTS or slug in EXTERIOR:
+            img = exterior_pic(slug, "buildings/images/towns/", b)
+            if not img:
+                continue
         else:
             old = [v for k, v in OLD_PAGES.items() if v[0] == slug]
             if not old or not old[0][1]:
