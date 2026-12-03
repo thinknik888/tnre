@@ -1777,25 +1777,30 @@ PROJECTS = {
                 "extra_href": "../neighbourhoods/yonge-eglinton.html"},
         "status": "Now selling &middot; Closing 2026",
         "status_kind": "live",
-        "tagline": "A 22-storey wellness residence at Yonge &amp; Eglinton, from $899,900.",
+        "tagline": "A 22-storey wellness residence at Yonge &amp; Eglinton, from $618,496 net of HST rebate.",
         "address": "109 Erskine Avenue, Toronto &middot; Yonge &amp; Eglinton",
         "area": "Yonge &amp; Eglinton",
         "hero": "akra-hero",
         "hero_alt": "Kitchen and living room in an AKRA suite",
         "meta": "AKRA by Curated Properties: a 22-storey, 211-suite wellness residence at 109 Erskine Avenue, "
-                "Yonge and Eglinton, with interiors by Chapi Chapo Design. 10 floor plans from 528 to 1,722 sq ft, "
-                "one bedroom to three bedrooms and penthouses, from $899,900. Prices and floor plans.",
+                "Yonge and Eglinton, with interiors by Chapi Chapo Design. 19 floor plans from 407 to 1,203 sq ft, "
+                "junior one bedroom to three bedrooms and penthouses, from $618,496 net of the HST rebate ($674,900 "
+                "list). Fall 2026 price list, incentives and floor plans.",
         "facts": [
-            ("From", "$899,900"),
-            ("Size", "528 &ndash; 1,722 sq ft"),
-            ("Bedrooms", "1 &ndash; 3"),
+            ("From", "$618,496*"),
+            ("Size", "407 &ndash; 1,203 sq ft"),
+            ("Bedrooms", "Jr. 1 &ndash; 3"),
             ("Suites", "211 &middot; 22 storeys"),
-            ("Walk score", "98 &middot; transit 99"),
+            ("Deposit", "$10K, then 10% total"),
             ("Occupancy", "2026"),
         ],
         "intro": [
             "AKRA is a 22-storey wellness residence by Curated Properties on Erskine Avenue, steps from "
             "Yonge Street and the Eglinton Crosstown LRT, with interiors by Chapi Chapo Design.",
+        ],
+        "logos": [
+            ("akra-logo.png", "AKRA", 24),
+            ("akra-curated-logo.png", "Curated Properties", 34),
         ],
         "about_rows": [
             ("Developer", "Curated Properties"),
@@ -1812,15 +1817,16 @@ PROJECTS = {
         "plans": "scripts/manifests/akra-plans.json",
         "plans_only_priced": True,
         "plans_gate": False,
-        "plans_ratio": "3 / 2",
-        "plans_title": "10 suites on the <em>price list</em>",
-        "plans_intro": "From the 528 sq ft one-bedroom penthouse with a 415 sq ft terrace to the 1,722 sq ft "
-                       "three-bedroom lower penthouse.",
-        "plans_price_label": "From",
-        "plans_note": "Plans and prices from the AKRA marketing floor plans (corporate release). Prices are "
-                      "starting points and vary by floor. Layouts and dimensions are approximate and subject to "
-                      "change without notice. E.&amp;O.E.",
-        "order": ["plans", "overview", "gallery", "pricing", "register", "setting", "nearby"],
+        "plans_ratio": "4 / 5",
+        "plans_title": "19 suites on the <em>Fall 2026 price list</em>",
+        "plans_intro": "From the 407 sq ft junior one bedroom with a 143 sq ft terrace to the 1,203 sq ft "
+                       "three bedroom on level 15.",
+        "plans_price_label": "List price from",
+        "plans_note": "Plans from the AKRA floor plan book; prices from the Fall 2026 price list. Prices are "
+                      "starting prices from the level shown and rise with the floor. *Net price reflects the HST "
+                      "rebate and applies only if the purchaser qualifies; otherwise the list price applies. "
+                      "Layouts and dimensions are approximate and subject to change without notice. E.&amp;O.E.",
+        "order": ["plans", "overview", "incentives", "gallery", "pricing", "register", "setting", "nearby"],
         "register": {
             "title": "Interested in <em>AKRA?</em>",
             "text": "Leave your number and Nikhil will confirm which suites are still available and walk you "
@@ -1832,48 +1838,77 @@ PROJECTS = {
             "done_text": "Nikhil will be in touch shortly. Sooner? Call or text "
                          "<a href=\"tel:6479240848\">647-924-0848</a>.",
         },
-        "pricing_title": "Suite <em>prices</em>",
+        "pricing_title": "Fall 2026 <em>price list</em>",
         "tables": [
             {
-                "title": "All 10 suites",
-                "note": "Prices from the AKRA marketing floor plans. Where a plan repeats on several floors the "
-                        "lowest price is shown first. Subject to change without notice. E.&amp;O.E.",
-                "cols": ["Model", "Type", "Level", "Sq ft", "Outdoor", "From"],
-                "plan_cols": {"model": 0, "sqft": 3, "price": 5},
+                "title": "All 19 suites",
+                "note": "*Net of the HST rebate, which applies only if the purchaser qualifies; otherwise the "
+                        "list price applies. Starting prices from the level shown; higher floors cost more. AKRA "
+                        "price list, Fall 2026. Subject to change without notice. E.&amp;O.E.",
+                "cols": ["Model", "Type", "From level", "Sq ft", "Outdoor", "Exposure", "List price", "Net of HST rebate*"],
+                "plan_cols": {"model": 0, "sqft": 3, "price": 6, "net": 7},
                 "groups": [
-                    ("One bedroom", [
-                        ["Suite PH01", "1 bed &middot; penthouse", "PH", "528", "415 sq ft terrace", "$899,900"],
-                        ["Suite 310 / 611", "1 bed + den", "3&ndash;6", "619", "51 sq ft", "$974,900"],
+                    ("Junior one bedroom &amp; one bedroom", [
+                        ["The 407", "Jr. 1 bed", "3", "407", "143", "W", "$674,900", "$618,496"],
+                        ["The 452", "Jr. 1 bed", "10", "452", "61", "W", "$755,900", "$690,177"],
+                        ["The 474", "1 bed", "3", "474", "177", "W", "$784,900", "$715,841"],
+                        ["The 487", "1 bed", "10", "487", "117", "W", "$819,900", "$746,814"],
+                        ["The 512", "1 bed", "19", "512", "129", "S", "$894,900", "$813,186"],
+                        ["The 523", "1 bed", "6", "523", "97", "E", "$866,900", "$788,407"],
+                        ["The 528", "1 bed &middot; penthouse", "PH", "528", "415", "N / W", "$899,900", "$817,611"],
+                    ]),
+                    ("One bedroom + den", [
+                        ["The 557", "1 bed + den", "6", "557", "43", "E", "$909,900", "$826,460"],
+                        ["The 576", "1 bed + den", "9", "576", "46", "E", "$934,900", "$848,584"],
+                        ["The 619", "1 bed + den", "4", "619", "51", "S", "$979,900", "$888,407"],
                     ]),
                     ("Two bedroom", [
-                        ["Suite 1209", "2 bed", "12", "690", "123 sq ft", "$1,109,900"],
-                        ["Suite 904 / 1004", "2 bed", "9&ndash;10", "739", "54 sq ft", "$1,144,900"],
-                        ["Suite 1809", "2 bed", "18", "882", "239 sq ft", "$1,534,900"],
-                        ["Suite 801-1701", "2 bed", "8&ndash;17", "926", "180 sq ft", "$1,529,900"],
-                        ["Suite LPH06", "2 bed + den &middot; penthouse", "LPH", "1,097", "243 sq ft", "$1,869,900"],
+                        ["The 647", "2 bed", "8", "647", "65", "N / W", "$1,054,900", "$954,779"],
+                        ["The 690", "2 bed", "18", "690", "123", "S / W", "$1,154,900", "$1,043,274"],
+                        ["The 739", "2 bed", "9", "739", "54", "N / E", "$1,144,900", "$1,034,425"],
+                        ["The 882", "2 bed", "18", "882", "239", "W", "$1,534,900", "$1,379,558"],
+                        ["The 926", "2 bed", "8", "926", "180", "W", "$1,529,900", "$1,375,133"],
+                        ["The 1097", "2 bed + den &middot; lower penthouse", "LPH", "1,097", "243", "S / W", "$1,869,900", "$1,676,018"],
                     ]),
                     ("Three bedroom", [
-                        ["Suite 810", "3 bed", "8", "946", "187 sq ft", "$1,419,900"],
-                        ["Suite 1508", "3 bed", "15", "1,203", "252 sq ft", "$1,974,900"],
-                        ["Suite LPH02", "3 bed &middot; penthouse", "LPH", "1,722", "569 sq ft", "$2,599,900"],
+                        ["The 946", "3 bed", "8", "946", "187", "S / W", "$1,419,900", "$1,277,788"],
+                        ["The 1168", "3 bed", "4", "1,168", "106", "S / N", "$1,489,900", "$1,339,735"],
+                        ["The 1203", "3 bed", "15", "1,203", "252", "S / W", "$1,974,900", "$1,768,938"],
                     ]),
                 ],
             },
             {
-                "title": "Prices by floor",
+                "title": "Development charges &amp; fees",
                 "compact": True,
-                "note": "Plans that repeat on several floors, from the AKRA marketing floor plans. Price rises with the floor.",
-                "cols": ["Suite", "Price"],
+                "note": "From the AKRA incentives sheet, Fall 2026.",
+                "cols": ["Item", "Detail"],
                 "groups": [("", [
-                    ["801", "$1,529,900"], ["901", "$1,534,900"], ["1101", "$1,544,900"], ["1201", "$1,549,900"],
-                    ["1301", "$1,554,900"], ["1501", "$1,564,900"], ["1701", "$1,574,900"],
-                    ["310 (1 bed + den)", "$974,900"], ["611 (1 bed + den)", "$989,900"],
-                    ["904 (2 bed)", "$1,144,900"], ["1004 (2 bed)", "$1,149,900"],
+                    ["Development charges", "Capped: Jr. 1, 1 bed &amp; 1 + den $16,900 + HST; 2 bed $18,900 + HST; 3 bed $20,900 + HST"],
+                    ["Assignment", "$0 assignment fee (excluding legal fees)"],
+                    ["Interim occupancy", "Right to lease during interim occupancy"],
                 ])],
             },
         ],
-        "incentives": [],
-        "deposit": None,
+        "incentives_title": "Fall 2026 <em>incentives</em>",
+        "incentives": [
+            "Limited time: incentives worth up to $430K",
+            "Suite upgrades curated by Chapi Chapo Design included: $40K&ndash;$62K on Jr. 1 bed to 1 + den, "
+            "$63K&ndash;$100K on 2 and 3 bedrooms",
+            "Development charges capped from $16,900 + HST",
+            "$0 assignment fee (excluding legal fees)",
+            "Right to lease during interim occupancy",
+        ],
+        "deposit": {
+            "title": "Reduced deposit structure",
+            "rows": [
+                ("On signing", "$10,000"),
+                ("30 days", "Balance to 5%"),
+                ("Occupancy", "5%"),
+                ("Total", "10%"),
+            ],
+            "foot": "From the AKRA incentives sheet, Fall 2026. Subject to the vendor&rsquo;s conditions; "
+                    "incentives are applied as a credit on closing and may end without notice.",
+        },
         "commute": [
             ("Steps away", "Eglinton station (Line 1) &amp; the Eglinton Crosstown LRT"),
             ("Across the street", "Redpath Avenue Parkette"),
@@ -1911,7 +1946,8 @@ PROJECTS = {
              "alt": "Yonge and Eglinton", "label": "The neighbourhood", "name": "All Yonge &amp; Eglinton plans"},
         ],
         "cta_line": "Let&rsquo;s talk suites.",
-        "source": "Curated Properties AKRA marketing floor plans (corporate release) and the AKRA brochure.",
+        "source": "Curated Properties AKRA floor plan book, Fall 2026 price list and incentives, and the AKRA brochure.",
+        "plan_aliases": {"ak-1": "akra-528", "ak-2": "akra-619", "ak-3": "akra-690", "ak-4": "akra-739", "ak-5": "akra-882", "ak-6": "akra-926", "ak-7": "akra-946", "ak-8": "akra-1097", "ak-9": "akra-1203"},
     },
     "xo2": {
         "name": "XO2 Condos",

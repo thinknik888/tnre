@@ -18,7 +18,8 @@ for hood, blds in {
     'Liberty Village': ['XO2', '8 Temple', '8 Temple · Combo'],
     'Pickering GO': ['Universal City East', 'The Grand'],
     'Dixie & Lakeshore': ['Exhale Residences'],
-    'Yorkville': ['AKRA', '11 Yorkville', '50 Scollard', 'The Bedford'],
+    'Yonge & Eglinton': ['AKRA'],
+    'Yorkville': ['11 Yorkville', '50 Scollard', 'The Bedford'],
     'Forest Hill': ['South Forest Hill'],
     'CN Tower': ['101 Spadina', 'The Well', 'Concord Canada House', 'King Toronto',
                  'King Toronto Penthouse'],
@@ -106,7 +107,7 @@ TOWNS = {   # page slug -> neighbourhood
     # condo buildings rebuilt from the builder's floor plan book (South Banks style)
     '50-scollard': 'Yorkville',
     '101-spadina': 'CN Tower',
-    'akra': 'Yorkville',
+    'akra': 'Yonge & Eglinton',
     'xo2': 'Liberty Village',
     'south-forest-hill': 'Forest Hill',
     'aqualuna': 'Toronto Waterfront East',
