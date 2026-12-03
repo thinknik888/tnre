@@ -1,0 +1,22 @@
+{
+ "source_dir": "~/Desktop/Aqualuna",
+ "images": [
+  {"name": "aqualuna-hero", "file": "Aqualuna_Amenities_PoolN4s.jpg", "widths": [480, 800, 1280]},
+  {"name": "aqualuna-exterior", "file": "Aqualuna_EXT_Amenity_BuildingExterior2_October2025.jpg", "crop": [0.0, 0.1, 1.0, 0.9]},
+  {"name": "aqualuna-street", "file": "Aqualuna_EXT_Amenity_BuildingExterior_October2025.jpg", "crop": [0.0, 0.15, 1.0, 0.9]},
+  {"name": "aqualuna-balconies", "file": "Aqualuna_EXT_Amenity_BalconyDetail3_October2025.jpg"},
+  {"name": "aqualuna-aerial", "file": "Aqualuna_EXT_Amenity_TopDownAerial_October2025.jpg"},
+  {"name": "aqualuna-pool", "file": "Aqualuna_Amenities_PoolN4s.jpg"},
+  {"name": "aqualuna-billiards", "file": "Aqualuna_Amenities_AmenEE6s.jpg"},
+  {"name": "aqualuna-dining", "file": "Aqualuna_Amenities_AmenY3s.jpg"},
+  {"name": "aqualuna-lobby", "file": "Aqualuna_Amenities_BsmtlobbyB3s.jpg"},
+  {"name": "aqualuna-sauna", "file": "Aqualuna_Amenities_Sauna1s.jpg"},
+  {"name": "aqualuna-306-living", "file": "Aqualuna_306_06.jpg"},
+  {"name": "aqualuna-306-kitchen", "file": "Aqualuna_306_21.jpg"},
+  {"name": "aqualuna-306-bath", "file": "Aqualuna_306_27.jpg"},
+  {"name": "aqualuna-822-living", "file": "Aqualuna_822_03.jpg"},
+  {"name": "aqualuna-lph03-terrace", "file": "Aqualuna_LPH03_05.jpg"},
+  {"name": "aqualuna-lph03-ensuite", "file": "Aqualuna_LPH03_13.jpg"},
+  {"name": "aqualuna-master-plan", "file": "aqualuna master plan.jpg"}
+ ]
+}

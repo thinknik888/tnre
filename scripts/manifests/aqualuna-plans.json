@@ -1,0 +1,71 @@
+{
+ "out": "buildings/images/plans/aqualuna",
+ "crop": {
+  "top": 0.0,
+  "bottom": 1.0,
+  "left": 0.0,
+  "right": 1.0
+ },
+ "plans": [
+  {
+   "slug": "aq-306",
+   "type": "Suite",
+   "name": "Suite 306",
+   "sqft": 1741,
+   "beds": "2",
+   "baths": 2.5,
+   "level": "3rd floor &middot; East",
+   "image": "neighbourhoods/images/aqualuna_306_floorplan.jpg",
+   "crop": true,
+   "half": "F"
+  },
+  {
+   "slug": "aq-815",
+   "type": "Suite",
+   "name": "Suite 815",
+   "sqft": 2313,
+   "beds": "2",
+   "baths": 2.5,
+   "level": "8th floor &middot; North West &middot; 380 sq ft balcony",
+   "image": "neighbourhoods/images/aqualuna_815_floorplan.jpg",
+   "crop": true,
+   "half": "F"
+  },
+  {
+   "slug": "aq-822",
+   "type": "Suite",
+   "name": "Suite 822",
+   "sqft": 2404,
+   "beds": "2",
+   "baths": 2.5,
+   "level": "8th floor &middot; South West &middot; 356 sq ft balcony",
+   "image": "neighbourhoods/images/aqualuna_822_floorplan.jpg",
+   "crop": true,
+   "half": "F"
+  },
+  {
+   "slug": "aq-1107",
+   "type": "Suite",
+   "name": "Suite 1107",
+   "sqft": 2206,
+   "beds": "3",
+   "baths": 3,
+   "level": "11th floor &middot; North East &middot; 470 sq ft balcony",
+   "image": "neighbourhoods/images/aqualuna_1107_floorplan.jpg",
+   "crop": true,
+   "half": "F"
+  },
+  {
+   "slug": "aq-lph03",
+   "type": "Penthouse",
+   "name": "Suite LPH03",
+   "sqft": 2258,
+   "beds": "2",
+   "baths": 2.5,
+   "level": "Lower penthouse &middot; South East &middot; 340 sq ft balcony",
+   "image": "neighbourhoods/images/aqualuna_lph03_floorplan.jpg",
+   "crop": true,
+   "half": "F"
+  }
+ ]
+}

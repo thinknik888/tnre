@@ -2251,6 +2251,121 @@ PROJECTS = {
         "source": "Parallax / Westdale South Forest Hill Crown Collection price list and floor plans (December "
                   "2025), sub-penthouse and penthouse price sheet, and Crown Collection brochure.",
     },
+    "aqualuna": {
+        "name": "Aqualuna",
+        "builder": "Tridel",
+        "hub": {"name": "Toronto Waterfront East", "href": "../neighbourhoods/toronto-waterfront-east.html",
+                "extra_label": "All Waterfront East plans",
+                "extra_href": "../neighbourhoods/toronto-waterfront-east.html"},
+        "status": "Move in now",
+        "status_kind": "live",
+        "tagline": "Tridel&rsquo;s sculpted waterfront tower, ready to move in, from $2,495,000.",
+        "address": "Toronto Waterfront East",
+        "area": "Toronto Waterfront East",
+        "hero": "aqualuna-hero",
+        "hero_alt": "Outdoor pool and terraced balconies at Aqualuna",
+        "meta": "Aqualuna by Tridel on Toronto's eastern waterfront, ready to move in. 5 available suites from "
+                "1,741 to 2,404 sq ft, two and three bedrooms, from $2,495,000. Prices, maintenance, floor plans.",
+        "facts": [
+            ("From", "$2,495,000"),
+            ("Size", "1,741 &ndash; 2,404 sq ft"),
+            ("Bedrooms", "2 &ndash; 3"),
+            ("Bathrooms", "2.5 &ndash; 3"),
+            ("Available", "5 suites"),
+            ("Occupancy", "Move in now"),
+        ],
+        "intro": [
+            "Aqualuna is Tridel&rsquo;s waterfront tower on Toronto&rsquo;s eastern waterfront, known for its "
+            "curved, terraced balconies. It is built and ready to move in.",
+        ],
+        "about_rows": [
+            ("Developer", "Tridel"),
+            ("Design", "Architecture inspired by water &middot; terraced curved balconies"),
+            ("Suites", "Two and three bedrooms, 1,741 &ndash; 2,404 sq ft"),
+            ("Outdoor", "Balconies of 340 &ndash; 470 sq ft"),
+            ("Amenities", "Outdoor pool, sauna, billiards lounge, private dining"),
+            ("Occupancy", "Move in now"),
+        ],
+        "plans": "scripts/manifests/aqualuna-plans.json",
+        "plans_only_priced": True,
+        "plans_gate": False,
+        "plans_ratio": "1 / 1",
+        "plans_title": "5 suites <em>ready now</em>",
+        "plans_intro": "From the 1,741 sq ft two bedroom on the 3rd floor to the 2,404 sq ft two bedroom on the "
+                       "8th floor.",
+        "plans_price_label": "Price",
+        "plans_note": "Plans and prices from Tridel&rsquo;s Aqualuna suite listings (April 2026). Prices, sizes and "
+                      "availability are subject to change without notice. E.&amp;O.E.",
+        "order": ["plans", "overview", "gallery", "pricing", "register", "setting", "nearby"],
+        "register": {
+            "title": "Interested in <em>Aqualuna?</em>",
+            "text": "Leave your number and Nikhil will confirm which suites are still available and arrange a "
+                    "private viewing. No pressure, no spam.",
+            "button": "Check availability",
+            "hero_button": "See floor plans &amp; prices",
+            "hero_href": "#floor-plans",
+            "done_title": "Got it.",
+            "done_text": "Nikhil will be in touch shortly. Sooner? Call or text "
+                         "<a href=\"tel:6479240848\">647-924-0848</a>.",
+        },
+        "pricing_title": "Available <em>suites</em>",
+        "tables": [
+            {
+                "title": "All 5 suites",
+                "note": "From Tridel&rsquo;s Aqualuna suite listings, April 2026; maintenance and property tax are "
+                        "Tridel&rsquo;s monthly figures. Subject to change without notice. E.&amp;O.E.",
+                "cols": ["Model", "Type", "Floor", "View", "Sq ft", "Balcony", "Maint.", "Tax", "Price"],
+                "plan_cols": {"model": 0, "sqft": 4, "price": 8},
+                "groups": [("", [
+                    ["Suite 306", "2 bed &middot; 2.5 bath", "3rd", "East", "1,741", "&ndash;", "&ndash;", "&ndash;", "$2,495,000"],
+                    ["Suite 1107", "3 bed &middot; 3 bath", "11th", "North East", "2,206", "470", "$1,446", "$1,180", "$3,450,000"],
+                    ["Suite LPH03", "2 bed &middot; 2.5 bath", "LPH", "South East", "2,258", "340", "$1,481", "$1,247", "$4,250,000"],
+                    ["Suite 815", "2 bed &middot; 2.5 bath", "8th", "North West", "2,313", "380", "$1,516", "$1,157", "$3,599,000"],
+                    ["Suite 822", "2 bed &middot; 2.5 bath", "8th", "South West", "2,404", "356", "$1,576", "$1,295", "$4,150,000"],
+                ])],
+            },
+        ],
+        "incentives": [],
+        "deposit": None,
+        "commute": [
+            ("On the water", "Toronto&rsquo;s eastern waterfront"),
+        ],
+        "setting": {
+            "image": "aqualuna-pool",
+            "image_alt": "Outdoor pool at Aqualuna",
+            "eyebrow": "Amenities",
+            "title": "Life on the <em>waterfront</em>",
+            "text": [
+                "An outdoor pool and sun deck framed by the building&rsquo;s terraced balconies, a sauna, a "
+                "billiards lounge and a private dining room.",
+            ],
+        },
+        "gallery_title": "Renderings &amp; <em>suites</em>",
+        "gallery": [
+            ("aqualuna-exterior", "Aqualuna exterior"),
+            ("aqualuna-street", "At street level"),
+            ("aqualuna-balconies", "Terraced balconies"),
+            ("aqualuna-aerial", "From above"),
+            ("aqualuna-306-living", "Suite 306 living room"),
+            ("aqualuna-306-kitchen", "Suite 306 kitchen"),
+            ("aqualuna-306-bath", "Suite 306 ensuite"),
+            ("aqualuna-822-living", "Suite 822 living room"),
+            ("aqualuna-lph03-terrace", "Suite LPH03 balcony"),
+            ("aqualuna-lph03-ensuite", "Suite LPH03 ensuite"),
+            ("aqualuna-billiards", "Billiards lounge"),
+            ("aqualuna-dining", "Private dining"),
+            ("aqualuna-lobby", "Lounge"),
+            ("aqualuna-sauna", "Sauna"),
+            ("aqualuna-master-plan", "Master plan"),
+        ],
+        "nearby_title": "More on the <em>waterfront</em>",
+        "nearby": [
+            {"href": "../neighbourhoods/toronto-waterfront-east.html", "image": "aqualuna-aerial",
+             "alt": "Toronto Waterfront East", "label": "The neighbourhood", "name": "All Waterfront East plans"},
+        ],
+        "cta_line": "Let&rsquo;s talk suites.",
+        "source": "Tridel Aqualuna suite listings (April 2026), floor plans and renderings.",
+    },
 }
 
 # Condo towers in this neighbourhood. Their suites live on their own building page;
@@ -2280,7 +2395,7 @@ SIBLINGS = {slug: PROJECTS[slug]["name"] for slug in ORDER}
 
 # Pages built the same way that belong to another neighbourhood hub: written like the
 # rest, but kept out of the Dixie & Lakeshore cards, compare table and counts.
-EXTRA_PAGES = ["8-temple", "exhale", "50-scollard", "101-spadina", "akra", "xo2", "south-forest-hill"]
+EXTRA_PAGES = ["8-temple", "exhale", "50-scollard", "101-spadina", "akra", "xo2", "south-forest-hill", "aqualuna"]
 DEFAULT_HUB = {"name": "Dixie &amp; Lakeshore", "href": "../neighbourhoods/dixie-lakeshore.html#townhomes",
                "extra_label": "Compare townhomes", "extra_href": "../neighbourhoods/dixie-lakeshore.html#compare"}
 
