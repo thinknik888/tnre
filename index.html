@@ -117,6 +117,28 @@
              text-transform: uppercase; padding: 7px 13px; cursor: pointer; color: var(--muted); transition: all 0.15s; }
     .chip:hover { border-color: #002244; color: #002244; }
     .chip.on { background: #002244; border-color: #002244; color: #fff; }
+    /* dropdown filters: tick as many as you like in each */
+    .dd-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .dd { position: relative; }
+    .dd-btn { border: 1px solid #d8d4cc; background: #fff; font: inherit; font-size: 12px; letter-spacing: 0.04em;
+              padding: 10px 14px; cursor: pointer; color: #002244; display: flex; gap: 8px; align-items: center; min-width: 150px;
+              justify-content: space-between; }
+    .dd-btn:hover, .dd.open .dd-btn { border-color: #002244; }
+    .dd-btn small { font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+    .dd-btn b { font-weight: 600; }
+    .dd.on .dd-btn { background: #002244; color: #fff; border-color: #002244; }
+    .dd.on .dd-btn small { color: rgba(255,255,255,0.7); }
+    .dd-btn::after { content: "\25BE"; font-size: 11px; }
+    .dd-panel { position: absolute; top: calc(100% + 4px); left: 0; z-index: 30; background: #fff; border: 1px solid #d8d4cc;
+                box-shadow: 0 12px 30px rgba(0,34,68,0.14); padding: 8px 0; min-width: 230px; display: none; }
+    .dd.open .dd-panel { display: block; }
+    .dd-opt { display: flex; align-items: center; gap: 10px; padding: 8px 16px; font-size: 13px; color: #002244; cursor: pointer; }
+    .dd-opt:hover { background: #f5f2ec; }
+    .dd-opt input { width: 16px; height: 16px; accent-color: #002244; margin: 0; }
+    .dd-opt span.n { margin-left: auto; font-size: 11px; color: var(--muted); }
+    .dd-clear { border: 0; background: none; font: inherit; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;
+                color: var(--gold); cursor: pointer; text-decoration: underline; padding: 10px 4px; }
+    @media (max-width: 700px) { .dd { flex: 1 1 calc(50% - 10px); } .dd-btn { width: 100%; min-width: 0; } .dd-panel { min-width: 100%; } }
     .plan-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 24px; }
     .pc { background: #fff; border: 0.5px solid #d8d4cc; text-decoration: none; display: flex; flex-direction: column;
            transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s; }
@@ -183,16 +205,136 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
     <div class="mini-meta">244 plans &middot; 17 buildings &middot; 7 neighbourhoods</div>
   </header>
 
+<!-- home-showcase:start -->
+<section class="sc" aria-label="Projects and floor plans">
+  <div class="sc-grid">
+    <div class="sc-box sc-photos">
+      <div class="sc-tag">Projects &middot; tap to view</div><div class="sc-count">1 / 18</div>
+      <div class="sc-track">
+      <a class="sc-slide" href="buildings/exhale.html"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/exhale-hero-480.avif 480w, buildings/images/towns/exhale-hero-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/exhale-hero-480.avif 480w, buildings/images/towns/exhale-hero-800.avif 800w, buildings/images/towns/exhale-hero-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/exhale-hero-480.webp 480w, buildings/images/towns/exhale-hero-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/exhale-hero-480.webp 480w, buildings/images/towns/exhale-hero-800.webp 800w, buildings/images/towns/exhale-hero-1280.webp 1280w">  <img src="buildings/images/towns/exhale-hero.jpg" alt="Exhale Residences on Lakeshore, aerial rendering of the terraces" loading="lazy" decoding="async" class="sc-proj-img"></picture><div class="sc-cap"><b>Exhale Residences</b><span>Dixie &amp; Lakeshore &middot; 89 floor plans</span><i>From $409,500</i></div></a>
+      <a class="sc-slide" href="buildings/the-grand.html"><img class="sc-proj-img" src="neighbourhoods/images/the-grand-exterior.jpg" alt="The Grand" loading="lazy" decoding="async"><div class="sc-cap"><b>The Grand</b><span>Pickering GO &middot; 31 floor plans</span><i>From $593,900</i></div></a>
+      <a class="sc-slide" href="buildings/westshore-long-branch.html"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/westshore-hero-480.avif 480w, buildings/images/towns/westshore-hero-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/westshore-hero-480.avif 480w, buildings/images/towns/westshore-hero-800.avif 800w, buildings/images/towns/westshore-hero-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/westshore-hero-480.webp 480w, buildings/images/towns/westshore-hero-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/westshore-hero-480.webp 480w, buildings/images/towns/westshore-hero-800.webp 800w, buildings/images/towns/westshore-hero-1280.webp 1280w">  <img src="buildings/images/towns/westshore-hero.jpg" alt="Westshore at Long Branch, The Heights exterior rendering" loading="lazy" decoding="async" class="sc-proj-img"></picture><div class="sc-cap"><b>Westshore at Long Branch</b><span>Dixie &amp; Lakeshore &middot; 27 floor plans</span><i>From $400,042</i></div></a>
+      <a class="sc-slide" href="buildings/8-temple.html"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/8-temple-hero-480.avif 480w, buildings/images/towns/8-temple-hero-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/8-temple-hero-480.avif 480w, buildings/images/towns/8-temple-hero-800.avif 800w, buildings/images/towns/8-temple-hero-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/8-temple-hero-480.webp 480w, buildings/images/towns/8-temple-hero-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/8-temple-hero-480.webp 480w, buildings/images/towns/8-temple-hero-800.webp 800w, buildings/images/towns/8-temple-hero-1280.webp 1280w">  <img src="buildings/images/towns/8-temple-hero.jpg" alt="8 Temple by Curated Properties, exterior rendering" loading="lazy" decoding="async" class="sc-proj-img"></picture><div class="sc-cap"><b>8 Temple</b><span>Liberty Village &middot; 24 floor plans</span><i>From $589,900</i></div></a>
+      <a class="sc-slide" href="buildings/akra.html"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/akra-hero-480.avif 480w, buildings/images/towns/akra-hero-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/akra-hero-480.avif 480w, buildings/images/towns/akra-hero-800.avif 800w, buildings/images/towns/akra-hero-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/akra-hero-480.webp 480w, buildings/images/towns/akra-hero-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/akra-hero-480.webp 480w, buildings/images/towns/akra-hero-800.webp 800w, buildings/images/towns/akra-hero-1280.webp 1280w">  <img src="buildings/images/towns/akra-hero.jpg" alt="Kitchen and living room in an AKRA suite" loading="lazy" decoding="async" class="sc-proj-img"></picture><div class="sc-cap"><b>AKRA</b><span>Yonge &amp; Eglinton &middot; 19 floor plans</span><i>From $618,496</i></div></a>
+      <a class="sc-slide" href="buildings/south-forest-hill.html"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/south-forest-hill-hero-480.avif 480w, buildings/images/towns/south-forest-hill-hero-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/south-forest-hill-hero-480.avif 480w, buildings/images/towns/south-forest-hill-hero-800.avif 800w, buildings/images/towns/south-forest-hill-hero-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/south-forest-hill-hero-480.webp 480w, buildings/images/towns/south-forest-hill-hero-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/south-forest-hill-hero-480.webp 480w, buildings/images/towns/south-forest-hill-hero-800.webp 800w, buildings/images/towns/south-forest-hill-hero-1280.webp 1280w">  <img src="buildings/images/towns/south-forest-hill-hero.jpg" alt="South Forest Hill Residences at dusk" loading="lazy" decoding="async" class="sc-proj-img"></picture><div class="sc-cap"><b>South Forest Hill Residences</b><span>Forest Hill &middot; 16 floor plans</span><i>From $1,750,990</i></div></a>
+      <a class="sc-slide" href="buildings/101-spadina.html"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/101-spadina-hero-480.avif 480w, buildings/images/towns/101-spadina-hero-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/101-spadina-hero-480.avif 480w, buildings/images/towns/101-spadina-hero-800.avif 800w, buildings/images/towns/101-spadina-hero-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/101-spadina-hero-480.webp 480w, buildings/images/towns/101-spadina-hero-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/101-spadina-hero-480.webp 480w, buildings/images/towns/101-spadina-hero-800.webp 800w, buildings/images/towns/101-spadina-hero-1280.webp 1280w">  <img src="buildings/images/towns/101-spadina-hero.jpg" alt="101 Spadina rising over Spadina Avenue" loading="lazy" decoding="async" class="sc-proj-img"></picture><div class="sc-cap"><b>101 Spadina</b><span>CN Tower &middot; 15 floor plans</span><i>From $775,000</i></div></a>
+      <a class="sc-slide" href="buildings/q-tower.html"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/q-tower-hero-480.avif 480w, buildings/images/towns/q-tower-hero-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/q-tower-hero-480.avif 480w, buildings/images/towns/q-tower-hero-800.avif 800w, buildings/images/towns/q-tower-hero-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/q-tower-hero-480.webp 480w, buildings/images/towns/q-tower-hero-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/q-tower-hero-480.webp 480w, buildings/images/towns/q-tower-hero-800.webp 800w, buildings/images/towns/q-tower-hero-1280.webp 1280w">  <img src="buildings/images/towns/q-tower-hero.jpg" alt="Q Tower at dusk beside the CN Tower and the lake" loading="lazy" decoding="async" class="sc-proj-img"></picture><div class="sc-cap"><b>Q Tower</b><span>CN Tower &middot; 14 floor plans</span><i>From $571,593</i></div></a>
+      <a class="sc-slide" href="buildings/exhale-towns.html"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/exhale-towns-hero-480.avif 480w, buildings/images/towns/exhale-towns-hero-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/exhale-towns-hero-480.avif 480w, buildings/images/towns/exhale-towns-hero-800.avif 800w, buildings/images/towns/exhale-towns-hero-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/exhale-towns-hero-480.webp 480w, buildings/images/towns/exhale-towns-hero-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/exhale-towns-hero-480.webp 480w, buildings/images/towns/exhale-towns-hero-800.webp 800w, buildings/images/towns/exhale-towns-hero-1280.webp 1280w">  <img src="buildings/images/towns/exhale-towns-hero.jpg" alt="Exhale Townhome Collection exterior rendering" loading="lazy" decoding="async" class="sc-proj-img"></picture><div class="sc-cap"><b>Exhale Townhome Collection</b><span>Dixie &amp; Lakeshore &middot; 14 floor plans</span><i>From $616,612</i></div></a>
+      <a class="sc-slide" href="buildings/concord-canada-house.html"><img class="sc-proj-img" src="neighbourhoods/images/ch-sky-pool.jpg" alt="Concord Canada House" loading="lazy" decoding="async"><div class="sc-cap"><b>Concord Canada House</b><span>CN Tower &middot; 12 floor plans</span><i>From $467,000</i></div></a>
+      <a class="sc-slide" href="buildings/the-bedford.html"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/the-bedford-hero-480.avif 480w, buildings/images/towns/the-bedford-hero-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/the-bedford-hero-480.avif 480w, buildings/images/towns/the-bedford-hero-800.avif 800w, buildings/images/towns/the-bedford-hero-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/the-bedford-hero-480.webp 480w, buildings/images/towns/the-bedford-hero-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/the-bedford-hero-480.webp 480w, buildings/images/towns/the-bedford-hero-800.webp 800w, buildings/images/towns/the-bedford-hero-1280.webp 1280w">  <img src="buildings/images/towns/the-bedford-hero.jpg" alt="The Bedford entrance on Davenport Road at night" loading="lazy" decoding="async" class="sc-proj-img"></picture><div class="sc-cap"><b>The Bedford</b><span>Yorkville &middot; 12 floor plans</span><i>From $2,499,900</i></div></a>
+      <a class="sc-slide" href="buildings/king-toronto.html"><img class="sc-proj-img" src="neighbourhoods/images/king-info-1.jpg" alt="King Toronto" loading="lazy" decoding="async"><div class="sc-cap"><b>King Toronto</b><span>CN Tower &middot; 6 floor plans</span><i>From $1,243,990</i></div></a>
+      <a class="sc-slide" href="buildings/south-banks.html"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/south-banks-hero-480.avif 480w, buildings/images/towns/south-banks-hero-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/south-banks-hero-480.avif 480w, buildings/images/towns/south-banks-hero-800.avif 800w, buildings/images/towns/south-banks-hero-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/south-banks-hero-480.webp 480w, buildings/images/towns/south-banks-hero-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/south-banks-hero-480.webp 480w, buildings/images/towns/south-banks-hero-800.webp 800w, buildings/images/towns/south-banks-hero-1280.webp 1280w">  <img src="buildings/images/towns/south-banks-hero.jpg" alt="South Banks townhomes, Elevation C rendering" loading="lazy" decoding="async" class="sc-proj-img"></picture><div class="sc-cap"><b>South Banks</b><span>Dixie &amp; Lakeshore &middot; 6 floor plans</span><i>From $549,990</i></div></a>
+      <a class="sc-slide" href="buildings/aqualuna.html"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/aqualuna-hero-480.avif 480w, buildings/images/towns/aqualuna-hero-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/aqualuna-hero-480.avif 480w, buildings/images/towns/aqualuna-hero-800.avif 800w, buildings/images/towns/aqualuna-hero-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/aqualuna-hero-480.webp 480w, buildings/images/towns/aqualuna-hero-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/aqualuna-hero-480.webp 480w, buildings/images/towns/aqualuna-hero-800.webp 800w, buildings/images/towns/aqualuna-hero-1280.webp 1280w">  <img src="buildings/images/towns/aqualuna-hero.jpg" alt="Outdoor pool and terraced balconies at Aqualuna" loading="lazy" decoding="async" class="sc-proj-img"></picture><div class="sc-cap"><b>Aqualuna</b><span>Toronto Waterfront East &middot; 5 floor plans</span><i>From $2,495,000</i></div></a>
+      <a class="sc-slide" href="buildings/the-well.html"><img class="sc-proj-img" src="neighbourhoods/images/the-well-exterior-signature.jpg" alt="The Well" loading="lazy" decoding="async"><div class="sc-cap"><b>The Well</b><span>CN Tower &middot; 4 floor plans</span><i>From $1,650,000</i></div></a>
+      <a class="sc-slide" href="buildings/king-toronto-penthouse.html"><img class="sc-proj-img" src="neighbourhoods/images/king-ph-13.jpg" alt="King Toronto Penthouse" loading="lazy" decoding="async"><div class="sc-cap"><b>King Toronto Penthouse</b><span>CN Tower &middot; 2 floor plans</span><i>From $7,799,990</i></div></a>
+      <a class="sc-slide" href="buildings/8-temple.html"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/8-temple-hero-480.avif 480w, buildings/images/towns/8-temple-hero-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/8-temple-hero-480.avif 480w, buildings/images/towns/8-temple-hero-800.avif 800w, buildings/images/towns/8-temple-hero-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/8-temple-hero-480.webp 480w, buildings/images/towns/8-temple-hero-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/towns/8-temple-hero-480.webp 480w, buildings/images/towns/8-temple-hero-800.webp 800w, buildings/images/towns/8-temple-hero-1280.webp 1280w">  <img src="buildings/images/towns/8-temple-hero.jpg" alt="8 Temple by Curated Properties, exterior rendering" loading="lazy" decoding="async" class="sc-proj-img"></picture><div class="sc-cap"><b>8 Temple · Combo</b><span>Liberty Village &middot; 2 floor plans</span><i>From $2,829,800</i></div></a>
+      <a class="sc-slide" href="buildings/11-yorkville.html"><img class="sc-proj-img" src="neighbourhoods/images/view-62.png" alt="11 Yorkville" loading="lazy" decoding="async"><div class="sc-cap"><b>11 Yorkville</b><span>Yorkville &middot; 1 floor plan</span><i>From $3,640,800</i></div></a>
+      </div>
+      <button type="button" class="sc-nav sc-prev" aria-label="Previous">&lsaquo;</button><button type="button" class="sc-nav sc-next" aria-label="Next">&rsaquo;</button>
+    </div>
+    <div class="sc-box sc-plans">
+      <div class="sc-tag">Floor plans &middot; tap to enlarge</div><div class="sc-count">1 / 20</div>
+      <div class="sc-track">
+      <a class="sc-slide" href="buildings/westshore-long-branch.html?plan=sky-towns-1138" data-u="buildings/westshore-long-branch.html?plan=sky-towns-1138"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/westshore/sky-towns-1138-480.avif 480w, buildings/images/plans/westshore/sky-towns-1138-800.avif 800w, buildings/images/plans/westshore/sky-towns-1138-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/westshore/sky-towns-1138-480.webp 480w, buildings/images/plans/westshore/sky-towns-1138-800.webp 800w, buildings/images/plans/westshore/sky-towns-1138-1280.webp 1280w"><img src="buildings/images/plans/westshore/sky-towns-1138-800.webp" alt="The Sky Towns 1138 floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>The Sky Towns 1138</b><span>Westshore at Long Branch &middot; 1,138 sq ft</span><i>$647,699</i></div></a>
+      <a class="sc-slide" href="buildings/alba.html?plan=p-1d1-f" data-u="buildings/alba.html?plan=p-1d1-f"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/alba/p-1d1-f-480.avif 480w, buildings/images/plans/alba/p-1d1-f-800.avif 800w, buildings/images/plans/alba/p-1d1-f-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/alba/p-1d1-f-480.webp 480w, buildings/images/plans/alba/p-1d1-f-800.webp 800w, buildings/images/plans/alba/p-1d1-f-1280.webp 1280w"><img src="buildings/images/plans/alba/p-1d1-f-800.webp" alt="P-1D1-F floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>P-1D1-F</b><span>Alba Condos &middot; 672 sq ft</span><i>$502,990</i></div></a>
+      <a class="sc-slide" href="buildings/akra.html?plan=akra-619" data-u="buildings/akra.html?plan=akra-619"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/akra/akra-619-480.avif 480w, buildings/images/plans/akra/akra-619-800.avif 800w, buildings/images/plans/akra/akra-619-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/akra/akra-619-480.webp 480w, buildings/images/plans/akra/akra-619-800.webp 800w, buildings/images/plans/akra/akra-619-1280.webp 1280w"><img src="buildings/images/plans/akra/akra-619-800.webp" alt="The 619 floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>The 619</b><span>AKRA &middot; 619 sq ft</span><i>$888,407</i></div></a>
+      <a class="sc-slide" href="buildings/south-forest-hill.html?plan=sfh-12" data-u="buildings/south-forest-hill.html?plan=sfh-12"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/south-forest-hill/sfh-12-480.avif 480w, buildings/images/plans/south-forest-hill/sfh-12-800.avif 800w, buildings/images/plans/south-forest-hill/sfh-12-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/south-forest-hill/sfh-12-480.webp 480w, buildings/images/plans/south-forest-hill/sfh-12-800.webp 800w, buildings/images/plans/south-forest-hill/sfh-12-1280.webp 1280w"><img src="buildings/images/plans/south-forest-hill/sfh-12-800.webp" alt="Frybrook 2118 SPH01-E floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>Frybrook 2118 SPH01-E</b><span>South Forest Hill Residences &middot; 2,118 sq ft</span><i>$4,065,625</i></div></a>
+      <a class="sc-slide" href="buildings/101-spadina.html?plan=e1100" data-u="buildings/101-spadina.html?plan=e1100"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/101-spadina/e1100-480.avif 480w, buildings/images/plans/101-spadina/e1100-800.avif 800w, buildings/images/plans/101-spadina/e1100-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/101-spadina/e1100-480.webp 480w, buildings/images/plans/101-spadina/e1100-800.webp 800w, buildings/images/plans/101-spadina/e1100-1280.webp 1280w"><img src="buildings/images/plans/101-spadina/e1100-800.webp" alt="Suite E1100 floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>Suite E1100</b><span>101 Spadina &middot; 1,100 sq ft</span><i>$2,200,000</i></div></a>
+      <a class="sc-slide" href="buildings/q-tower.html?plan=q668" data-u="buildings/q-tower.html?plan=q668"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/q-tower/q668-480.avif 480w, buildings/images/plans/q-tower/q668-800.avif 800w, buildings/images/plans/q-tower/q668-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/q-tower/q668-480.webp 480w, buildings/images/plans/q-tower/q668-800.webp 800w, buildings/images/plans/q-tower/q668-1280.webp 1280w"><img src="buildings/images/plans/q-tower/q668-800.webp" alt="Q668 floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>Q668</b><span>Q Tower &middot; 668 sq ft</span><i>$753,894</i></div></a>
+      <a class="sc-slide" href="buildings/exhale-towns.html?plan=th-11" data-u="buildings/exhale-towns.html?plan=th-11"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/exhale/th-11-480.avif 480w, buildings/images/plans/exhale/th-11-800.avif 800w, buildings/images/plans/exhale/th-11-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/exhale/th-11-480.webp 480w, buildings/images/plans/exhale/th-11-800.webp 800w, buildings/images/plans/exhale/th-11-1280.webp 1280w"><img src="buildings/images/plans/exhale/th-11-800.webp" alt="TH-11 floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>TH-11</b><span>Exhale Townhome Collection &middot; 1,055 sq ft</span><i>$688,388</i></div></a>
+      <a class="sc-slide" href="buildings/the-bedford.html?plan=1903" data-u="buildings/the-bedford.html?plan=1903"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/the-bedford/1903-480.avif 480w, buildings/images/plans/the-bedford/1903-800.avif 800w, buildings/images/plans/the-bedford/1903-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/the-bedford/1903-480.webp 480w, buildings/images/plans/the-bedford/1903-800.webp 800w, buildings/images/plans/the-bedford/1903-1280.webp 1280w"><img src="buildings/images/plans/the-bedford/1903-800.webp" alt="1,903 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,903 sq ft</b><span>The Bedford &middot; 1,903 sq ft</span><i>$4,109,900</i></div></a>
+      <a class="sc-slide" href="buildings/south-banks.html?plan=drift-end" data-u="buildings/south-banks.html?plan=drift-end"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/south-banks/drift-end-480.avif 480w, buildings/images/plans/south-banks/drift-end-800.avif 800w, buildings/images/plans/south-banks/drift-end-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/south-banks/drift-end-480.webp 480w, buildings/images/plans/south-banks/drift-end-800.webp 800w, buildings/images/plans/south-banks/drift-end-1280.webp 1280w"><img src="buildings/images/plans/south-banks/drift-end-800.webp" alt="Drift End floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>Drift End</b><span>South Banks &middot; 1,252 sq ft</span><i>$699,990</i></div></a>
+      <a class="sc-slide" href="buildings/aqualuna.html?plan=aq-lph03" data-u="buildings/aqualuna.html?plan=aq-lph03"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/aqualuna/aq-lph03-480.avif 480w, buildings/images/plans/aqualuna/aq-lph03-800.avif 800w, buildings/images/plans/aqualuna/aq-lph03-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/aqualuna/aq-lph03-480.webp 480w, buildings/images/plans/aqualuna/aq-lph03-800.webp 800w, buildings/images/plans/aqualuna/aq-lph03-1280.webp 1280w"><img src="buildings/images/plans/aqualuna/aq-lph03-800.webp" alt="Suite LPH03 floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>Suite LPH03</b><span>Aqualuna &middot; 2,258 sq ft</span><i>$4,250,000</i></div></a>
+      <a class="sc-slide" href="buildings/westshore-long-branch.html?plan=sky-towns-1137" data-u="buildings/westshore-long-branch.html?plan=sky-towns-1137"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/westshore/sky-towns-1137-480.avif 480w, buildings/images/plans/westshore/sky-towns-1137-800.avif 800w, buildings/images/plans/westshore/sky-towns-1137-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/westshore/sky-towns-1137-480.webp 480w, buildings/images/plans/westshore/sky-towns-1137-800.webp 800w, buildings/images/plans/westshore/sky-towns-1137-1280.webp 1280w"><img src="buildings/images/plans/westshore/sky-towns-1137-800.webp" alt="The Sky Towns 1137 floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>The Sky Towns 1137</b><span>Westshore at Long Branch &middot; 1,137 sq ft</span><i>$727,345</i></div></a>
+      <a class="sc-slide" href="buildings/alba.html?plan=p-2n2-e" data-u="buildings/alba.html?plan=p-2n2-e"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/alba/p-2n2-e-480.avif 480w, buildings/images/plans/alba/p-2n2-e-800.avif 800w, buildings/images/plans/alba/p-2n2-e-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/alba/p-2n2-e-480.webp 480w, buildings/images/plans/alba/p-2n2-e-800.webp 800w, buildings/images/plans/alba/p-2n2-e-1280.webp 1280w"><img src="buildings/images/plans/alba/p-2n2-e-800.webp" alt="P-2N2-E floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>P-2N2-E</b><span>Alba Condos &middot; 685 sq ft</span><i>$556,990</i></div></a>
+      <a class="sc-slide" href="buildings/akra.html?plan=akra-647" data-u="buildings/akra.html?plan=akra-647"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/akra/akra-647-480.avif 480w, buildings/images/plans/akra/akra-647-800.avif 800w, buildings/images/plans/akra/akra-647-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/akra/akra-647-480.webp 480w, buildings/images/plans/akra/akra-647-800.webp 800w, buildings/images/plans/akra/akra-647-1280.webp 1280w"><img src="buildings/images/plans/akra/akra-647-800.webp" alt="The 647 floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>The 647</b><span>AKRA &middot; 647 sq ft</span><i>$954,779</i></div></a>
+      <a class="sc-slide" href="buildings/south-forest-hill.html?plan=sfh-13" data-u="buildings/south-forest-hill.html?plan=sfh-13"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/south-forest-hill/sfh-13-480.avif 480w, buildings/images/plans/south-forest-hill/sfh-13-800.avif 800w, buildings/images/plans/south-forest-hill/sfh-13-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/south-forest-hill/sfh-13-480.webp 480w, buildings/images/plans/south-forest-hill/sfh-13-800.webp 800w, buildings/images/plans/south-forest-hill/sfh-13-1280.webp 1280w"><img src="buildings/images/plans/south-forest-hill/sfh-13-800.webp" alt="Frybrook 2126 SPH02-E floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>Frybrook 2126 SPH02-E</b><span>South Forest Hill Residences &middot; 2,126 sq ft</span><i>$4,086,250</i></div></a>
+      <a class="sc-slide" href="buildings/101-spadina.html?plan=e1169" data-u="buildings/101-spadina.html?plan=e1169"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/101-spadina/e1169-480.avif 480w, buildings/images/plans/101-spadina/e1169-800.avif 800w, buildings/images/plans/101-spadina/e1169-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/101-spadina/e1169-480.webp 480w, buildings/images/plans/101-spadina/e1169-800.webp 800w, buildings/images/plans/101-spadina/e1169-1280.webp 1280w"><img src="buildings/images/plans/101-spadina/e1169-800.webp" alt="Suite E1169 floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>Suite E1169</b><span>101 Spadina &middot; 1,169 sq ft</span><i>$2,338,000</i></div></a>
+      <a class="sc-slide" href="buildings/q-tower.html?plan=q668-t" data-u="buildings/q-tower.html?plan=q668-t"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/q-tower/q668-t-480.avif 480w, buildings/images/plans/q-tower/q668-t-800.avif 800w, buildings/images/plans/q-tower/q668-t-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/q-tower/q668-t-480.webp 480w, buildings/images/plans/q-tower/q668-t-800.webp 800w, buildings/images/plans/q-tower/q668-t-1280.webp 1280w"><img src="buildings/images/plans/q-tower/q668-t-800.webp" alt="Q668-T floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>Q668-T</b><span>Q Tower &middot; 668 sq ft</span><i>$768,053</i></div></a>
+      <a class="sc-slide" href="buildings/exhale-towns.html?plan=th-12" data-u="buildings/exhale-towns.html?plan=th-12"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/exhale/th-12-480.avif 480w, buildings/images/plans/exhale/th-12-800.avif 800w, buildings/images/plans/exhale/th-12-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/exhale/th-12-480.webp 480w, buildings/images/plans/exhale/th-12-800.webp 800w, buildings/images/plans/exhale/th-12-1280.webp 1280w"><img src="buildings/images/plans/exhale/th-12-800.webp" alt="TH-12 floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>TH-12</b><span>Exhale Townhome Collection &middot; 1,065 sq ft</span><i>$694,912</i></div></a>
+      <a class="sc-slide" href="buildings/the-bedford.html?plan=1954" data-u="buildings/the-bedford.html?plan=1954"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/the-bedford/1954-480.avif 480w, buildings/images/plans/the-bedford/1954-800.avif 800w, buildings/images/plans/the-bedford/1954-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/the-bedford/1954-480.webp 480w, buildings/images/plans/the-bedford/1954-800.webp 800w, buildings/images/plans/the-bedford/1954-1280.webp 1280w"><img src="buildings/images/plans/the-bedford/1954-800.webp" alt="1,954 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,954 sq ft</b><span>The Bedford &middot; 1,954 sq ft</span><i>$4,009,900</i></div></a>
+      <a class="sc-slide" href="buildings/south-banks.html?plan=coast" data-u="buildings/south-banks.html?plan=coast"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/south-banks/coast-480.avif 480w, buildings/images/plans/south-banks/coast-800.avif 800w, buildings/images/plans/south-banks/coast-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/south-banks/coast-480.webp 480w, buildings/images/plans/south-banks/coast-800.webp 800w, buildings/images/plans/south-banks/coast-1280.webp 1280w"><img src="buildings/images/plans/south-banks/coast-800.webp" alt="Coast floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>Coast</b><span>South Banks &middot; 1,179 sq ft</span><i>$669,990</i></div></a>
+      <a class="sc-slide" href="buildings/aqualuna.html?plan=aq-1107" data-u="buildings/aqualuna.html?plan=aq-1107"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/aqualuna/aq-1107-480.avif 480w, buildings/images/plans/aqualuna/aq-1107-800.avif 800w, buildings/images/plans/aqualuna/aq-1107-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="buildings/images/plans/aqualuna/aq-1107-480.webp 480w, buildings/images/plans/aqualuna/aq-1107-800.webp 800w, buildings/images/plans/aqualuna/aq-1107-1280.webp 1280w"><img src="buildings/images/plans/aqualuna/aq-1107-800.webp" alt="Suite 1107 floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>Suite 1107</b><span>Aqualuna &middot; 2,206 sq ft</span><i>$3,450,000</i></div></a>
+      </div>
+      <button type="button" class="sc-nav sc-prev" aria-label="Previous">&lsaquo;</button><button type="button" class="sc-nav sc-next" aria-label="Next">&rsaquo;</button>
+    </div>
+  </div>
+</section>
+<style>
+  .sc { padding: 2.5rem 3rem; }
+  .sc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .sc-box { position: relative; aspect-ratio: 4 / 3; max-height: 78vh; border-radius: 6px; overflow: hidden; background: #fff;
+            border: 1px solid var(--border); }
+  .sc-track { display: flex; height: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+              -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+  .sc-track::-webkit-scrollbar { display: none; }
+  .sc-slide { flex: 0 0 100%; height: 100%; scroll-snap-align: start; position: relative; display: block;
+              color: inherit; text-decoration: none; cursor: pointer; }
+  .sc-slide picture, .sc-slide img { display: block; width: 100%; height: 100%; }
+  .sc-photos .sc-slide img { object-fit: cover; }
+  .sc-plans .sc-slide img { object-fit: contain; padding: 1.5rem 1.5rem 6rem; box-sizing: border-box; }
+  .sc-tag { position: absolute; top: 1rem; left: 1rem; z-index: 2; background: rgba(255,255,255,0.94); color: var(--navy);
+            font-size: 0.62rem; letter-spacing: 0.16em; text-transform: uppercase; padding: 0.45rem 0.75rem; border-radius: 999px;
+            pointer-events: none; }
+  .sc-photos .sc-tag { background: rgba(14,22,38,0.72); color: #fff; }
+  .sc-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 1rem 1.25rem; pointer-events: none; }
+  .sc-photos .sc-cap { color: #fff; font-size: 0.85rem; background: linear-gradient(transparent, rgba(0,0,0,0.55)); padding-top: 3rem; }
+  .sc-plans .sc-cap { background: #fff; border-top: 1px solid var(--border); }
+  .sc-cap b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 500; color: var(--navy); line-height: 1.1; }
+  .sc-cap span { display: block; font-size: 0.78rem; color: var(--muted, #6b6b6b); margin-top: 0.2rem; }
+  .sc-cap i { display: block; font-style: normal; font-weight: 600; color: var(--navy); margin-top: 0.3rem; }
+  .sc-nav { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; width: 40px; height: 40px; border-radius: 50%;
+            border: 0; background: rgba(255,255,255,0.94); color: var(--navy); font-size: 1.1rem; cursor: pointer;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15); display: grid; place-items: center; }
+  .sc-prev { left: 0.75rem; } .sc-next { right: 0.75rem; }
+  .sc-count { position: absolute; top: 1rem; right: 1rem; z-index: 2; background: rgba(14,22,38,0.72); color: #fff;
+              font-size: 0.7rem; padding: 0.35rem 0.65rem; border-radius: 999px; pointer-events: none; }
+  .sc-plans .sc-count { background: var(--navy); }
+  @media (hover: none) { .sc-nav { display: none; } }
+  @media (max-width: 700px) {
+    .sc { padding: 1.25rem 1rem; }
+    .sc-grid { grid-template-columns: 1fr; gap: 1rem; }
+    .sc-photos { aspect-ratio: 4 / 3; }
+    .sc-plans { aspect-ratio: 1 / 1; }
+  }
+</style>
+<script>
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('.sc-box'), function (box) {
+    var track = box.querySelector('.sc-track'), n = track.children.length, count = box.querySelector('.sc-count');
+    function idx() { return Math.round(track.scrollLeft / track.clientWidth); }
+    function go(i) { track.scrollTo({ left: ((i + n) % n) * track.clientWidth, behavior: 'smooth' }); }
+    track.addEventListener('scroll', function () { count.textContent = (idx() + 1) + ' / ' + n; }, { passive: true });
+    box.querySelector('.sc-prev').addEventListener('click', function () { go(idx() - 1); });
+    box.querySelector('.sc-next').addEventListener('click', function () { go(idx() + 1); });
+  });
+  document.addEventListener('click', function (e) {
+    var s = e.target.closest('.sc-plans .sc-slide'); if (!s) return;
+    var fig = document.getElementById('plan-' + s.getAttribute('data-plan'));
+    if (fig) { e.preventDefault(); fig.click(); }
+  });
+})();
+</script>
+<style>
+  .sc { --navy: #002244; padding: 28px 60px 0; }
+  .sc-photos .sc-cap b, .sc-photos .sc-cap i { color: #fff; }
+  .sc-photos .sc-cap span { color: rgba(255,255,255,0.85); }
+  .sc-proj-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  @media (max-width: 768px) { .sc { padding: 18px 16px 0; } }
+</style>
+<!-- home-showcase:end -->
+
   <section class="browse" id="browse">
     <div class="browse-head">
       <div class="browse-count"><b id="bc">244</b> <span id="bc-word">plans</span> shown</div>
     </div>
-    <div class="browse-filters">
-      <div class="fl-row"><span class="fl-lbl">Neighbourhood</span><div class="fl-chips" id="f-hood"></div></div>
-      <div class="fl-row"><span class="fl-lbl">Size</span><div class="fl-chips" id="f-size"></div></div>
-      <div class="fl-row"><span class="fl-lbl">Price</span><div class="fl-chips" id="f-price"></div></div>
-      <div class="fl-row"><span class="fl-lbl">Occupancy</span><div class="fl-chips" id="f-year"></div></div>
-      <div class="fl-row"><span class="fl-lbl">Sort</span><div class="fl-chips" id="f-sort"></div></div>
+    <div class="browse-filters dd-bar">
+      <div class="dd" id="f-hood" data-label="Neighbourhood"></div>
+      <div class="dd" id="f-size" data-label="Size"></div>
+      <div class="dd" id="f-price" data-label="Price"></div>
+      <div class="dd" id="f-year" data-label="Occupancy"></div>
+      <div class="dd dd-sort" id="f-sort" data-label="Sort"></div>
+      <button type="button" class="dd-clear" id="dd-clear" hidden>Clear filters</button>
     </div>
     <div class="plan-cards" id="plan-cards"></div>
     <div class="browse-empty" id="browse-empty" hidden>Nothing matches that combination. Try widening one of the filters.</div>
@@ -441,10 +583,10 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
   var countEl = document.getElementById('bc'), wordEl = document.getElementById('bc-word');
   var emptyEl = document.getElementById('browse-empty'), moreBtn = document.getElementById('more');
   var PAGE = 12, shown = PAGE, all = [], filtered = [];
-  var sel = { h: 'all', size: 'all', price: 'all', year: 'all', sort: 'p-desc' };
+  var sel = { h: [], size: [], price: [], year: [], sort: 'p-desc' };   // empty list = all
 
-  var SIZE = [['all','All'],['0-600','Under 600'],['600-900','600–900'],['900-1500','900–1,500'],['1500-99999','1,500+']];
-  var PRICE = [['all','All'],['0-700000','Under $700k'],['700000-1000000','$700k–$1M'],['1000000-1800000','$1M–$1.8M'],['1800000-99999999','$1.8M+']];
+  var SIZE = [['0-600','Under 600'],['600-900','600–900'],['900-1500','900–1,500'],['1500-99999','1,500+']];
+  var PRICE = [['0-700000','Under $700k'],['700000-1000000','$700k–$1M'],['1000000-1800000','$1M–$1.8M'],['1800000-99999999','$1.8M+']];
   var SORTS = [['p-desc','Price high → low'],['p-asc','Price low → high'],['s-desc','Largest first'],['s-asc','Smallest first']];
 
   /* Plans without a price sort to the back whichever way the list is ordered,
@@ -460,12 +602,13 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
   }
 
   function money(n) { return n ? '$' + n.toLocaleString('en-CA') : '—'; }
-  function inRange(v, r) { if (r === 'all') return true; var p = r.split('-'); return v >= +p[0] && v < +p[1]; }
+  function inRange(v, r) { var p = r.split('-'); return v >= +p[0] && v < +p[1]; }
+  function anyRange(v, list) { return !list.length || list.some(function (r) { return inRange(v, r); }); }
 
   function match(p) {
-    return (sel.h === 'all' || p.h === sel.h)
-        && inRange(p.s, sel.size) && inRange(p.p, sel.price)
-        && (sel.year === 'all' || p.c === sel.year);
+    return (!sel.h.length || sel.h.indexOf(p.h) !== -1)
+        && anyRange(p.s, sel.size) && anyRange(p.p, sel.price)
+        && (!sel.year.length || sel.year.indexOf(p.c) !== -1);
   }
 
   function card(p, i) {
@@ -500,17 +643,48 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
     moreBtn.textContent = 'Show more (' + (filtered.length - shown) + ' left)';
   }
 
-  function chips(host, opts, key, active) {
-    active = active || 'all';
-    host.innerHTML = opts.map(function (o) {
-      return '<button type="button" class="chip' + (o[0] === active ? ' on' : '') + '" data-v="' + o[0] + '">' + o[1] + '</button>';
-    }).join('');
-    host.addEventListener('click', function (e) {
-      var b = e.target.closest('.chip'); if (!b) return;
-      Array.prototype.forEach.call(host.children, function (c) { c.classList.toggle('on', c === b); });
-      sel[key] = b.getAttribute('data-v'); shown = PAGE; render();
+  /* A dropdown per filter. Multi-pick ones use tick boxes (none ticked = all); Sort picks one. */
+  var dds = [];
+  function dropdown(host, opts, key, single) {
+    var label = host.getAttribute('data-label');
+    host.innerHTML = '<button type="button" class="dd-btn" aria-expanded="false"><small>' + label + '</small><b></b></button>'
+      + '<div class="dd-panel">' + opts.map(function (o) {
+          return '<label class="dd-opt"><input type="' + (single ? 'radio' : 'checkbox') + '" name="dd-' + key + '" value="' + o[0] + '"'
+            + (single && o[0] === sel[key] ? ' checked' : '') + '> ' + o[1]
+            + (o[2] != null ? '<span class="n">' + o[2] + '</span>' : '') + '</label>';
+        }).join('') + '</div>';
+    var btn = host.querySelector('.dd-btn'), txt = btn.querySelector('b');
+    function sync() {
+      if (single) { txt.textContent = opts.filter(function (o) { return o[0] === sel[key]; })[0][1]; return; }
+      var v = sel[key];
+      txt.textContent = !v.length ? 'All' : v.length === 1 ? opts.filter(function (o) { return o[0] === v[0]; })[0][1] : v.length + ' selected';
+      host.classList.toggle('on', v.length > 0);
+      Array.prototype.forEach.call(host.querySelectorAll('input'), function (i) { i.checked = v.indexOf(i.value) !== -1; });
+    }
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = !host.classList.contains('open');
+      dds.forEach(function (d) { d.host.classList.remove('open'); d.host.querySelector('.dd-btn').setAttribute('aria-expanded', 'false'); });
+      host.classList.toggle('open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
+    host.querySelector('.dd-panel').addEventListener('change', function (e) {
+      if (single) { sel[key] = e.target.value; host.classList.remove('open'); }
+      else sel[key] = Array.prototype.filter.call(host.querySelectorAll('input'), function (i) { return i.checked; })
+                        .map(function (i) { return i.value; });
+      sync(); shown = PAGE; render(); clearBtn();
+    });
+    host.querySelector('.dd-panel').addEventListener('click', function (e) { e.stopPropagation(); });
+    dds.push({ host: host, sync: sync, key: key, single: single });
+    sync();
   }
+  function clearBtn() {
+    document.getElementById('dd-clear').hidden = !(sel.h.length || sel.size.length || sel.price.length || sel.year.length);
+  }
+  document.getElementById('dd-clear').addEventListener('click', function () {
+    sel.h = []; sel.size = []; sel.price = []; sel.year = [];
+    dds.forEach(function (d) { d.sync(); }); shown = PAGE; render(); clearBtn();
+  });
+  document.addEventListener('click', function () { dds.forEach(function (d) { d.host.classList.remove('open'); }); });
 
   moreBtn.addEventListener('click', function () { shown += PAGE; render(); });
 
@@ -539,6 +713,12 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
     e.preventDefault(); openLb(filtered[+a.getAttribute('data-i')]);
   });
   lb.addEventListener('click', function (e) { if (e.target === lb || e.target.closest('.lb-x')) closeLb(); });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('.sc-plans .sc-slide[data-u]');
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    var p = all.filter(function (x) { return x.u === a.getAttribute('data-u'); })[0];
+    if (p) { e.preventDefault(); openLb(p); }
+  });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !lb.hidden) closeLb(); });
 
   fetch('js/plans-index.json').then(function (r) { return r.json(); }).then(function (data) {
@@ -547,17 +727,15 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
     data.forEach(function (p) { nb[p.b] = 1; if (p.h) nh[p.h] = 1; });
     if (meta) meta.innerHTML = data.length + ' plans &middot; ' + Object.keys(nb).length + ' buildings &middot; '
       + Object.keys(nh).length + ' neighbourhoods';
-    var hoods = [['all', 'All']].concat(
-      Object.keys(data.reduce(function (m, p) { if (p.h) m[p.h] = 1; return m; }, {})).sort()
-        .map(function (h) { return [h, h]; }));
-    var years = [['all', 'All']].concat(
-      Object.keys(data.reduce(function (m, p) { if (p.c) m[p.c] = 1; return m; }, {})).sort()
-        .map(function (y) { return [y, y]; }));
-    chips(document.getElementById('f-hood'), hoods, 'h');
-    chips(document.getElementById('f-size'), SIZE, 'size');
-    chips(document.getElementById('f-price'), PRICE, 'price');
-    chips(document.getElementById('f-year'), years, 'year');
-    chips(document.getElementById('f-sort'), SORTS, 'sort', 'p-desc');
+    var hc = data.reduce(function (m, p) { if (p.h) m[p.h] = (m[p.h] || 0) + 1; return m; }, {});
+    var yc = data.reduce(function (m, p) { if (p.c) m[p.c] = (m[p.c] || 0) + 1; return m; }, {});
+    var hoods = Object.keys(hc).sort().map(function (h) { return [h, h, hc[h]]; });
+    var years = Object.keys(yc).sort().map(function (y) { return [y, y, yc[y]]; });
+    dropdown(document.getElementById('f-hood'), hoods, 'h');
+    dropdown(document.getElementById('f-size'), SIZE.map(function (o) { return [o[0], o[1] + ' sq ft']; }), 'size');
+    dropdown(document.getElementById('f-price'), PRICE, 'price');
+    dropdown(document.getElementById('f-year'), years, 'year');
+    dropdown(document.getElementById('f-sort'), SORTS, 'sort', true);
     render();
   }).catch(function () {
     grid.innerHTML = '';

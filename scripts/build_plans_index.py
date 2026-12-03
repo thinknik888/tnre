@@ -193,3 +193,9 @@ for k, v in sorted(hoods.items(), key=lambda kv: -kv[1]):
 missing = sorted({p['b'] for p in plans if not p['u']})
 if missing:
     print('  no building page:', ', '.join(missing))
+
+# the homepage's projects and floor plans squares are built from this index
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sync_listings
+sync_listings.homepage()

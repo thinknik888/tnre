@@ -390,6 +390,79 @@ def tidy(page):
         open(path, "w", encoding="utf-8").write(src)
 
 
+def homepage():
+    """Projects and floor plans squares on the homepage, from js/plans-index.json."""
+    import json
+    path = os.path.join(ROOT, "index.html")
+    src = open(path, encoding="utf-8").read()
+    data = json.load(open(os.path.join(ROOT, "js", "plans-index.json"), encoding="utf-8"))
+    by = {}
+    for x in data:
+        by.setdefault(x["b"], []).append(x)
+    projects = []
+    for b, items in sorted(by.items(), key=lambda kv: -len(kv[1])):
+        slug = re.sub(r"\.html.*$", "", items[0]["u"].split("/")[-1])
+        if slug in B.PROJECTS:
+            pr = B.PROJECTS[slug]
+            img = B.picture(pr["hero"], pr["hero_alt"], "(max-width: 700px) 100vw, 50vw", B.CARD_W,
+                            cls="sc-proj-img", prefix="buildings/images/towns/").replace("\n      ", "")
+        else:
+            old = [v for k, v in OLD_PAGES.items() if v[0] == slug]
+            if not old or not old[0][1]:
+                continue
+            img = '<img class="sc-proj-img" src="neighbourhoods/%s" alt="%s" loading="lazy" decoding="async">' % (old[0][1], html.escape(b))
+        prices = [x["p"] for x in items if x["p"]]
+        projects.append('      <a class="sc-slide" href="buildings/%s.html">%s<div class="sc-cap"><b>%s</b><span>%s &middot; %d floor plan%s</span><i>%s</i></div></a>' % (
+            slug, img, html.escape(b), html.escape(items[0]["h"]), len(items), "" if len(items) == 1 else "s",
+            ("From " + B._money(min(prices))) if prices else "Price on request"))
+    queues = []
+    for b, items in sorted(by.items(), key=lambda kv: -len(kv[1])):
+        clean = [x for x in items if x.get("v") == 2 and x["p"]]
+        if not clean:
+            continue
+        sq = sorted(x["s"] for x in clean)
+        mid = sq[len(sq) // 2]
+        queues.append(sorted(clean, key=lambda x: abs(x["s"] - mid)))
+    picked = []
+    while len(picked) < 20 and any(queues):
+        for q in queues:
+            if q and len(picked) < 20:
+                picked.append(q.pop(0))
+    slides = []
+    for x in picked:
+        slides.append('      <a class="sc-slide" href="%s" data-u="%s"><picture>'
+                      '<source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="%s-480.avif 480w, %s-800.avif 800w, %s-1280.avif 1280w">'
+                      '<source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="%s-480.webp 480w, %s-800.webp 800w, %s-1280.webp 1280w">'
+                      '<img src="%s-800.webp" alt="%s floor plan" loading="lazy" decoding="async"></picture>'
+                      '<div class="sc-cap"><b>%s</b><span>%s &middot; %s sq ft</span><i>%s</i></div></a>' % (
+                          x["u"], x["u"], *([x["img"]] * 7), html.escape(x["n"]),
+                          html.escape(x["n"]), html.escape(x["b"]), "{:,}".format(x["s"]), B._money(x["p"])))
+    box = ('    <div class="sc-box %s">\n      <div class="sc-tag">%s</div><div class="sc-count">1 / %d</div>\n'
+           '      <div class="sc-track">\n%s\n      </div>\n'
+           '      <button type="button" class="sc-nav sc-prev" aria-label="Previous">&lsaquo;</button>'
+           '<button type="button" class="sc-nav sc-next" aria-label="Next">&rsaquo;</button>\n    </div>')
+    block = ("<!-- home-showcase:start -->\n"
+             '<section class="sc" aria-label="Projects and floor plans">\n  <div class="sc-grid">\n'
+             + box % ("sc-photos", "Projects &middot; tap to view", len(projects), "\n".join(projects)) + "\n"
+             + box % ("sc-plans", "Floor plans &middot; tap to enlarge", len(slides), "\n".join(slides)) + "\n"
+             + "  </div>\n</section>\n" + B.SHOWCASE_ASSETS
+             + """<style>
+  .sc { --navy: #002244; padding: 28px 60px 0; }
+  .sc-photos .sc-cap b, .sc-photos .sc-cap i { color: #fff; }
+  .sc-photos .sc-cap span { color: rgba(255,255,255,0.85); }
+  .sc-proj-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  @media (max-width: 768px) { .sc { padding: 18px 16px 0; } }
+</style>
+<!-- home-showcase:end -->""")
+    a, b = src.find("<!-- home-showcase:start -->"), src.find("<!-- home-showcase:end -->")
+    if a != -1:
+        src = src[:a] + block + src[b + len("<!-- home-showcase:end -->"):]
+    else:
+        i = src.find("</header>", src.find('<header class="mini">')) + len("</header>")
+        src = src[:i] + "\n\n" + block + src[i:]
+    open(path, "w", encoding="utf-8").write(src)
+
+
 def main():
     pages = sorted(["neighbourhoods/" + f for f in os.listdir(os.path.join(ROOT, "neighbourhoods")) if f.endswith(".html")]
                    + ["pages/" + f for f in os.listdir(os.path.join(ROOT, "pages")) if f.endswith(".html")])
@@ -405,3 +478,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    homepage()
