@@ -3548,7 +3548,7 @@ SHOWCASE_ASSETS = """<style>
               color: inherit; text-decoration: none; cursor: pointer; }
   .sc-slide picture, .sc-slide img { display: block; width: 100%; height: 100%; }
   .sc-photos .sc-slide img { object-fit: cover; }
-  .sc-plans .sc-slide img { object-fit: contain; padding: 1.5rem 1.5rem 6rem; box-sizing: border-box; }
+  .sc-plans .sc-slide img { object-fit: contain; padding: 3.6rem 1.5rem 6.5rem; box-sizing: border-box; }   /* clear of the label */
   .sc-tag { position: absolute; top: 1rem; left: 1rem; z-index: 2; background: rgba(255,255,255,0.94); color: var(--navy);
             font-size: 0.62rem; letter-spacing: 0.16em; text-transform: uppercase; padding: 0.45rem 0.75rem; border-radius: 999px;
             pointer-events: none; }
@@ -3566,12 +3566,21 @@ SHOWCASE_ASSETS = """<style>
   .sc-count { position: absolute; top: 1rem; right: 1rem; z-index: 2; background: rgba(14,22,38,0.72); color: #fff;
               font-size: 0.7rem; padding: 0.35rem 0.65rem; border-radius: 999px; pointer-events: none; }
   .sc-plans .sc-count { background: var(--navy); }
-  @media (hover: none) { .sc-nav { display: none; } }
+  /* arrows stay on phones too, so people know there is more to swipe */
+  .sc-hint { position: absolute; left: 50%; bottom: 0.9rem; transform: translateX(-50%); z-index: 3; pointer-events: none;
+             background: rgba(14,22,38,0.78); color: #fff; font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase;
+             padding: 0.4rem 0.8rem; border-radius: 999px; transition: opacity 0.4s; white-space: nowrap; }
+  .sc-plans .sc-hint { bottom: 6.9rem; }
+  .sc-photos .sc-hint { bottom: auto; top: 3.4rem; left: 1rem; transform: none; }
+  .sc-box.swiped .sc-hint { opacity: 0; }
   @media (max-width: 700px) {
     .sc { padding: 1.25rem 1rem; }
     .sc-grid { grid-template-columns: 1fr; gap: 1rem; }
     .sc-photos { aspect-ratio: 4 / 3; }
-    .sc-plans { aspect-ratio: 1 / 1; }
+    .sc-plans { aspect-ratio: 4 / 5; }
+    .sc-nav { width: 34px; height: 34px; font-size: 1rem; }
+    .sc-prev { left: 0.4rem; } .sc-next { right: 0.4rem; }
+    .sc-plans .sc-slide img { padding: 3.4rem 0.75rem 6.5rem; }
   }
 </style>
 <script>
@@ -3582,7 +3591,22 @@ SHOWCASE_ASSETS = """<style>
     function n() { return Array.prototype.filter.call(track.children, function (c) { return !c.hidden; }).length || 1; }
     function idx() { return Math.round(track.scrollLeft / track.clientWidth); }
     function go(i) { var k = n(); track.scrollTo({ left: ((i + k) % k) * track.clientWidth, behavior: 'smooth' }); }
-    track.addEventListener('scroll', function () { count.textContent = (idx() + 1) + ' / ' + n(); }, { passive: true });
+    track.addEventListener('scroll', function () {
+      count.textContent = (idx() + 1) + ' / ' + n();
+      if (idx() > 0) box.classList.add('swiped');
+    }, { passive: true });
+    // a little nudge the first time the square comes into view: it slides, so there is more
+    if ('IntersectionObserver' in window && n() > 1) {
+      var io = new IntersectionObserver(function (es) {
+        if (!es[0].isIntersecting) return;
+        io.disconnect();
+        setTimeout(function () {
+          track.scrollTo({ left: track.clientWidth * 0.18, behavior: 'smooth' });
+          setTimeout(function () { track.scrollTo({ left: 0, behavior: 'smooth' }); }, 650);
+        }, 500);
+      }, { threshold: 0.6 });
+      io.observe(box);
+    }
     box.querySelector('.sc-prev').addEventListener('click', function () { go(idx() - 1); });
     box.querySelector('.sc-next').addEventListener('click', function () { go(idx() + 1); });
   });
@@ -3625,7 +3649,7 @@ def showcase_html(p, plans, plans_dir):
                 base, html.escape(pl["name"], quote=True), pl["name"],
                 beds_lbl if "sq ft" in pl["name"] else "%s &middot; %s sq ft" % (beds_lbl, "{:,}".format(pl["sqft"])),
                 price))
-    box = ('    <div class="sc-box %s">\n      <div class="sc-tag">%s</div><div class="sc-count">1 / %d</div>\n'
+    box = ('    <div class="sc-box %s">\n      <div class="sc-tag">%s</div><div class="sc-count">1 / %d</div><div class="sc-hint">Swipe for more &rsaquo;</div>\n'
            '      <div class="sc-track">\n%s\n      </div>\n'
            '      <button type="button" class="sc-nav sc-prev" aria-label="Previous">&lsaquo;</button>'
            '<button type="button" class="sc-nav sc-next" aria-label="Next">&rsaquo;</button>\n    </div>')

@@ -357,7 +357,7 @@ def showcase(page, src):
             html.escape(html.unescape(tag_of(c))), html.escape(price)))
     if not projects or not slides:
         return ""
-    box = ('    <div class="sc-box %s">\n      <div class="sc-tag">%s</div><div class="sc-count">1 / %d</div>\n'
+    box = ('    <div class="sc-box %s">\n      <div class="sc-tag">%s</div><div class="sc-count">1 / %d</div><div class="sc-hint">Swipe for more &rsaquo;</div>\n'
            '      <div class="sc-track">\n%s\n      </div>\n'
            '      <button type="button" class="sc-nav sc-prev" aria-label="Previous">&lsaquo;</button>'
            '<button type="button" class="sc-nav sc-next" aria-label="Next">&rsaquo;</button>\n    </div>')
@@ -468,7 +468,7 @@ def homepage():
                       '<div class="sc-cap"><b>%s</b><span>%s &middot; %s sq ft</span><i>%s</i></div></a>' % (
                           x["u"], x["u"], *([x["img"]] * 7), html.escape(x["n"]),
                           html.escape(x["n"]), html.escape(x["b"]), "{:,}".format(x["s"]), B._money(x["p"])))
-    box = ('    <div class="sc-box %s">\n      <div class="sc-tag">%s</div><div class="sc-count">1 / %d</div>\n'
+    box = ('    <div class="sc-box %s">\n      <div class="sc-tag">%s</div><div class="sc-count">1 / %d</div><div class="sc-hint">Swipe for more &rsaquo;</div>\n'
            '      <div class="sc-track">\n%s\n      </div>\n'
            '      <button type="button" class="sc-nav sc-prev" aria-label="Previous">&lsaquo;</button>'
            '<button type="button" class="sc-nav sc-next" aria-label="Next">&rsaquo;</button>\n    </div>')
