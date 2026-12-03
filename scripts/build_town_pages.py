@@ -1915,6 +1915,158 @@ PROJECTS = {
         "cta_line": "Let&rsquo;s talk suites.",
         "source": "Curated Properties AKRA marketing floor plans (corporate release) and the AKRA brochure.",
     },
+    "xo2": {
+        "name": "XO2 Condos",
+        "builder": "Lifetime Developments &amp; Pinedale Properties",
+        "hub": {"name": "Liberty Village", "href": "../neighbourhoods/liberty-village.html",
+                "extra_label": "All Liberty Village plans",
+                "extra_href": "../neighbourhoods/liberty-village.html#floor-plans"},
+        "status": "Move-in ready &middot; Promo pricing",
+        "status_kind": "live",
+        "tagline": "A 19-storey tower on King West, ready to move in, from $500,175.",
+        "address": "1182 King Street West, Toronto &middot; King West &amp; Liberty Village",
+        "area": "King West",
+        "hero": "xo2-hero",
+        "hero_alt": "Balconies at XO2 Condos looking east to the downtown skyline",
+        "meta": "XO2 Condos by Lifetime Developments and Pinedale Properties: a 19-storey, 410-suite tower at "
+                "1182 King Street West, ready to move in. 29 floor plans from 475 to 1,383 sq ft, one bedroom to "
+                "three bedroom plus den and two-storey townhouses, promo pricing from $500,175.",
+        "facts": [
+            ("From", "$500,175*"),
+            ("Size", "475 &ndash; 1,383 sq ft"),
+            ("Bedrooms", "1 &ndash; 3 + den"),
+            ("Suites", "410 &middot; 19 storeys"),
+            ("Promo", "About $1,053 / sq ft"),
+            ("Occupancy", "Now &middot; closing 2026"),
+        ],
+        "intro": [
+            "XO2 is a 19-storey, 410-suite tower at 1182 King Street West by Lifetime Developments and Pinedale "
+            "Properties, ready for immediate occupancy, with a Walk Score of 96 and a Transit Score of 90.",
+        ],
+        "about_rows": [
+            ("Developers", "Lifetime Developments &amp; Pinedale Properties"),
+            ("Building", "19 storeys &middot; 410 suites"),
+            ("Suites", "One bedroom to three bedroom + den, plus two-storey townhouses"),
+            ("Outdoor space", "Every suite has a balcony or terrace, up to 1,399 sq ft"),
+            ("Pricing", "About $1,200 / sq ft list, $1,053 / sq ft promo"),
+            ("Promo", "Discount applied as a credit on closing &middot; open to offers"),
+            ("Scores", "Walk 96 &middot; Transit 90"),
+            ("Occupancy", "Now &middot; closing 2026"),
+        ],
+        "plans": "scripts/manifests/xo2-plans.json",
+        "plans_only_priced": True,
+        "plans_gate": False,
+        "plans_ratio": "1 / 1",
+        "plans_title": "29 plans on the <em>promo price list</em>",
+        "plans_intro": "Every layout still available, from the 475 sq ft one bedroom to the 1,383 sq ft "
+                       "two-storey townhouse. All are open to offers.",
+        "plans_price_label": "List price",
+        "plans_promo_label": "Promo price",
+        "plans_note": "Plans from the XO2 inventory floor plan set; list and promo prices as published on this "
+                      "page. *Net figure is an estimate: promo price &times; 0.90 + $24,000 for eligible buyers. "
+                      "Promo pricing is limited time only and the discount is applied as a credit on closing. "
+                      "Layouts and dimensions are approximate and subject to change without notice. E.&amp;O.E.",
+        "order": ["plans", "overview", "gallery", "pricing", "register", "setting", "nearby"],
+        "register": {
+            "title": "Have a suite <em>in mind?</em>",
+            "text": "Leave your number and Nikhil will confirm what is still available, make an offer on your "
+                    "behalf and arrange a viewing. No pressure, no spam.",
+            "button": "Check availability",
+            "hero_button": "See floor plans &amp; prices",
+            "hero_href": "#floor-plans",
+            "done_title": "Got it.",
+            "done_text": "Nikhil will be in touch shortly. Sooner? Call or text "
+                         "<a href=\"tel:6479240848\">647-924-0848</a>.",
+        },
+        "pricing_title": "Promo <em>price list</em>",
+        "tables": [
+            {
+                "title": "All 29 suites",
+                "note": "List and promo prices for the remaining inventory; every suite is open to offers. The "
+                        "promo discount is applied as a credit on closing. *Estimated promo price &times; 0.90 + "
+                        "$24,000 for eligible buyers. Subject to change without notice. E.&amp;O.E.",
+                "cols": ["Model", "Type", "Levels", "Sq ft", "Outdoor", "List price", "Promo price",
+                         "Net of HST rebate*"],
+                "plan_cols": {"model": 0, "sqft": 3, "price": 6, "net": 7, "was": 5},
+                "groups": [
+                    ("One bedroom", [
+                        ["Suite 475", "1 bed", "7", "475", "22 sq ft balcony", "$570,000", "$500,175", "$474,158"],
+                        ["Suite 483-B", "1 bed", "6&ndash;11", "483", "97 sq ft balcony", "$579,600", "$508,599", "$481,739"],
+                        ["Suite 489", "1 bed + den", "6&ndash;19", "489", "77 sq ft balcony", "$586,800", "$514,917", "$487,425"],
+                        ["Suite 494", "1 bed", "10&ndash;19", "494", "89 sq ft balcony", "$592,800", "$520,182", "$492,164"],
+                        ["Suite 495", "1 bed + den", "6&ndash;19", "495", "77 sq ft balcony", "$594,000", "$521,235", "$493,112"],
+                        ["Suite 496", "1 bed + den", "6&ndash;19", "496", "77 sq ft balcony", "$595,200", "$522,288", "$494,059"],
+                        ["Suite 522", "1 bed + den", "3&ndash;4", "522", "78 sq ft balcony", "$626,400", "$549,666", "$518,699"],
+                        ["Suite 553", "1 bed + den", "15&ndash;19", "553", "82 sq ft balcony", "$663,600", "$582,309", "$548,078"],
+                    ]),
+                    ("Two bedroom", [
+                        ["Suite 612", "2 bed", "12&ndash;19", "612", "81 sq ft balcony", "$734,400", "$644,436", "$603,992"],
+                        ["Suite 667", "2 bed", "6&ndash;13", "667", "50 sq ft balcony", "$800,400", "$702,351", "$656,116"],
+                        ["Suite 670", "2 bed", "9&ndash;19", "670", "81 sq ft balcony", "$804,000", "$705,510", "$658,959"],
+                        ["Suite 690", "2 bed", "6&ndash;13", "690", "96 sq ft balcony", "$828,000", "$726,570", "$677,913"],
+                        ["Suite 694", "2 bed", "14&ndash;19", "694", "93 sq ft balcony", "$832,800", "$730,782", "$681,704"],
+                        ["Suite 703-B", "2 bed", "7&ndash;11", "703", "83 sq ft balcony", "$843,600", "$740,259", "$690,233"],
+                        ["Suite 711", "2 bed + den", "2&ndash;13", "711", "43 sq ft balcony", "$853,200", "$748,683", "$697,815"],
+                        ["Suite 757", "2 bed + den", "3&ndash;4", "757", "40 sq ft balcony", "$908,400", "$797,121", "$741,409"],
+                        ["Suite 807-T", "2 bed + flex", "2", "807", "190 sq ft terrace", "$968,400", "$849,771", "$788,794"],
+                        ["Suite 807", "2 bed + flex", "3&ndash;4", "807", "189 sq ft balcony", "$968,400", "$849,771", "$788,794"],
+                        ["Suite 828-T", "2 bed + den", "12", "828", "1,399 sq ft terrace", "$993,600", "$871,884", "$808,696"],
+                    ]),
+                    ("Three bedroom", [
+                        ["Suite 817-T", "3 bed", "2", "817", "297 sq ft terrace", "$980,400", "$860,301", "$798,271"],
+                        ["Suite 863", "3 bed", "6&ndash;11", "863", "336 sq ft balcony", "$1,035,600", "$908,739", "$841,865"],
+                        ["Suite 867-T", "3 bed", "5", "867", "538 sq ft terrace", "$1,040,400", "$912,951", "$845,656"],
+                        ["Suite 877-T", "3 bed", "5", "877", "813 sq ft terrace", "$1,052,400", "$923,481", "$855,133"],
+                        ["Suite 905-T", "3 bed + den", "12", "905", "579 sq ft terrace", "$1,086,000", "$952,965", "$881,669"],
+                        ["Suite 948", "3 bed", "6&ndash;19", "948", "98 sq ft balcony", "$1,137,600", "$998,244", "$922,420"],
+                        ["Suite 1003", "3 bed", "2&ndash;4", "1,003", "187 sq ft balcony", "$1,203,600", "$1,056,159", "$974,543"],
+                        ["Suite 1045", "3 bed + den", "6&ndash;19", "1,045", "91 sq ft balcony", "$1,254,000", "$1,100,385", "$1,014,347"],
+                    ]),
+                    ("Townhouses", [
+                        ["Townhouse TH2", "Townhouse &middot; 2 bed + loft", "1", "1,135", "&ndash;", "$1,362,000", "$1,195,155", "$1,099,640"],
+                        ["Townhouse TH1", "Townhouse &middot; 2 bed + loft", "1", "1,383", "&ndash;", "$1,659,600", "$1,456,299", "$1,334,669"],
+                    ]),
+                ],
+            },
+        ],
+        "incentives": [],
+        "deposit": None,
+        "commute": [
+            ("At the door", "King streetcar"),
+            ("Short walk", "Liberty Village shops, restaurants &amp; Metro"),
+            ("Short walk", "Trinity Bellwoods Park &amp; Queen West"),
+            ("Short walk", "Exhibition GO station"),
+            ("Short drive", "Gardiner Expressway"),
+        ],
+        "setting": {
+            "image": "xo2-lobby",
+            "image_alt": "Arched lobby entrance at XO2 Condos",
+            "eyebrow": "Ready now",
+            "title": "Move in on <em>King West</em>",
+            "text": [
+                "XO2 is built and ready for occupancy, so there is no wait for construction. Remaining suites "
+                "carry promo pricing, with the discount applied as a credit on closing.",
+                "Every suite on the list has its own balcony or terrace; the largest terrace, on the 12th floor, "
+                "is 1,399 sq ft.",
+            ],
+        },
+        "gallery_title": "Renderings",
+        "gallery": [
+            ("xo2-exterior", "XO2 Condos at King Street West"),
+            ("xo2-balcony-view", "Balconies looking toward downtown"),
+            ("xo2-lobby", "Lobby"),
+        ],
+        "nearby_title": "More in <em>Liberty Village</em>",
+        "nearby": [
+            {"href": "8-temple.html", "image": "8-temple-hero", "alt": "8 Temple, Liberty Village",
+             "label": "Also in Liberty Village", "name": "8 Temple"},
+            {"href": "../neighbourhoods/liberty-village.html", "image": "xo2-card",
+             "alt": "Liberty Village", "label": "The neighbourhood", "name": "All Liberty Village plans"},
+        ],
+        "cta_line": "Let&rsquo;s talk suites.",
+        "source": "Lifetime Developments / Pinedale Properties XO2 inventory floor plans; prices as previously "
+                  "published on this page.",
+    },
 }
 
 # Condo towers in this neighbourhood. Their suites live on their own building page;
@@ -1944,7 +2096,7 @@ SIBLINGS = {slug: PROJECTS[slug]["name"] for slug in ORDER}
 
 # Pages built the same way that belong to another neighbourhood hub: written like the
 # rest, but kept out of the Dixie & Lakeshore cards, compare table and counts.
-EXTRA_PAGES = ["8-temple", "exhale", "50-scollard", "101-spadina", "akra"]
+EXTRA_PAGES = ["8-temple", "exhale", "50-scollard", "101-spadina", "akra", "xo2"]
 DEFAULT_HUB = {"name": "Dixie &amp; Lakeshore", "href": "../neighbourhoods/dixie-lakeshore.html#townhomes",
                "extra_label": "Compare townhomes", "extra_href": "../neighbourhoods/dixie-lakeshore.html#compare"}
 

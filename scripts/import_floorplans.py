@@ -84,6 +84,13 @@ def main():
                 im = Image.merge("RGB", [ch.point(lambda v, b=b: min(255, round(v * 255 / max(b, 1))))
                                          for ch, b in zip(im.split(), bg)])
             w, h = im.size
+            # paint out page furniture (logos, keyplates, footers) that sits beside the drawing:
+            # [left, top, right, bottom] fractions of the page; a plan's own "mask" replaces the book's
+            masks = p.get("mask", m.get("mask", []))
+            if masks:
+                im = im.copy()
+                for l, t, r, b in masks:
+                    im.paste((255, 255, 255), (round(w * l), round(h * t), round(w * r), round(h * b)))
             x0, x1 = {"L": (0.0, 0.5), "R": (0.5, 1.0), "F": (0.0, 1.0)}[p["half"]]
             # a page laid out differently from the rest of the book can carry its own crop
             pc = p.get("page_crop")

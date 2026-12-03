@@ -1,0 +1,9 @@
+{
+ "source_dir": "/Users/nik/tnre/neighbourhoods/images",
+ "images": [
+  {"name": "xo2-hero", "file": "XO2_EXT_Superman.jpg", "widths": [480, 800, 1280, 1600]},
+  {"name": "xo2-exterior", "file": "XO2-Hero.jpg"},
+  {"name": "xo2-balcony-view", "file": "XO2_EXT_Superman.jpg"},
+  {"name": "xo2-lobby", "file": "XO2_INT_Lobby.jpg"}
+ ]
+}

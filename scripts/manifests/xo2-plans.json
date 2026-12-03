@@ -1,0 +1,820 @@
+{
+ "pdf": "~/Downloads/XO2 Inventory.pdf",
+ "out": "buildings/images/plans/xo2",
+ "mask": [
+  [
+   0,
+   0,
+   0.62,
+   0.14
+  ],
+  [
+   0,
+   0,
+   0.3,
+   0.235
+  ],
+  [
+   0,
+   0,
+   0.07,
+   1
+  ],
+  [
+   0,
+   0.885,
+   1,
+   1
+  ],
+  [
+   0,
+   0.55,
+   0.31,
+   0.9
+  ]
+ ],
+ "plans": [
+  {
+   "slug": "xo-1",
+   "type": "Suite",
+   "name": "Suite 475",
+   "sqft": 475,
+   "beds": "1",
+   "level": "Level 7 &middot; balcony 22 sq ft",
+   "page": 1,
+   "half": "F",
+   "mask": [
+    [
+     0,
+     0,
+     0.62,
+     0.14
+    ],
+    [
+     0,
+     0,
+     0.3,
+     0.235
+    ],
+    [
+     0,
+     0,
+     0.07,
+     1
+    ],
+    [
+     0,
+     0.885,
+     1,
+     1
+    ]
+   ],
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.781,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-2",
+   "type": "Suite",
+   "name": "Suite 483-B",
+   "sqft": 483,
+   "beds": "1",
+   "level": "Levels 6&ndash;11 &middot; balcony 97 sq ft",
+   "page": 2,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.592,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-3",
+   "type": "Suite",
+   "name": "Suite 489",
+   "sqft": 489,
+   "beds": "1 + den",
+   "level": "Levels 6&ndash;19 &middot; balcony 77 sq ft",
+   "page": 3,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.534,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-4",
+   "type": "Suite",
+   "name": "Suite 494",
+   "sqft": 494,
+   "beds": "1",
+   "level": "Levels 10&ndash;19 &middot; balcony 89 sq ft",
+   "page": 4,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.583,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-5",
+   "type": "Suite",
+   "name": "Suite 495",
+   "sqft": 495,
+   "beds": "1 + den",
+   "level": "Levels 6&ndash;19 &middot; balcony 77 sq ft",
+   "page": 5,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.576,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-6",
+   "type": "Suite",
+   "name": "Suite 496",
+   "sqft": 496,
+   "beds": "1 + den",
+   "level": "Levels 6&ndash;19 &middot; balcony 77 sq ft",
+   "page": 6,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.575,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-7",
+   "type": "Suite",
+   "name": "Suite 522",
+   "sqft": 522,
+   "beds": "1 + den",
+   "level": "Levels 3&ndash;4 &middot; balcony 78 sq ft",
+   "page": 7,
+   "half": "F",
+   "mask": [
+    [
+     0,
+     0,
+     0.62,
+     0.14
+    ],
+    [
+     0,
+     0,
+     0.3,
+     0.235
+    ],
+    [
+     0,
+     0,
+     0.07,
+     1
+    ],
+    [
+     0,
+     0.885,
+     1,
+     1
+    ]
+   ],
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.779,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-9",
+   "type": "Suite",
+   "name": "Suite 612",
+   "sqft": 612,
+   "beds": "2",
+   "level": "Levels 12&ndash;19 &middot; balcony 81 sq ft",
+   "page": 8,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.669,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-10",
+   "type": "Suite",
+   "name": "Suite 667",
+   "sqft": 667,
+   "beds": "2",
+   "level": "Levels 6&ndash;13 &middot; balcony 50 sq ft",
+   "page": 9,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.67,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-11",
+   "type": "Suite",
+   "name": "Suite 670",
+   "sqft": 670,
+   "beds": "2",
+   "level": "Levels 9&ndash;19 &middot; balcony 81 sq ft",
+   "page": 10,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.625,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-12",
+   "type": "Suite",
+   "name": "Suite 690",
+   "sqft": 690,
+   "beds": "2",
+   "level": "Levels 6&ndash;13 &middot; balcony 96 sq ft",
+   "page": 11,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.652,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-13",
+   "type": "Suite",
+   "name": "Suite 694",
+   "sqft": 694,
+   "beds": "2",
+   "level": "Levels 14&ndash;19 &middot; balcony 93 sq ft",
+   "page": 12,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.641,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-14",
+   "type": "Suite",
+   "name": "Suite 703-B",
+   "sqft": 703,
+   "beds": "2",
+   "level": "Levels 7&ndash;11 &middot; balcony 83 sq ft",
+   "page": 13,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.641,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-15",
+   "type": "Suite",
+   "name": "Suite 711",
+   "sqft": 711,
+   "beds": "2 + den",
+   "level": "Levels 2&ndash;13 &middot; balcony 43 sq ft",
+   "page": 14,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.652,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-16",
+   "type": "Suite",
+   "name": "Suite 757",
+   "sqft": 757,
+   "beds": "2 + den",
+   "level": "Levels 3&ndash;4 &middot; balcony 40 sq ft",
+   "page": 15,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.627,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-18",
+   "type": "Suite",
+   "name": "Suite 807-T",
+   "sqft": 807,
+   "beds": "2 + den",
+   "level": "Level 2 &middot; terrace 190 sq ft",
+   "page": 16,
+   "half": "F",
+   "mask": [
+    [
+     0,
+     0,
+     0.62,
+     0.14
+    ],
+    [
+     0,
+     0,
+     0.3,
+     0.235
+    ],
+    [
+     0,
+     0,
+     0.07,
+     1
+    ],
+    [
+     0,
+     0.885,
+     1,
+     1
+    ]
+   ],
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.582,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-17",
+   "type": "Suite",
+   "name": "Suite 807",
+   "sqft": 807,
+   "beds": "2 + den",
+   "level": "Levels 3&ndash;4 &middot; balcony 189 sq ft",
+   "page": 17,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.582,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-20",
+   "type": "Suite",
+   "name": "Suite 828-T",
+   "sqft": 828,
+   "beds": "2 + den",
+   "level": "Level 12 &middot; terrace 1,399 sq ft",
+   "page": 18,
+   "half": "F",
+   "mask": [
+    [
+     0,
+     0,
+     0.62,
+     0.14
+    ],
+    [
+     0,
+     0,
+     0.3,
+     0.235
+    ],
+    [
+     0,
+     0,
+     0.07,
+     1
+    ],
+    [
+     0,
+     0.885,
+     1,
+     1
+    ]
+   ],
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.745,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-8",
+   "type": "Suite",
+   "name": "Suite 553",
+   "sqft": 553,
+   "beds": "1 + den",
+   "level": "Levels 15&ndash;19 &middot; balcony 82 sq ft",
+   "page": 19,
+   "half": "F",
+   "mask": [
+    [
+     0,
+     0,
+     0.62,
+     0.14
+    ],
+    [
+     0,
+     0,
+     0.3,
+     0.235
+    ],
+    [
+     0,
+     0,
+     0.07,
+     1
+    ],
+    [
+     0,
+     0.885,
+     1,
+     1
+    ]
+   ],
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.622,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-19",
+   "type": "Suite",
+   "name": "Suite 817-T",
+   "sqft": 817,
+   "beds": "3",
+   "level": "Level 2 &middot; terrace 297 sq ft",
+   "page": 20,
+   "half": "F",
+   "mask": [
+    [
+     0,
+     0,
+     0.62,
+     0.14
+    ],
+    [
+     0,
+     0,
+     0.3,
+     0.235
+    ],
+    [
+     0,
+     0,
+     0.07,
+     1
+    ],
+    [
+     0,
+     0.885,
+     1,
+     1
+    ]
+   ],
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.753,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-21",
+   "type": "Suite",
+   "name": "Suite 863",
+   "sqft": 863,
+   "beds": "3",
+   "level": "Levels 6&ndash;11 &middot; balcony 336 sq ft",
+   "page": 21,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.678,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-22",
+   "type": "Suite",
+   "name": "Suite 867-T",
+   "sqft": 867,
+   "beds": "3",
+   "level": "Level 5 &middot; terrace 538 sq ft",
+   "page": 22,
+   "half": "F",
+   "mask": [
+    [
+     0,
+     0,
+     0.62,
+     0.14
+    ],
+    [
+     0,
+     0,
+     0.3,
+     0.235
+    ],
+    [
+     0,
+     0,
+     0.07,
+     1
+    ],
+    [
+     0,
+     0.885,
+     1,
+     1
+    ]
+   ],
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.733,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-23",
+   "type": "Suite",
+   "name": "Suite 877-T",
+   "sqft": 877,
+   "beds": "3",
+   "level": "Level 5 &middot; terrace 813 sq ft",
+   "page": 23,
+   "half": "F",
+   "mask": [
+    [
+     0,
+     0,
+     0.62,
+     0.14
+    ],
+    [
+     0,
+     0,
+     0.3,
+     0.235
+    ],
+    [
+     0,
+     0,
+     0.07,
+     1
+    ],
+    [
+     0,
+     0.885,
+     1,
+     1
+    ]
+   ],
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.773,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-24",
+   "type": "Suite",
+   "name": "Suite 905-T",
+   "sqft": 905,
+   "beds": "3 + den",
+   "level": "Level 12 &middot; terrace 579 sq ft",
+   "page": 24,
+   "half": "F",
+   "mask": [
+    [
+     0,
+     0,
+     0.62,
+     0.14
+    ],
+    [
+     0,
+     0,
+     0.3,
+     0.235
+    ],
+    [
+     0,
+     0,
+     0.07,
+     1
+    ],
+    [
+     0,
+     0.885,
+     1,
+     1
+    ],
+    [
+     0,
+     0.775,
+     0.33,
+     0.9
+    ]
+   ],
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.821,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-25",
+   "type": "Suite",
+   "name": "Suite 948",
+   "sqft": 948,
+   "beds": "3",
+   "level": "Levels 6&ndash;19 &middot; balcony 98 sq ft",
+   "page": 25,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.667,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-26",
+   "type": "Suite",
+   "name": "Suite 1003",
+   "sqft": 1003,
+   "beds": "3",
+   "level": "Levels 2&ndash;4 &middot; balcony 187 sq ft",
+   "page": 26,
+   "half": "F",
+   "mask": [
+    [
+     0,
+     0,
+     0.62,
+     0.14
+    ],
+    [
+     0,
+     0,
+     0.3,
+     0.235
+    ],
+    [
+     0,
+     0,
+     0.07,
+     1
+    ],
+    [
+     0,
+     0.885,
+     1,
+     1
+    ]
+   ],
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.738,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-27",
+   "type": "Suite",
+   "name": "Suite 1045",
+   "sqft": 1045,
+   "beds": "3 + den",
+   "level": "Levels 6&ndash;19 &middot; balcony 91 sq ft",
+   "page": 27,
+   "half": "F",
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.582,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-28",
+   "type": "Townhouse",
+   "name": "Townhouse TH1",
+   "sqft": 1383,
+   "beds": "2 + den",
+   "level": "Two storeys &middot; ground level with loft",
+   "page": 28,
+   "half": "F",
+   "mask": [
+    [
+     0,
+     0,
+     0.62,
+     0.14
+    ],
+    [
+     0,
+     0,
+     0.3,
+     0.235
+    ],
+    [
+     0,
+     0,
+     0.07,
+     1
+    ],
+    [
+     0,
+     0.885,
+     1,
+     1
+    ]
+   ],
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.73,
+    "left": 0.0,
+    "right": 1.0
+   }
+  },
+  {
+   "slug": "xo-29",
+   "type": "Townhouse",
+   "name": "Townhouse TH2",
+   "sqft": 1135,
+   "beds": "2 + den",
+   "level": "Two storeys &middot; ground level with loft",
+   "page": 29,
+   "half": "F",
+   "mask": [
+    [
+     0,
+     0,
+     0.62,
+     0.14
+    ],
+    [
+     0,
+     0,
+     0.3,
+     0.235
+    ],
+    [
+     0,
+     0,
+     0.07,
+     1
+    ],
+    [
+     0,
+     0.885,
+     1,
+     1
+    ]
+   ],
+   "page_crop": {
+    "top": 0.0,
+    "bottom": 0.638,
+    "left": 0.0,
+    "right": 1.0
+   }
+  }
+ ]
+}
