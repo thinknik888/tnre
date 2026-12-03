@@ -141,8 +141,8 @@ def new_card(page, slug, pl, like, key):
     data = None
     if "openModal('" in like:
         data = ("    '%s': { building: %s, suite: %s, type: %s, size: '%s sq ft', exposure: %s, floors: %s, "
-                "price: %s, promo: null, savings: null, img: '%s.jpg', buildingUrl: '%s' }," % (
-                    key, js(tag), js(name), js(beds_label(pl)), sqft, js(rest), js(floors),
+                "floor: %s, view: %s, price: %s, promo: null, savings: null, img: '%s.jpg', buildingUrl: '%s' }," % (
+                    key, js(tag), js(name), js(beds_label(pl)), sqft, js(rest), js(floors), js(floors), js(rest),
                     js(B._money(price) if price else "Price on request"), base, href))
     return "\n".join(lines), data
 
@@ -209,7 +209,8 @@ def sync(page):
     for a, b, r in sorted(edits, key=lambda x: -x[0]):
         src = src[:a] + r + src[b:]
     # the page's plan data (for the pop-up): drop old entries, add new ones
-    if "const plans = {" in src:
+    pm = re.search(r"(?:const|var|let) plans = \{", src)
+    if pm:
         lines = src.split("\n")
         keep = []
         for ln in lines:
@@ -218,7 +219,7 @@ def sync(page):
                 continue
             keep.append(ln)
         src = "\n".join(keep)
-        src = src.replace("const plans = {", "const plans = {\n" + "\n".join(datas), 1)
+        src = re.sub(r"((?:const|var|let) plans = \{)", lambda m: m.group(1) + "\n" + "\n".join(datas), src, count=1)
     src = re.sub(r"\n(?:[ \t]*\n){2,}", "\n\n", src)      # no piles of blank lines where cards went
     open(path, "w", encoding="utf-8").write(src)
     return sum(len(v) for v in hits.values())
@@ -240,6 +241,110 @@ COMPACT = """
       .sqft-section { padding-top: 1.25rem; }
     }
     /* end compact-top */"""
+
+
+# building page and lead image for buildings without a rebuilt page (paths from neighbourhoods/)
+OLD_PAGES = {
+    "11 Yorkville": ("11-yorkville", "images/view-62.png"),
+    "King Toronto": ("king-toronto", "images/king-info-1.jpg"),
+    "King Toronto Penthouse": ("king-toronto-penthouse", "images/king-ph-13.jpg"),
+    "The Well": ("the-well", "images/the-well-exterior-signature.jpg"),
+    "Concord Canada House": ("concord-canada-house", "images/ch-sky-pool.jpg"),
+    "The Grand": ("the-grand", "images/the-grand-exterior.jpg"),
+    "Universal City East": ("universal-city-east", None),
+}
+SC_EXTRA = """<style>
+  .sc { --navy: #002244; border-bottom: 1px solid var(--border, #e5e0d6); }
+  .sc-photos .sc-cap b { color: #fff; }
+  .sc-photos .sc-cap span { color: rgba(255,255,255,0.85); }
+  .sc-photos .sc-cap i { color: #fff; }
+  .sc-proj-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+</style>
+<script>
+document.addEventListener('click', function (e) {
+  var s = e.target.closest('.sc-plans .sc-slide[data-card]'); if (!s) return;
+  e.preventDefault();
+  var c = document.querySelectorAll('.fp-card')[+s.getAttribute('data-card')]; if (c) c.click();
+});
+</script>
+"""
+
+
+def _strip(t):
+    return html.unescape(re.sub(r"<[^>]+>", "", t or "")).strip()
+
+
+def showcase(page, src):
+    """Two swipeable squares under the header: the projects, and a mix of their floor plans."""
+    cards = [c[2] for c in cards_in(src)]
+    groups = {}
+    for i, c in enumerate(cards):
+        t = re.sub(r"\s*(&middot;|·)\s*Combo$", "", tag_of(c))
+        groups.setdefault(t, []).append((i, c))
+    projects = []
+    for t, items in sorted(groups.items(), key=lambda kv: -len(kv[1])):
+        prices = [int(m.group(1)) for _, c in items for m in [re.search(r'data-price="(\d+)"', c)] if m and int(m.group(1)) > 0]
+        slug = TAGS.get(t) or TAGS.get(html.unescape(t)) or OLD_PAGES.get(html.unescape(t), (None,))[0]
+        if not slug:
+            continue
+        if slug in B.PROJECTS:
+            p = B.PROJECTS[slug]
+            img = B.picture(p["hero"], p["hero_alt"], "(max-width: 700px) 100vw, 50vw", B.CARD_W,
+                            cls="sc-proj-img", prefix="../buildings/images/towns/").replace("\n      ", "")
+        else:
+            f = OLD_PAGES[html.unescape(t)][1]
+            if not f:
+                continue
+            img = '<img class="sc-proj-img" src="%s" alt="%s" loading="lazy" decoding="async">' % (f, html.escape(html.unescape(t)))
+        count = len(items)
+        extra = []
+        if len(groups) <= 2 and slug in B.PROJECTS:
+            # one or two projects: their renderings fill the square instead of a lone slide
+            extra = [(B.picture(n, a, "(max-width: 700px) 100vw, 50vw", B.CARD_W, cls="sc-proj-img",
+                                prefix="../buildings/images/towns/").replace("\n      ", ""), a)
+                     for n, a in B.PROJECTS[slug].get("gallery", [])[:8]]
+        projects.append('      <a class="sc-slide" href="../buildings/%s.html">%s<div class="sc-cap"><b>%s</b>'
+                        '<span>%d floor plan%s</span><i>%s</i></div></a>' % (
+                            slug, img, t, count, "" if count == 1 else "s",
+                            ("From " + B._money(min(prices))) if prices else "Price on request"))
+        for pic, alt in extra:
+            projects.append('      <a class="sc-slide" href="../buildings/%s.html">%s<div class="sc-cap"><b>%s</b><span>%s</span></div></a>'
+                            % (slug, pic, t, alt))
+    # plans: clean drawings first, mid-size first within each project, then round-robin across projects
+    queues = []
+    for t, items in sorted(groups.items(), key=lambda kv: -len(kv[1])):
+        sq = sorted(int(re.search(r'data-sqft="(\d+)"', c).group(1) or 0) for _, c in items if re.search(r'data-sqft="(\d+)"', c))
+        mid = sq[len(sq) // 2] if sq else 0
+        clean = [x for x in items if "/images/plans/" in x[1]]
+        rest = [x for x in items if "/images/plans/" not in x[1]]
+        key = lambda x: abs(int((re.search(r'data-sqft="(\d+)"', x[1]) or re.search("()", "")).group(1) or 0) - mid)
+        queues.append(sorted(clean, key=key) + sorted(rest, key=key))
+    picked = []
+    while len(picked) < 18 and any(queues):
+        for q in queues:
+            if q and len(picked) < 18:
+                picked.append(q.pop(0))
+    slides = []
+    for i, c in picked:
+        pic = re.search(r"<picture>.*?</picture>", c, re.S)
+        if not pic:
+            continue
+        pic = re.sub(r'sizes="[^"]*"', 'sizes="(max-width: 700px) 100vw, 50vw"', pic.group(0))
+        price = _strip((re.search(r'class="fp-price">(.*?)</span>', c) or re.search("()", "")).group(1))
+        slides.append('      <a class="sc-slide" href="#" data-card="%d">%s<div class="sc-cap"><b>%s</b><span>%s</span><i>%s</i></div></a>' % (
+            i, pic, html.escape(_strip((re.search(r'class="fp-suite">(.*?)</div>', c) or re.search("()", "")).group(1))),
+            html.escape(html.unescape(tag_of(c))), html.escape(price)))
+    if not projects or not slides:
+        return ""
+    box = ('    <div class="sc-box %s">\n      <div class="sc-tag">%s</div><div class="sc-count">1 / %d</div>\n'
+           '      <div class="sc-track">\n%s\n      </div>\n'
+           '      <button type="button" class="sc-nav sc-prev" aria-label="Previous">&lsaquo;</button>'
+           '<button type="button" class="sc-nav sc-next" aria-label="Next">&rsaquo;</button>\n    </div>')
+    return ("<!-- nb-showcase:start -->\n"
+            '<section class="sc" aria-label="Projects and floor plans">\n  <div class="sc-grid">\n'
+            + box % ("sc-photos", ("Projects &middot; tap to view" if len(groups) > 2 else "Renderings &middot; tap for the building"), len(projects), "\n".join(projects)) + "\n"
+            + box % ("sc-plans", "Floor plans &middot; tap to enlarge", len(slides), "\n".join(slides)) + "\n"
+            + "  </div>\n</section>\n" + B.SHOWCASE_ASSETS + SC_EXTRA + "<!-- nb-showcase:end -->")
 
 
 def tidy(page):
@@ -264,6 +369,21 @@ def tidy(page):
             src = src[:src.rfind("\n", 0, a)] + COMPACT + src[b + len("/* end compact-top */"):]
         else:
             src = src.replace("</style>", COMPACT + "\n  </style>", 1)
+    if page.startswith("neighbourhoods/") and 'class="page-header"' in src and cards:
+        a, b = src.find("<!-- nb-showcase:start -->"), src.find("<!-- nb-showcase:end -->")
+        if a != -1:
+            src = src[:a] + src[b + len("<!-- nb-showcase:end -->"):].lstrip("\n")
+        block = showcase(page, src)
+        if block:
+            h = src.find('<div class="page-header">')
+            i, depth = h + 4, 1
+            while depth:
+                o, c = src.find("<div", i), src.find("</div>", i)
+                if o != -1 and o < c:
+                    depth, i = depth + 1, o + 4
+                else:
+                    depth, i = depth - 1, c + 6
+            src = src[:i] + "\n\n" + block + "\n" + src[i:].lstrip("\n")
     src = src.replace('class="nav-logo">CondosAround<span style="color:#002244;"></span>com</a>',
                       'class="nav-logo">Condos<em>Around</em></a>')
     if src != o:
