@@ -2500,7 +2500,7 @@ PROJECTS = {
                         ["Suite 2749", "3 bed", "5", "2,749", "214 sq ft", "South / West", "$6,799,900"],
                         ["Suite 2868", "3 bed", "5", "2,868", "198 sq ft", "North", "On request"],
                         ["Suite 2890", "3 bed + den", "4", "2,890", "214 sq ft", "South", "$6,524,900"],
-                        ["Suite 3679", "3 bed + den &middot; two levels", "13", "3,679", "925 sq ft", "North / West / South", "$23,999,900"],
+                        ["Suite 3679", "3 bed + den &middot; two levels", "13&ndash;14", "3,679", "925 sq ft", "North / West / South", "$23,999,900"],
                         ["Suite 4563", "3 bed", "5", "4,563", "361 sq ft", "North / East / South", "On request"],
                         ["Suite 5633", "3 bed", "5", "5,633", "420 sq ft", "South / West", "On request"],
                     ]),

@@ -33,7 +33,7 @@
    "name": "Suite 1333",
    "sqft": 1333,
    "beds": "2",
-   "level": "Floors 3&ndash;6 &middot; North &middot; 134 sq ft balcony",
+   "level": "Floors 3&ndash;4 &middot; North &middot; 134 sq ft balcony",
    "page": 2,
    "half": "F"
   },
@@ -53,7 +53,7 @@
    "name": "Suite 1535",
    "sqft": 1535,
    "beds": "2 + den",
-   "level": "Floors 3&ndash;6 &middot; North &middot; 64 sq ft balcony",
+   "level": "Floor 5 &middot; North &middot; 64 sq ft balcony",
    "page": 4,
    "half": "F"
   },
@@ -73,7 +73,7 @@
    "name": "Suite 1658",
    "sqft": 1658,
    "beds": "2 + den",
-   "level": "Floors 3 &amp; 4 &middot; North &middot; 104 sq ft balcony",
+   "level": "Floor 4 &middot; North &middot; 104 sq ft balcony",
    "page": 6,
    "half": "F"
   },
@@ -151,7 +151,7 @@
    "name": "Suite 2890",
    "sqft": 2890,
    "beds": "3 + den",
-   "level": "Floors 3&ndash;5 &middot; South &middot; 214 sq ft balcony",
+   "level": "Floor 4 &middot; South &middot; 214 sq ft balcony",
    "page": 13,
    "half": "F"
   },
