@@ -8,6 +8,7 @@
   <link rel="preload" as="image" type="image/avif" imagesizes="100vw" imagesrcset="../buildings/images/towns/square-one-hero-480.avif 480w, ../buildings/images/towns/square-one-hero-800.avif 800w, ../buildings/images/towns/square-one-hero-1280.avif 1280w, ../buildings/images/towns/square-one-hero-1920.avif 1920w">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
   <style>
+    em, i, cite { font-style: normal; } .nav-logo em, .footer-logo em, .logo em { font-style: italic; }
     :root { --gold: #c8a96e; --gold-light: #e8d5b0; --gold-pale: #f7f0e4; --white: #ffffff; --off-white: #faf8f4; --cream: #f3ede2; --text: #1a1a18; --text-mid: #4a4a46; --text-muted: #8a8a84; --border: rgba(200,169,110,0.2); }
     html, body { overflow-x: hidden; max-width: 100%; }
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -32,7 +33,7 @@
     .hero-nb-inner { position: relative; z-index: 2; width: 100%; padding: 2.25rem 3rem 1.9rem; }
     .hero-nb-eyebrow { font-size: 0.62rem; letter-spacing: 0.2em; text-transform: uppercase; color: #c9a84c; margin-bottom: 0.55rem; }
     .hero-nb-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.2rem, 4.4vw, 3.5rem); font-weight: 300; line-height: 1.0; color: #fff; margin-bottom: 0.65rem; }
-    .hero-nb-title em { font-style: italic; color: #e2c684; }
+    .hero-nb-title em { font-style: normal; color: #e2c684; }
     .hero-nb-desc { font-size: 0.94rem; line-height: 1.7; color: rgba(255,255,255,0.72); max-width: 620px; font-weight: 300; }
     .hero-nb-stats { display: flex; gap: 3.5rem; margin-top: 1.4rem; flex-wrap: wrap; }
     .hero-nb-stat-val { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; color: #e2c684; line-height: 1; }
@@ -43,7 +44,7 @@
     .cat-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; flex-wrap: wrap; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); margin-bottom: 2.75rem; }
     .cat-eyebrow { font-size: 0.64rem; letter-spacing: 0.2em; text-transform: uppercase; color: #c9a84c; margin-bottom: 0.6rem; }
     .cat-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 3.4vw, 3rem); font-weight: 300; line-height: 1.1; }
-    .cat-title em { font-style: italic; color: #002244; }
+    .cat-title em { font-style: normal; color: #002244; }
     .cat-sub { font-size: 0.9rem; line-height: 1.7; color: var(--text-mid); max-width: 560px; font-weight: 300; margin-top: 0.75rem; }
     .cat-count { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); white-space: nowrap; }
     .cat-count b { color: #002244; font-size: 1.5rem; font-family: 'Cormorant Garamond', serif; font-weight: 400; display: block; }
@@ -84,12 +85,12 @@
 
     .cta-strip { background: var(--text); padding: 4rem 3rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
     .cta-headline { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.6rem, 2.5vw, 2.4rem); font-weight: 300; color: var(--white); }
-    .cta-headline em { font-style: italic; color: var(--gold); }
+    .cta-headline em { font-style: normal; color: var(--gold); }
     .cta-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
     .btn-white { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; background: var(--white); color: var(--text); border: none; padding: 0.85rem 2rem; border-radius: 2px; font-family: 'Outfit', sans-serif; font-weight: 500; text-decoration: none; display: inline-block; }
     .btn-gold-outline { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); border: 1px solid var(--gold); padding: 0.85rem 2rem; border-radius: 2px; font-family: 'Outfit', sans-serif; text-decoration: none; display: inline-block; }
 
-    .disclaimer { padding: 2.25rem 3rem; background: var(--cream); font-size: 0.7rem; line-height: 1.75; color: var(--text-muted); font-style: italic; }
+    .disclaimer { padding: 2.25rem 3rem; background: var(--cream); font-size: 0.7rem; line-height: 1.75; color: var(--text-muted); font-style: normal; }
     footer { background: var(--text); border-top: 1px solid rgba(255,255,255,0.06); padding: 2rem 3rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; font-size: 0.72rem; color: rgba(255,255,255,0.3); }
     .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: rgba(255,255,255,0.5); }
     .footer-logo em { font-style: italic; color: var(--gold); opacity: 0.75; }

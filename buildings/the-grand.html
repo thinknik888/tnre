@@ -6,6 +6,7 @@
   <title>The Grand at Universal City &mdash; Floor Plans &amp; Suites | CondosAround.com</title>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
   <style>
+    em, i, cite { font-style: normal; } .nav-logo em, .footer-logo em, .logo em { font-style: italic; }
     :root { --gold: #c8a96e; --gold-light: #e8d5b0; --gold-pale: #f7f0e4; --white: #ffffff; --off-white: #faf8f4; --cream: #f3ede2; --text: #1a1a18; --text-mid: #4a4a46; --text-muted: #8a8a84; --border: rgba(200,169,110,0.2); }
     * { margin: 0; padding: 0; box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -22,12 +23,12 @@
     .hero-content { position: absolute; bottom: 3rem; left: 3rem; right: 3rem; color: var(--white); }
     .hero-eyebrow { font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 0.75rem; }
     .hero-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.5rem, 5vw, 4.5rem); font-weight: 300; line-height: 1.05; }
-    .hero-title em { font-style: italic; color: var(--gold-light); }
+    .hero-title em { font-style: normal; color: var(--gold-light); }
 
     .page-header { padding: 5rem 3rem 3rem; border-bottom: 1px solid var(--border); }
     .page-eyebrow { font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.75rem; }
     .page-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.5rem, 4vw, 4rem); font-weight: 300; line-height: 1.05; margin-bottom: 1rem; }
-    .page-title em { font-style: italic; color: var(--gold); }
+    .page-title em { font-style: normal; color: var(--gold); }
     .page-desc { font-size: 0.92rem; line-height: 1.8; color: var(--text-mid); max-width: 560px; font-weight: 300; margin-bottom: 2rem; }
     .page-stats { display: flex; gap: 3rem; margin-top: 2.5rem; }
     .stat-item .stat-val { font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: var(--gold); }
@@ -38,14 +39,14 @@
     .gallery-section { padding: 4rem 3rem; border-bottom: 1px solid var(--border); }
     .gallery-header { display: flex; align-items: baseline; gap: 1.5rem; margin-bottom: 2.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
     .gallery-title { font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 300; }
-    .gallery-title em { font-style: italic; color: var(--gold); }
+    .gallery-title em { font-style: normal; color: var(--gold); }
     .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
     .gallery-item img { width: 100%; height: 300px; object-fit: cover; display: block; }
 
     .sqft-section { padding: 4rem 3rem; border-bottom: 1px solid var(--border); }
     .sqft-header { display: flex; align-items: baseline; gap: 1.5rem; margin-bottom: 2.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
     .sqft-title { font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 300; }
-    .sqft-title em { font-style: italic; color: var(--gold); }
+    .sqft-title em { font-style: normal; color: var(--gold); }
     .sqft-count { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); }
 
     .fp-filters { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 2rem; }
@@ -94,7 +95,7 @@
 
     .cta-strip { background: var(--text); padding: 4rem 3rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
     .cta-headline { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.6rem, 2.5vw, 2.4rem); font-weight: 300; color: var(--white); }
-    .cta-headline em { font-style: italic; color: var(--gold); }
+    .cta-headline em { font-style: normal; color: var(--gold); }
     .cta-actions { display: flex; gap: 1rem; }
     .btn-white { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; background: var(--white); color: var(--text); border: none; padding: 0.85rem 2rem; border-radius: 2px; cursor: pointer; font-family: 'Outfit', sans-serif; font-weight: 500; text-decoration: none; display: inline-block; }
     .btn-gold-outline { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; background: none; color: var(--gold); border: 1px solid var(--gold); padding: 0.85rem 2rem; border-radius: 2px; cursor: pointer; font-family: 'Outfit', sans-serif; text-decoration: none; display: inline-block; }

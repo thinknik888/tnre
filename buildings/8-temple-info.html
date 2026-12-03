@@ -10,6 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" type="image/avif" media="(min-width: 701px) and (max-width: 1600px)" imagesizes="100vw" imagesrcset="images/towns/8-temple-hero-480.avif 480w, images/towns/8-temple-hero-800.avif 800w, images/towns/8-temple-hero-1280.avif 1280w, images/towns/8-temple-hero-1920.avif 1920w">
   <style>
+    em, i, cite { font-style: normal; } .nav-logo em, .footer-logo em, .logo em { font-style: italic; }
     :root { --navy: #002244; --navy-deep: #001a35; --gold: #c9a84c; --gold-soft: #e2c684;
              --white: #fff; --off-white: #faf8f4; --cream: #f3ede2; --text: #1a1a18;
              --text-mid: #4a4a46; --text-muted: #8a8a84; --border: rgba(0,34,68,0.13); }
@@ -44,7 +45,7 @@
                     border-radius: 2px; margin-bottom: 1rem; }
     .hero-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.4rem, 5.5vw, 4.4rem);
                    font-weight: 300; line-height: 1.02; color: #fff; margin-bottom: 0.7rem; }
-    .hero-tag { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.35rem; color: var(--gold-soft); margin-bottom: 0.9rem; }
+    .hero-tag { font-family: 'Cormorant Garamond', serif; font-style: normal; font-size: 1.35rem; color: var(--gold-soft); margin-bottom: 0.9rem; }
     .hero-addr { font-size: 0.88rem; color: rgba(255,255,255,0.62); }
     .hero-credit { position: absolute; right: 1rem; bottom: 0.45rem; z-index: 2; font-size: 0.56rem; color: rgba(255,255,255,0.32); }
     .hero-cta { display: inline-block; margin-top: 1.6rem; background: var(--gold); color: #17130a; text-decoration: none;
@@ -61,7 +62,7 @@
     section { padding: 4.5rem 3rem; border-bottom: 1px solid var(--border); }
     .sec-eyebrow { font-size: 0.63rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.7rem; }
     .sec-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.9rem, 3vw, 2.7rem); font-weight: 300; line-height: 1.12; margin-bottom: 1.75rem; }
-    .sec-title em { font-style: italic; color: var(--navy); }
+    .sec-title em { font-style: normal; color: var(--navy); }
 
     .overview { display: grid; grid-template-columns: 1.35fr 1fr; gap: 4rem; align-items: start; }
     .overview p { font-size: 1rem; line-height: 1.85; color: var(--text-mid); font-weight: 300; margin-bottom: 1.15rem; }
@@ -82,7 +83,7 @@
       table.dt th, table.dt td { padding: 0.75rem 0.6rem; font-size: 0.8rem; }
       table.dt thead th { font-size: 0.6rem; letter-spacing: 0.04em; }
     }
-    .tbl-note { font-size: 0.72rem; color: var(--text-muted); font-style: italic; line-height: 1.65; margin-top: 0.85rem; }
+    .tbl-note { font-size: 0.72rem; color: var(--text-muted); font-style: normal; line-height: 1.65; margin-top: 0.85rem; }
 
     .inc-list { list-style: none; }
     .inc-list li { position: relative; padding-left: 1.5rem; margin-bottom: 0.85rem; font-size: 0.92rem;
@@ -125,7 +126,7 @@
     .cta { background: var(--text); padding: 4rem 3rem; display: flex; align-items: center;
             justify-content: space-between; gap: 2rem; flex-wrap: wrap; border: none; }
     .cta-h { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.6rem, 2.5vw, 2.3rem); font-weight: 300; color: #fff; }
-    .cta-h em { font-style: italic; color: var(--gold); }
+    .cta-h em { font-style: normal; color: var(--gold); }
     .cta-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
     .btn-w { background: #fff; color: var(--text); padding: 0.85rem 2rem; border-radius: 2px; text-decoration: none;
               font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 500; }
@@ -133,7 +134,7 @@
               text-decoration: none; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; }
 
     .disclaimer { padding: 2.25rem 3rem; background: var(--cream); font-size: 0.7rem; line-height: 1.75;
-                   color: var(--text-muted); font-style: italic; border: none; }
+                   color: var(--text-muted); font-style: normal; border: none; }
     footer { background: var(--text); padding: 2rem 3rem; display: flex; justify-content: space-between;
               align-items: center; flex-wrap: wrap; gap: 1rem; font-size: 0.72rem; color: rgba(255,255,255,0.3); }
     .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: rgba(255,255,255,0.5); }

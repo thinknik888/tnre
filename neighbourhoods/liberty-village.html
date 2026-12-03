@@ -6,6 +6,7 @@
   <title>Liberty Village Condos & Floor Plans — CondosAround</title>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
   <style>
+    em, i, cite { font-style: normal; } .nav-logo em, .footer-logo em, .logo em { font-style: italic; }
     :root { --gold: #c8a96e; --gold-light: #e8d5b0; --gold-pale: #f7f0e4; --white: #ffffff; --off-white: #faf8f4; --cream: #f3ede2; --text: #1a1a18; --text-mid: #4a4a46; --text-muted: #8a8a84; --border: rgba(200,169,110,0.2); }
     html, body { overflow-x: hidden; max-width: 100%; }
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -20,7 +21,7 @@
     .page-header { padding: 5rem 3rem 3rem; border-bottom: 1px solid var(--border); }
     .page-eyebrow { font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; color: #002244; margin-bottom: 0.75rem; }
     .page-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.5rem, 4vw, 4rem); font-weight: 300; line-height: 1.05; margin-bottom: 1rem; }
-    .page-title em { font-style: italic; color: #002244; }
+    .page-title em { font-style: normal; color: #002244; }
     .page-desc { font-size: 0.95rem; line-height: 1.75; color: var(--text-mid); max-width: 560px; font-weight: 300; }
     .page-stats { display: flex; gap: 3rem; margin-top: 2.5rem; }
     .stat-val {color: #002244; }
@@ -87,7 +88,7 @@
     .btn-full-outline { display: block; text-align: center; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; background: none; color: var(--text-mid); border: 1px solid var(--border); padding: 0.85rem; border-radius: 2px; cursor: pointer; font-family: 'Outfit', sans-serif; text-decoration: none; }
     .cta-strip { background: var(--text); padding: 4rem 3rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
     .cta-headline { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.6rem, 2.5vw, 2.4rem); font-weight: 300; color: var(--white); }
-    .cta-headline em { font-style: italic; color: #002244; }
+    .cta-headline em { font-style: normal; color: #002244; }
     .cta-actions { display: flex; gap: 1rem; }
     .btn-white { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; background: var(--white); color: var(--text); border: none; padding: 0.85rem 2rem; border-radius: 2px; cursor: pointer; font-family: 'Outfit', sans-serif; font-weight: 500; text-decoration: none; display: inline-block; }
     .btn-gold-outline {color: #002244; border: 1px solid var(--gold); padding: 0.85rem 2rem; border-radius: 2px; cursor: pointer; font-family: 'Outfit', sans-serif; text-decoration: none; display: inline-block; }
@@ -96,7 +97,7 @@
     .footer-logo em { font-style: italic; color: #002244; }
     .fp-price s { color: var(--text-muted); font-weight: 300; }
     .fp-price-promo { color: #002244; font-weight: 500; }
-    .fp-offers { font-size: 0.68rem; color: var(--text-muted); font-style: italic; text-align: right; margin-top: 0.3rem; display: block; }
+    .fp-offers { font-size: 0.68rem; color: var(--text-muted); font-style: normal; text-align: right; margin-top: 0.3rem; display: block; }
     @media (max-width: 900px) { nav { padding: 1rem 1.5rem; } .page-header, .sqft-section { padding: 3rem 1.5rem; } .fp-grid { grid-template-columns: repeat(2, 1fr); } .modal { width: 100%; height: 100vh; border-radius: 0; } .modal-body { grid-template-columns: 1fr; overflow-y: auto; -webkit-overflow-scrolling: touch; } .modal-image { min-height: 300px; border-bottom: 1px solid var(--border); } .modal-details { border-left: none; overflow-y: visible; min-height: 0; } .cta-strip { padding: 3rem 1.5rem; } footer { padding: 1.5rem; } }
     @media (max-width: 600px) { .fp-grid { grid-template-columns: 1fr; } .page-stats { gap: 1.5rem; flex-wrap: wrap; } }
       @media(max-width:768px){.nav-logo{display:none!important;}nav a[href*="stats"]{display:none!important;}.nav-link:not([href*="saved"]){display:none!important;}}
@@ -194,7 +195,7 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
       <button class="fp-filter-btn" data-price-filter="4000000-999999999">$4M+</button>
     </div>
   </div>
-  <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:2rem; font-style:italic;">HST is included in the purchase price. All suites qualify for the <span style="color:#002244;"></span>.</div>
+  <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:2rem; font-style: normal;">HST is included in the purchase price. All suites qualify for the <span style="color:#002244;"></span>.</div>
 
   <div class="fp-grid" id="fp-grid">
     <div class="fp-card" data-price="589900" data-sqft="477" data-closing="2029" onclick="openModal('t-1')">
@@ -550,7 +551,7 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 
 <!-- LOCATION -->
 <div style="padding:4rem 3rem; background:#1e1c18; color:#f0ede6;">
-  <div style="font-family:'Cormorant Garamond',serif; font-size:2rem; font-weight:300; font-style:italic; color:#002244; margin-bottom:2rem;">The neighbourhood</div>
+  <div style="font-family:'Cormorant Garamond',serif; font-size:2rem; font-weight:300; font-style: normal; color:#002244; margin-bottom:2rem;">The neighbourhood</div>
   <div style="display:grid; grid-template-columns:1fr; gap:1px;">
     
     <div style="background:#2a2825; padding:2rem; border-radius:8px;">
@@ -707,10 +708,10 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
     var priceEl = document.getElementById('m-price');
     if (p.rebate) {
       var html = (p.promo ? '<s>' + p.price + '</s> <span class="promo">' + p.promo + '</span>' : p.price) + '<span style="display:block;font-size:0.9rem;color:#002244;font-weight:600;margin-top:3px;"><span style="color:var(--text-muted);font-weight:400;font-size:0.68rem;">Net of HST rebate </span>' + p.rebate + '</span>';
-      if (p.openOffers) html += '<span style="display:block;font-size:0.68rem;color:var(--text-muted);font-style:italic;margin-top:3px;">Open to offers</span>';
+      if (p.openOffers) html += '<span style="display:block;font-size:0.68rem;color:var(--text-muted);font-style: normal;margin-top:3px;">Open to offers</span>';
       priceEl.innerHTML = html;
     } else if (p.openOffers) {
-      priceEl.innerHTML = p.price + '<span style="display:block;font-size:0.68rem;color:var(--text-muted);font-style:italic;margin-top:3px;">Open to offers</span>';
+      priceEl.innerHTML = p.price + '<span style="display:block;font-size:0.68rem;color:var(--text-muted);font-style: normal;margin-top:3px;">Open to offers</span>';
     } else {
       priceEl.textContent = p.price;
     }

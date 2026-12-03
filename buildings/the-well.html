@@ -6,6 +6,7 @@
   <title>The Well — Building Page · CondosAround</title>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
   <style>
+    em, i, cite { font-style: normal; } .nav-logo em, .footer-logo em, .logo em { font-style: italic; }
     :root { --gold: #c8a96e; --gold-light: #e8d5b0; --gold-pale: #f7f0e4; --white: #ffffff; --off-white: #faf8f4; --cream: #f3ede2; --text: #1a1a18; --text-mid: #4a4a46; --text-muted: #8a8a84; --border: rgba(200,169,110,0.2); }
     * { margin: 0; padding: 0; box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -23,7 +24,7 @@
     .hero-content { position: relative; z-index: 1; padding: 4rem 3rem; max-width: 640px; }
     .building-eyebrow { font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.75rem; }
     .building-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.8rem, 5vw, 4.5rem); font-weight: 300; line-height: 1.05; margin-bottom: 0.75rem; color: var(--white); }
-    .building-title em { font-style: italic; color: var(--gold); }
+    .building-title em { font-style: normal; color: var(--gold); }
     .building-address { font-size: 0.85rem; color: rgba(255,255,255,0.5); margin-bottom: 1.5rem; }
     .building-desc { font-size: 0.9rem; line-height: 1.8; color: rgba(255,255,255,0.65); font-weight: 300; margin-bottom: 2rem; }
     .building-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
@@ -57,7 +58,7 @@
     .series-section { padding: 4rem 3rem; border-bottom: 1px solid var(--border); }
     .series-header { margin-bottom: 2.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
     .series-title { font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 300; margin-bottom: 0.5rem; }
-    .series-title em { font-style: italic; color: var(--gold); }
+    .series-title em { font-style: normal; color: var(--gold); }
     .series-desc { font-size: 0.88rem; color: var(--text-mid); line-height: 1.7; max-width: 600px; font-weight: 300; }
     .fp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
     .fp-card { background: var(--white); cursor: pointer; transition: background 0.2s; }
@@ -97,7 +98,7 @@
     /* CTA STRIP */
     .cta-strip { background: var(--text); padding: 4rem 3rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
     .cta-headline { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.6rem, 2.5vw, 2.4rem); font-weight: 300; color: var(--white); }
-    .cta-headline em { font-style: italic; color: var(--gold); }
+    .cta-headline em { font-style: normal; color: var(--gold); }
     .cta-actions { display: flex; gap: 1rem; }
     .btn-white { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; background: var(--white); color: var(--text); border: none; padding: 0.85rem 2rem; border-radius: 2px; cursor: pointer; font-family: 'Outfit', sans-serif; font-weight: 500; text-decoration: none; display: inline-block; }
     .btn-gold-outline { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; background: none; color: var(--gold); border: 1px solid var(--gold); padding: 0.85rem 2rem; border-radius: 2px; cursor: pointer; font-family: 'Outfit', sans-serif; text-decoration: none; display: inline-block; }
@@ -108,7 +109,7 @@
     .retail-section { background: #1e1c18; padding: 5rem 3rem; }
     .retail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; }
     .retail-block h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; font-weight: 300; color: var(--white); margin-bottom: 1rem; }
-    .retail-block h3 em { font-style: italic; color: var(--gold); }
+    .retail-block h3 em { font-style: normal; color: var(--gold); }
     .retail-block p { font-size: 0.9rem; line-height: 1.8; color: rgba(255,255,255,0.55); font-weight: 300; }
     @media (max-width: 900px) {
       nav, .gallery-section, .series-section, .retail-section, .stats-section { padding-left: 1.5rem; padding-right: 1.5rem; }

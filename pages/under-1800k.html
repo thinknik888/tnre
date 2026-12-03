@@ -7,6 +7,7 @@
   <meta name="description" content="Browse all pre-construction condo floor plans under $1.8M qualifying for the HST new housing rebate." />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
   <style>
+    em, i, cite { font-style: normal; } .nav-logo em, .footer-logo em, .logo em { font-style: italic; }
     :root { --gold: #c8a96e; --gold-light: #e8d5b0; --gold-pale: #f7f0e4; --white: #ffffff; --off-white: #faf8f4; --cream: #f3ede2; --text: #1a1a18; --text-mid: #4a4a46; --text-muted: #8a8a84; --border: rgba(200,169,110,0.2); }
     html, body { overflow-x: hidden; max-width: 100%; }
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -21,7 +22,7 @@
     .page-header { padding: 5rem 3rem 3rem; border-bottom: 1px solid var(--border); }
     .page-eyebrow { font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; color: #002244; margin-bottom: 0.75rem; }
     .page-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.5rem, 4vw, 4rem); font-weight: 300; line-height: 1.05; margin-bottom: 1rem; }
-    .page-title em { font-style: italic; color: #002244; }
+    .page-title em { font-style: normal; color: #002244; }
     .page-desc { font-size: 0.95rem; line-height: 1.75; color: var(--text-mid); max-width: 560px; font-weight: 300; }
     .page-stats { display: flex; gap: 3rem; margin-top: 2.5rem; }
     .stat-val {color: #002244; }
@@ -80,10 +81,10 @@
     .modal-cta-text { font-size: 0.78rem; color: var(--text-muted); margin-bottom: 1rem; line-height: 1.5; }
     .btn-full { display: block; text-align: center; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; background: #002244; color: var(--white); border: none; padding: 0.85rem; border-radius: 2px; cursor: pointer; font-family: 'Outfit', sans-serif; text-decoration: none; margin-bottom: 0.75rem; }
     .btn-full-outline { display: block; text-align: center; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; background: none; color: var(--text-mid); border: 1px solid var(--border); padding: 0.85rem; border-radius: 2px; cursor: pointer; font-family: 'Outfit', sans-serif; text-decoration: none; }
-    .no-results { grid-column: 1 / -1; text-align: center; padding: 4rem 2rem; font-size: 0.95rem; color: var(--text-muted); font-style: italic; display: none; }
+    .no-results { grid-column: 1 / -1; text-align: center; padding: 4rem 2rem; font-size: 0.95rem; color: var(--text-muted); font-style: normal; display: none; }
     .cta-strip { background: var(--text); padding: 4rem 3rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
     .cta-headline { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.6rem, 2.5vw, 2.4rem); font-weight: 300; color: var(--white); }
-    .cta-headline em { font-style: italic; color: #002244; }
+    .cta-headline em { font-style: normal; color: #002244; }
     .btn-white { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; background: var(--white); color: var(--text); border: none; padding: 0.85rem 2rem; border-radius: 2px; cursor: pointer; font-family: 'Outfit', sans-serif; font-weight: 500; text-decoration: none; display: inline-block; }
     .btn-gold-outline {color: #002244; border: 1px solid var(--gold); padding: 0.85rem 2rem; border-radius: 2px; cursor: pointer; font-family: 'Outfit', sans-serif; text-decoration: none; display: inline-block; }
     footer { background: var(--text); border-top: 1px solid rgba(255,255,255,0.06); padding: 2rem 3rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; font-size: 0.72rem; color: rgba(255,255,255,0.3); }
@@ -186,7 +187,7 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
       <button class="fp-filter-btn" data-price-filter="1200000-1800000">$1.2M &ndash; $1.8M</button>
     </div>
   </div>
-  <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:2rem; font-style:italic;">All suites qualify for the <span style="color:#002244;"></span>. Rebate price = listed price × 0.90.</div>
+  <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:2rem; font-style: normal;">All suites qualify for the <span style="color:#002244;"></span>. Rebate price = listed price × 0.90.</div>
 
   <div class="fp-grid" id="fp-grid">
     <div class="fp-card" data-building="Exhale Residences" data-closing="2026" data-sqft="1515" data-price="1666500">

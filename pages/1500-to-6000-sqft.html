@@ -7,6 +7,7 @@
   <meta name="description" content="Larger floor plans across the city, 1,500 sq ft to 6,000 sq ft." />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
   <style>
+    em, i, cite { font-style: normal; } .nav-logo em, .footer-logo em, .logo em { font-style: italic; }
     :root { --gold: #c8a96e; --gold-light: #e8d5b0; --gold-pale: #f7f0e4; --white: #ffffff; --off-white: #faf8f4; --cream: #f3ede2; --text: #1a1a18; --text-mid: #4a4a46; --text-muted: #8a8a84; --border: rgba(200,169,110,0.2); --navy: #002244; }
     html, body { overflow-x: hidden; max-width: 100%; }
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -27,7 +28,7 @@
     .hero-content { position: relative; z-index: 3; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2rem; color: #fff; }
     .hero-eyebrow { font-size: 0.7rem; letter-spacing: 0.24em; text-transform: uppercase; color: rgba(255,255,255,0.78); margin-bottom: 1.25rem; }
     .hero-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.6rem, 5.5vw, 5rem); font-weight: 300; line-height: 1.05; margin-bottom: 0.9rem; max-width: 1000px; }
-    .hero-title em { font-style: italic; color: var(--gold); }
+    .hero-title em { font-style: normal; color: var(--gold); }
     .hero-sub { font-size: clamp(0.95rem, 1.4vw, 1.1rem); color: rgba(255,255,255,0.85); max-width: 640px; line-height: 1.6; font-weight: 300; }
 
     .hst-note { background: #f7f0e4; border-bottom: 1px solid rgba(184,154,86,0.25); padding: 1rem 3rem; font-size: 0.82rem; color: #6b6357; line-height: 1.6; }
@@ -91,11 +92,11 @@
     .btn-full { display: block; text-align: center; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; background: var(--navy); color: var(--white); border: none; padding: 0.85rem; border-radius: 2px; cursor: pointer; font-family: 'Outfit', sans-serif; text-decoration: none; margin-bottom: 0.75rem; }
     .btn-full-outline { display: block; text-align: center; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; background: none; color: var(--text-mid); border: 1px solid var(--border); padding: 0.85rem; border-radius: 2px; cursor: pointer; font-family: 'Outfit', sans-serif; text-decoration: none; }
 
-    .no-results { grid-column: 1 / -1; text-align: center; padding: 4rem 2rem; font-size: 0.95rem; color: var(--text-muted); font-style: italic; display: none; }
+    .no-results { grid-column: 1 / -1; text-align: center; padding: 4rem 2rem; font-size: 0.95rem; color: var(--text-muted); font-style: normal; display: none; }
 
     .cta-strip { background: var(--text); padding: 4rem 3rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
     .cta-headline { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.6rem, 2.5vw, 2.4rem); font-weight: 300; color: var(--white); }
-    .cta-headline em { font-style: italic; color: var(--gold); }
+    .cta-headline em { font-style: normal; color: var(--gold); }
     .btn-white { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; background: var(--white); color: var(--text); border: none; padding: 0.85rem 2rem; border-radius: 2px; cursor: pointer; font-family: 'Outfit', sans-serif; font-weight: 500; text-decoration: none; display: inline-block; }
     .btn-gold-outline { color: var(--gold); border: 1px solid var(--gold); padding: 0.85rem 2rem; border-radius: 2px; cursor: pointer; font-family: 'Outfit', sans-serif; text-decoration: none; display: inline-block; }
     footer { background: var(--text); border-top: 1px solid rgba(255,255,255,0.06); padding: 2rem 3rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; font-size: 0.72rem; color: rgba(255,255,255,0.3); }

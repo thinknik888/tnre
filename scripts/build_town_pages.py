@@ -3309,7 +3309,7 @@ PLANS_CSS = """
     .plan-chip { border: 1px solid #d9d2c2; background: #fff; border-radius: 999px; padding: 0.45rem 0.9rem; font: inherit;
                  font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; color: var(--text-mid); }
     .plan-chip.is-on { background: var(--navy); color: #fff; border-color: var(--navy); }
-    .plans-state { font-size: 0.74rem; color: var(--text-muted); font-style: italic; }
+    .plans-state { font-size: 0.74rem; color: var(--text-muted); font-style: normal; }
     .plan-jump { border: 1px solid var(--gold); color: var(--navy); background: #fff; border-radius: 999px; padding: 0.45rem 0.9rem;
                  font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; margin-left: 0.5rem; }
     .plan-jump:hover { background: var(--gold); color: #17130a; }
@@ -3511,8 +3511,8 @@ PLANS_JS = r"""<script>
 
 SHOWCASE_ASSETS = """<style>
   .sc { padding: 2.5rem 3rem; }
-  .sc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; max-width: 1240px; margin: 0 auto; }
-  .sc-box { position: relative; aspect-ratio: 1 / 1; border-radius: 6px; overflow: hidden; background: #fff;
+  .sc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .sc-box { position: relative; aspect-ratio: 4 / 3; max-height: 78vh; border-radius: 6px; overflow: hidden; background: #fff;
             border: 1px solid var(--border); }
   .sc-track { display: flex; height: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
               -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
@@ -3936,6 +3936,7 @@ TEMPLATE = """<!DOCTYPE html>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />{hero_preload}
   <style>
+    em, i, cite {{ font-style: normal; }} .nav-logo em, .footer-logo em, .logo em {{ font-style: italic; }}
     :root {{ --navy: #002244; --navy-deep: #001a35; --gold: #c9a84c; --gold-soft: #e2c684;
              --white: #fff; --off-white: #faf8f4; --cream: #f3ede2; --text: #1a1a18;
              --text-mid: #4a4a46; --text-muted: #8a8a84; --border: rgba(0,34,68,0.13); }}
@@ -3972,7 +3973,7 @@ TEMPLATE = """<!DOCTYPE html>
     .hero-status.live {{ background: rgba(0,34,68,0.92); color: #fff; }}
     .hero-title {{ font-family: 'Cormorant Garamond', serif; font-size: clamp(2.4rem, 5.5vw, 4.4rem);
                    font-weight: 300; line-height: 1.02; color: #fff; margin-bottom: 0.7rem; }}
-    .hero-tag {{ font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.35rem; color: var(--gold-soft); margin-bottom: 0.9rem; }}
+    .hero-tag {{ font-family: 'Cormorant Garamond', serif; font-style: normal; font-weight: 500; font-size: 1.45rem; line-height: 1.35; color: #fff; text-shadow: 0 1px 12px rgba(0,0,0,0.55); margin-bottom: 0.9rem; }}
     .hero-addr {{ font-size: 0.88rem; color: rgba(255,255,255,0.62); }}
     .hero-credit {{ position: absolute; right: 1rem; bottom: 0.45rem; z-index: 2; font-size: 0.56rem; color: rgba(255,255,255,0.32); }}
 
@@ -4034,7 +4035,7 @@ TEMPLATE = """<!DOCTYPE html>
     section {{ padding: 4.5rem 3rem; border-bottom: 1px solid var(--border); }}
     .sec-eyebrow {{ font-size: 0.63rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.7rem; }}
     .sec-title {{ font-family: 'Cormorant Garamond', serif; font-size: clamp(1.9rem, 3vw, 2.7rem); font-weight: 300; line-height: 1.12; margin-bottom: 1.75rem; }}
-    .sec-title em {{ font-style: italic; color: var(--navy); }}
+    .sec-title em {{ font-style: normal; color: var(--navy); }}
 
     .overview {{ display: grid; grid-template-columns: 1.35fr 1fr; gap: 4rem; align-items: start; }}
     .overview p {{ font-size: 1rem; line-height: 1.85; color: var(--text-mid); font-weight: 300; margin-bottom: 1.15rem; }}
@@ -4063,7 +4064,7 @@ TEMPLATE = """<!DOCTYPE html>
       table.dt.compact td.num {{ white-space: normal; }}
       table.dt.compact tr.grp td {{ font-size: 0.6rem; }}
     }}
-    .tbl-note {{ font-size: 0.72rem; color: var(--text-muted); font-style: italic; line-height: 1.65; margin-top: 0.85rem; }}
+    .tbl-note {{ font-size: 0.72rem; color: var(--text-muted); font-style: normal; line-height: 1.65; margin-top: 0.85rem; }}
     .plans-link {{ margin-top: 1.5rem; }}
     .plans-link a {{ font-size: 0.72rem; letter-spacing: 0.11em; text-transform: uppercase;
                      color: var(--navy); text-decoration: none; border-bottom: 1px solid var(--gold); padding-bottom: 3px; }}
@@ -4081,7 +4082,7 @@ TEMPLATE = """<!DOCTYPE html>
     .dep-when {{ color: var(--text-muted); }}
     .dep-amt {{ color: var(--navy); font-weight: 600; text-align: right; }}
     .dep-amt .dim {{ color: var(--text-muted); font-weight: 300; font-size: 0.78rem; }}
-    .dep-foot {{ font-size: 0.72rem; color: var(--text-muted); font-style: italic; line-height: 1.65;
+    .dep-foot {{ font-size: 0.72rem; color: var(--text-muted); font-style: normal; line-height: 1.65;
                  margin-top: 1.1rem; padding-top: 1.1rem; border-top: 1px solid var(--border); }}
 
     .dx-intro {{ font-size: 1rem; line-height: 1.8; color: var(--text-mid); font-weight: 300; max-width: 640px; margin: -0.5rem 0 2.25rem; }}
@@ -4144,7 +4145,7 @@ TEMPLATE = """<!DOCTYPE html>
     .cta {{ background: var(--text); padding: 4rem 3rem; display: flex; align-items: center;
             justify-content: space-between; gap: 2rem; flex-wrap: wrap; border: none; }}
     .cta-h {{ font-family: 'Cormorant Garamond', serif; font-size: clamp(1.6rem, 2.5vw, 2.3rem); font-weight: 300; color: #fff; }}
-    .cta-h em {{ font-style: italic; color: var(--gold); }}
+    .cta-h em {{ font-style: normal; color: var(--gold); }}
     .cta-actions {{ display: flex; gap: 1rem; flex-wrap: wrap; }}
     .btn-w {{ background: #fff; color: var(--text); padding: 0.85rem 2rem; border-radius: 2px; text-decoration: none;
               font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 500; }}
@@ -4152,7 +4153,7 @@ TEMPLATE = """<!DOCTYPE html>
               text-decoration: none; font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; }}
 
     .disclaimer {{ padding: 2.25rem 3rem; background: var(--cream); font-size: 0.7rem; line-height: 1.75;
-                   color: var(--text-muted); font-style: italic; border: none; }}
+                   color: var(--text-muted); font-style: normal; border: none; }}
     footer {{ background: var(--text); padding: 2rem 3rem; display: flex; justify-content: space-between;
               align-items: center; flex-wrap: wrap; gap: 1rem; font-size: 0.72rem; color: rgba(255,255,255,0.3); }}
     .footer-logo {{ font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: rgba(255,255,255,0.5); }}

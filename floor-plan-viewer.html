@@ -13,6 +13,7 @@
   <title>Floor Plan · CondosAround</title>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <style>
+    em, i, cite { font-style: normal; } .nav-logo em, .footer-logo em, .logo em { font-style: italic; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     :root { --navy: #002244; --backdrop: #0a0f1a; --muted: rgba(255,255,255,0.55); --line: rgba(255,255,255,0.08); }
     html, body {
@@ -26,7 +27,7 @@
 
     header { display: flex; align-items: center; justify-content: space-between; padding: 1rem 1.5rem; background: var(--navy); border-bottom: 1px solid var(--line); position: fixed; inset: 0 0 auto 0; z-index: 10; }
     .brand { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; color: #fff; text-decoration: none; letter-spacing: 0.02em; }
-    .brand span { font-style: italic; color: #c9a84c; }
+    .brand span { font-style: normal; color: #c9a84c; }
     .contact { font-size: 0.85rem; color: rgba(255,255,255,0.82); letter-spacing: 0.04em; text-align: center; flex: 1; }
     .back-link { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.72); text-decoration: none; padding: 0.5rem 0.9rem; border: 1px solid rgba(255,255,255,0.22); border-radius: 999px; transition: color 0.2s, border-color 0.2s; white-space: nowrap; }
     .back-link:hover { color: #fff; border-color: rgba(255,255,255,0.5); }
@@ -54,7 +55,7 @@
     /* Transparent overlay — ignored by pointer events, purely defensive stacking. */
     .shield { position: absolute; inset: 0; background: transparent; pointer-events: none; }
 
-    footer { position: fixed; inset: auto 0 0 0; background: rgba(10,15,26,0.96); border-top: 1px solid var(--line); padding: 0.75rem 1.5rem; font-size: 0.82rem; color: var(--muted); text-align: center; letter-spacing: 0.02em; z-index: 10; font-family: 'Cormorant Garamond', serif; font-style: italic; }
+    footer { position: fixed; inset: auto 0 0 0; background: rgba(10,15,26,0.96); border-top: 1px solid var(--line); padding: 0.75rem 1.5rem; font-size: 0.82rem; color: var(--muted); text-align: center; letter-spacing: 0.02em; z-index: 10; font-family: 'Cormorant Garamond', serif; font-style: normal; }
     #caption { display: inline-block; max-width: 90vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
     .error { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 2rem; text-align: center; gap: 1rem; background: var(--backdrop); }

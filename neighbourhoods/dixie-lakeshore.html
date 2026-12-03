@@ -7,6 +7,7 @@
   <link rel="preload" as="image" type="image/avif" imagesizes="100vw" imagesrcset="../buildings/images/towns/pier-house-hero-480.avif 480w, ../buildings/images/towns/pier-house-hero-800.avif 800w, ../buildings/images/towns/pier-house-hero-1280.avif 1280w, ../buildings/images/towns/pier-house-hero-1920.avif 1920w">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
   <style>
+    em, i, cite { font-style: normal; } .nav-logo em, .footer-logo em, .logo em { font-style: italic; }
     :root { --gold: #c8a96e; --gold-light: #e8d5b0; --gold-pale: #f7f0e4; --white: #ffffff; --off-white: #faf8f4; --cream: #f3ede2; --text: #1a1a18; --text-mid: #4a4a46; --text-muted: #8a8a84; --border: rgba(200,169,110,0.2); }
     html, body { overflow-x: hidden; max-width: 100%; }
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -21,7 +22,7 @@
     .page-header { padding: 5rem 3rem 3rem; border-bottom: 1px solid var(--border); }
     .page-eyebrow { font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; color: #002244; margin-bottom: 0.75rem; }
     .page-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.5rem, 4vw, 4rem); font-weight: 300; line-height: 1.05; margin-bottom: 1rem; }
-    .page-title em { font-style: italic; color: #002244; }
+    .page-title em { font-style: normal; color: #002244; }
     .page-desc { font-size: 0.95rem; line-height: 1.75; color: var(--text-mid); max-width: 560px; font-weight: 300; }
     .page-stats { display: flex; gap: 3rem; margin-top: 2.5rem; }
     .stat-val {color: #002244; }
@@ -60,7 +61,7 @@
     .fp-rebate-label { font-weight: 300; color: var(--text-muted); }
     .fp-price s { color: var(--text-muted); font-weight: 300; }
     .fp-price-promo { color: #002244; font-weight: 500; }
-    .fp-offers { font-size: 0.68rem; color: var(--text-muted); font-style: italic; text-align: right; margin-top: 0.3rem; display: block; }
+    .fp-offers { font-size: 0.68rem; color: var(--text-muted); font-style: normal; text-align: right; margin-top: 0.3rem; display: block; }
     .fp-badge {color: #002244; background: rgba(184,154,86,0.1); padding: 0.2rem 0.6rem; border-radius: 2px; margin-top: 0.4rem; display: inline-block; letter-spacing: 0.02em; }
     .fp-view-building { display: block; font-size: 0.65rem; letter-spacing: 0.08em; text-transform: uppercase; color: #002244; text-decoration: none; margin-top: 0.5rem; transition: color 0.2s; }
     .fp-view-building:hover { color: var(--text); }
@@ -88,7 +89,7 @@
 
     .cta-strip { background: var(--text); padding: 4rem 3rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
     .cta-headline { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.6rem, 2.5vw, 2.4rem); font-weight: 300; color: var(--white); }
-    .cta-headline em { font-style: italic; color: #002244; }
+    .cta-headline em { font-style: normal; color: #002244; }
     .cta-actions { display: flex; gap: 1rem; }
     .btn-white { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; background: var(--white); color: var(--text); border: none; padding: 0.85rem 2rem; border-radius: 2px; cursor: pointer; font-family: 'Outfit', sans-serif; font-weight: 500; text-decoration: none; display: inline-block; }
     .btn-gold-outline {color: #002244; border: 1px solid var(--gold); padding: 0.85rem 2rem; border-radius: 2px; cursor: pointer; font-family: 'Outfit', sans-serif; text-decoration: none; display: inline-block; }
@@ -119,7 +120,7 @@
     .hero-nb-inner { position: relative; z-index: 2; width: 100%; padding: 5rem 3rem 2.75rem; }
     .hero-nb-eyebrow { font-size: 0.66rem; letter-spacing: 0.2em; text-transform: uppercase; color: #c9a84c; margin-bottom: 1rem; }
     .hero-nb-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.75rem, 6vw, 5rem); font-weight: 300; line-height: 1.0; color: #fff; margin-bottom: 1.1rem; }
-    .hero-nb-title em { font-style: italic; color: #e2c684; }
+    .hero-nb-title em { font-style: normal; color: #e2c684; }
     .hero-nb-desc { font-size: 1rem; line-height: 1.75; color: rgba(255,255,255,0.72); max-width: 620px; font-weight: 300; }
     .hero-nb-stats { display: flex; gap: 3.5rem; margin-top: 2.5rem; flex-wrap: wrap; }
     .hero-nb-stat-val { font-family: 'Cormorant Garamond', serif; font-size: 2.1rem; color: #e2c684; line-height: 1; }
@@ -139,7 +140,7 @@
     .cat-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; flex-wrap: wrap; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); margin-bottom: 2.75rem; }
     .cat-eyebrow { font-size: 0.64rem; letter-spacing: 0.2em; text-transform: uppercase; color: #c9a84c; margin-bottom: 0.6rem; }
     .cat-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 3.4vw, 3rem); font-weight: 300; line-height: 1.1; }
-    .cat-title em { font-style: italic; color: #002244; }
+    .cat-title em { font-style: normal; color: #002244; }
     .cat-sub { font-size: 0.9rem; line-height: 1.7; color: var(--text-mid); max-width: 520px; font-weight: 300; margin-top: 0.75rem; }
     .cat-count { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); white-space: nowrap; }
     .cat-count b { color: #002244; font-size: 1.5rem; font-family: 'Cormorant Garamond', serif; font-weight: 400; display: block; }
@@ -176,8 +177,8 @@
     /* compare table */
     .cmp-wrap { margin-top: 3.5rem; }
     .cmp-title { font-family: 'Cormorant Garamond', serif; font-size: 1.75rem; font-weight: 300; margin-bottom: 0.4rem; }
-    .cmp-title em { font-style: italic; color: #002244; }
-    .cmp-sub { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 1.75rem; font-style: italic; }
+    .cmp-title em { font-style: normal; color: #002244; }
+    .cmp-sub { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 1.75rem; font-style: normal; }
     .cmp-scroll { overflow-x: auto; border: 1px solid #e8e4dc; border-radius: 10px; background: var(--white); }
     table.cmp { width: 100%; border-collapse: collapse; min-width: 780px; font-size: 0.84rem; }
     table.cmp th, table.cmp td { text-align: left; padding: 0.95rem 1.25rem; border-bottom: 1px solid #efebe2; vertical-align: top; }
@@ -190,7 +191,7 @@
     table.cmp .hi { color: #002244; font-weight: 600; }
     table.cmp .cmp-best { position: relative; }
     table.cmp .cmp-best::after { content: 'Lowest'; margin-left: 0.5rem; font-size: 0.55rem; letter-spacing: 0.1em; text-transform: uppercase; color: #c9a84c; border: 1px solid rgba(201,168,76,0.45); border-radius: 2px; padding: 0.1rem 0.35rem; vertical-align: middle; }
-    .cmp-note { font-size: 0.7rem; color: var(--text-muted); line-height: 1.65; margin-top: 1rem; font-style: italic; }
+    .cmp-note { font-size: 0.7rem; color: var(--text-muted); line-height: 1.65; margin-top: 1rem; font-style: normal; }
 
     @media (max-width: 1024px) { .proj-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 900px) {

@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <style>
+    em, i, cite { font-style: normal; } .nav-logo em, .footer-logo em, .logo em { font-style: italic; }
     :root { --navy: #002244; --navy-hover: #003366; --white: #ffffff; --off-white: #faf8f4; --cream: #f3ede2; --text: #1a1a18; --text-mid: #4a4a46; --text-muted: #8a8a84; --border: rgba(0,34,68,0.14); --border-soft: rgba(0,34,68,0.08); }
     * { margin: 0; padding: 0; box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -29,13 +30,13 @@
     .hero-content { position: relative; z-index: 3; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2rem; }
     .hero-eyebrow { font-size: 0.7rem; letter-spacing: 0.24em; text-transform: uppercase; color: rgba(255,255,255,0.72); margin-bottom: 1.25rem; }
     .hero-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.8rem, 6vw, 5.5rem); font-weight: 300; color: var(--white); line-height: 1; margin-bottom: 0.75rem; }
-    .hero-subtitle { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.1rem, 1.8vw, 1.5rem); font-style: italic; color: rgba(255,255,255,0.85); }
+    .hero-subtitle { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.1rem, 1.8vw, 1.5rem); font-style: normal; color: rgba(255,255,255,0.85); }
 
     /* INTRO BAND */
     .intro { padding: 4.5rem 3rem 2.5rem; max-width: 1280px; margin: 0 auto; }
     .intro-eyebrow { font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--navy); margin-bottom: 0.75rem; }
     .intro-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 3.4vw, 2.8rem); font-weight: 300; margin-bottom: 1.25rem; line-height: 1.1; }
-    .intro-title em { font-style: italic; color: var(--navy); }
+    .intro-title em { font-style: normal; color: var(--navy); }
     .intro-body { font-size: 0.98rem; line-height: 1.85; color: var(--text-mid); max-width: 760px; margin-bottom: 2.5rem; }
     .quick-specs { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
     .qs-item { padding: 1.5rem 1.25rem; border-right: 1px solid var(--border); }
@@ -47,7 +48,7 @@
     .plans-section { padding: 4rem 3rem; max-width: 1280px; margin: 0 auto; }
     .plans-header { display: flex; align-items: baseline; gap: 1.5rem; margin-bottom: 2.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
     .plans-title { font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 300; }
-    .plans-title em { color: var(--navy); font-style: italic; }
+    .plans-title em { color: var(--navy); font-style: normal; }
     .plans-count { color: var(--navy); font-weight: 600; font-size: 0.82rem; }
     .filter-row { display: flex; align-items: center; gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap; }
     .filter-label { font-family: 'Outfit', sans-serif; font-size: 0.62rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); white-space: nowrap; min-width: 110px; }
@@ -100,7 +101,7 @@
     /* SUPPORTING INFO ACCORDIONS */
     .info-section { max-width: 1280px; margin: 0 auto; padding: 2rem 3rem 8rem; }
     .info-title { font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 300; margin-bottom: 2rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border); }
-    .info-title em { color: var(--navy); font-style: italic; }
+    .info-title em { color: var(--navy); font-style: normal; }
     .accordion { border-bottom: 1px solid var(--border); }
     .accordion-header { display: flex; justify-content: space-between; align-items: center; padding: 1.25rem 0; cursor: pointer; background: none; border: none; width: 100%; text-align: left; font-family: 'Outfit', sans-serif; font-size: 1rem; font-weight: 500; color: var(--text); }
     .accordion-header:hover { color: var(--navy); }

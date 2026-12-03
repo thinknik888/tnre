@@ -8,6 +8,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <style>
+    em, i, cite { font-style: normal; } .nav-logo em, .footer-logo em, .logo em { font-style: italic; }
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--navy:#f0ede6;--gold:#b89a56;--white:#002244;--card:#ffffff;--border:rgba(0,34,68,0.12);--ink:#002244;--red:#b84545;--green:#4a8f5e}
 body{font-family:'Outfit',sans-serif;background:var(--navy);color:var(--white);min-height:100vh}
@@ -44,7 +45,7 @@ h1,h2,h3,h4{font-family:'Cormorant Garamond',serif}
 header{padding:24px 32px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border)}
 header .wordmark{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:700;line-height:1.2}
 header .wordmark .w-condos{color:var(--white)}
-header .wordmark .w-around{color:var(--gold);font-style:italic}
+header .wordmark .w-around{color:var(--gold);font-style: normal}
 header .subtitle{font-family:'Outfit',sans-serif;font-size:.75rem;opacity:.4;text-transform:uppercase;letter-spacing:1.5px;margin-top:2px}
 header .actions{display:flex;gap:12px;align-items:center}
 header button{background:var(--card);border:1px solid var(--border);color:var(--white);padding:8px 18px;border-radius:6px;cursor:pointer;font-family:'Outfit',sans-serif;font-size:.85rem}
@@ -161,7 +162,7 @@ tr:hover td{background:rgba(0,34,68,.03)}
 .kpi-bar{height:100%;background:linear-gradient(90deg,#c8a030,var(--gold));border-radius:2px;transition:width .55s cubic-bezier(.4,0,.2,1)}
 .d1-section{margin-bottom:2rem}
 .d1-section-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;padding-bottom:10px;border-bottom:1px solid var(--border)}
-.d1-section-title{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:500;font-style:italic;color:var(--gold)}
+.d1-section-title{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:500;font-style: normal;color:var(--gold)}
 .d1-section-score{font-size:.75rem;font-weight:600;color:rgba(0,34,68,.55);letter-spacing:.08em}
 .days-header{display:grid;gap:4px;margin-bottom:6px}
 .day-col-label{text-align:center;font-size:.6rem;font-weight:600;letter-spacing:.1em;color:rgba(0,34,68,.4);text-transform:uppercase;padding:4px 0}
@@ -170,7 +171,7 @@ tr:hover td{background:rgba(0,34,68,.03)}
 .habit-name-d1{font-size:.78rem;font-weight:500;color:rgba(0,34,68,.55);padding-right:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cell{display:flex;align-items:center;justify-content:center}
 .one-btn{width:36px;height:36px;border-radius:7px;border:1px solid rgba(184,154,86,.22);background:rgba(0,34,68,.04);color:transparent;font-family:'Cormorant Garamond',serif;font-size:17px;cursor:pointer;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;transition:all .18s ease}
-.one-btn::after{content:'1';position:absolute;opacity:0;color:var(--gold);font-style:italic;transition:opacity .18s ease}
+.one-btn::after{content:'1';position:absolute;opacity:0;color:var(--gold);font-style: normal;transition:opacity .18s ease}
 .one-btn:hover{border-color:rgba(184,154,86,.4);background:rgba(184,154,86,.08)}
 .one-btn:hover::after{opacity:.4}
 .one-btn.active{background:rgba(184,154,86,.15);border-color:var(--gold);box-shadow:0 0 8px rgba(184,154,86,.15)}
@@ -211,7 +212,7 @@ tr:hover td{background:rgba(0,34,68,.03)}
 .legend-cell{width:12px;height:12px;border-radius:2px}
 .panel-d1{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:20px;margin-bottom:16px;position:relative;overflow:hidden}
 .panel-d1::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(184,154,86,.3),transparent)}
-.panel-d1-title{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-style:italic;font-weight:400;color:var(--gold);margin-bottom:16px}
+.panel-d1-title{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-style: normal;font-weight:400;color:var(--gold);margin-bottom:16px}
 .panel-d1-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
 .panel-d1-row .panel-d1{margin-bottom:0}
 .inner-nav-d1{display:flex;border-bottom:1px solid var(--border);margin-bottom:1.5rem}
@@ -288,7 +289,7 @@ tr:hover td{background:rgba(0,34,68,.03)}
 /* Sections */
 .cl-section{margin-bottom:44px}
 .cl-section-head{display:flex;align-items:baseline;justify-content:space-between;padding-bottom:12px;margin-bottom:16px;border-bottom:1px solid var(--cl-border)}
-.cl-section-title{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:500;color:var(--cl-navy);font-style:italic}
+.cl-section-title{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:500;color:var(--cl-navy);font-style: normal}
 .cl-section-count{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--cl-mid);font-weight:600}
 .cl-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
 .cl-empty{background:var(--cl-card);border:0.5px dashed var(--cl-border-strong);border-radius:4px;padding:36px 28px;text-align:center;color:var(--cl-mid);font-size:.88rem}
@@ -754,7 +755,7 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
   <div class="tab-panel" id="panel-habits">
     <div class="habits-page">
       <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1.5rem;flex-wrap:wrap;gap:10px;">
-        <div><div style="font-size:.6rem;font-weight:600;letter-spacing:.3em;color:var(--gold);text-transform:uppercase;margin-bottom:6px;">Your daily discipline</div><div style="font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:400;letter-spacing:.04em;line-height:1;">Daily <em style="color:var(--gold);font-style:italic;">1</em></div></div>
+        <div><div style="font-size:.6rem;font-weight:600;letter-spacing:.3em;color:var(--gold);text-transform:uppercase;margin-bottom:6px;">Your daily discipline</div><div style="font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:400;letter-spacing:.04em;line-height:1;">Daily <em style="color:var(--gold);font-style: normal;">1</em></div></div>
         <div class="inner-nav-d1" style="margin-bottom:0;border-bottom:none;">
           <button class="inner-tab-d1 active" onclick="setD1Tab('tracker',this)">Tracker</button>
           <button class="inner-tab-d1" onclick="setD1Tab('reports',this)">Reports</button>
