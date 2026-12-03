@@ -1,0 +1,8 @@
+{
+ "source_dir": "/private/tmp/claude-501/-Users-nik-Library-Application-Support-Claude-scratch-workspaces-cada0131-15aa-4196-aaf7-3f1f33f2b580-4863c309-3ee0-4f00-bfed-c1ab6b32fea6-scratch-2026-12-03-5f23a7/7ed9587c-e5f2-4f6c-90f4-29fe5a066a2c/scratchpad/fp/Westshore",
+ "images": [
+  {"name": "westshore-aerial", "file": "RENDERINGS - Community/Aerial of Westshore Community.jpg"},
+  {"name": "westshore-outdoor-amenity", "file": "RENDERINGS - Community/Outdoor Amenity.jpg", "crop": [0.0, 0.0, 1.0, 0.9]},
+  {"name": "westshore-sky-workspace", "file": "RENDERINGS - Hybrid Stacked Towns/Sky Towns - Workspace.jpg", "crop": [0.0, 0.0, 1.0, 0.94]}
+ ]
+}

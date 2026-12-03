@@ -774,6 +774,9 @@ PROJECTS = {
             ("westshore-flats-bedroom", "The Flats: primary bedroom with balcony view"),
             ("westshore-sky-ensuite", "The Sky Towns: primary ensuite"),
             ("westshore-park-winter", "The central park in winter"),
+            ("westshore-aerial", "Westshore from above, looking east to downtown Toronto"),
+            ("westshore-outdoor-amenity", "Outdoor amenity terrace"),
+            ("westshore-sky-workspace", "The Sky Towns: workspace"),
         ],
         "cta_line": "Want the floor plans and current incentives?",
         "source": "Minto Communities &mdash; The Heights hybrid stacks price list (Blocks 1, 2, 6 "
