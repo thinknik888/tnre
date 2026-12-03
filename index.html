@@ -105,7 +105,7 @@
 
     /* ---- live floor-plan browser ---- */
     .browse { padding: 44px 60px 56px; }
-    .browse-head { display: flex; align-items: baseline; justify-content: space-between; gap: 20px;
+    .browse-head { display: flex; align-items: center; justify-content: space-between; gap: 20px;
                     flex-wrap: wrap; border-bottom: 0.5px solid #d8d4cc; padding-bottom: 16px; margin-bottom: 20px; }
     .browse-count { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
     .browse-count b { color: #002244; font-size: 15px; font-weight: 600; }
@@ -131,6 +131,7 @@
     .dd.on .dd-btn { background: #002244; color: #fff; border-color: #002244; }
     .dd.on .dd-btn small { color: rgba(255,255,255,0.7); }
     .dd-btn::after { content: "\25BE"; font-size: 11px; }
+    .dd-sort .dd-panel { left: auto; right: 0; }
     .dd-panel { position: absolute; top: calc(100% + 4px); left: 0; z-index: 30; background: #fff; border: 1px solid #d8d4cc;
                 box-shadow: 0 12px 30px rgba(0,34,68,0.14); padding: 8px 0; min-width: 230px; display: none; }
     .dd.open .dd-panel { display: block; }
@@ -213,7 +214,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
       <div class="dd" id="f-size" data-label="Size"></div>
       <div class="dd" id="f-price" data-label="Price"></div>
       <div class="dd" id="f-year" data-label="Occupancy"></div>
-      <div class="dd dd-sort" id="f-sort" data-label="Sort"></div>
       <button type="button" class="dd-clear" id="dd-clear" hidden>Clear filters</button>
     </div>
 </div>
@@ -381,6 +381,7 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
   <section class="browse" id="browse">
     <div class="browse-head">
       <div class="browse-count"><b id="bc">244</b> <span id="bc-word">plans</span> shown</div>
+      <div class="dd dd-sort" id="f-sort" data-label="Sort"></div>
     </div>
     <div class="plan-cards" id="plan-cards"></div>
     <div class="browse-empty" id="browse-empty" hidden>Nothing matches that combination. Try widening one of the filters.</div>
