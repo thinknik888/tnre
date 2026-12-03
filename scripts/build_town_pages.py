@@ -2460,7 +2460,8 @@ PROJECTS = {
                       "details. Prices from the builder's broker portal, December 2026; floor and exterior space "
                       "premiums apply. Suites without a price are priced on request. Layouts and dimensions are approximate and subject to change "
                       "without notice. E.&amp;O.E.",
-        "order": ["plans", "overview", "incentives", "gallery", "pricing", "register", "setting",
+        "showcase": True,
+        "order": ["showcase", "plans", "overview", "incentives", "gallery", "pricing", "register", "setting",
                   "site_plan", "nearby"],
         "register": {
             "title": "Interested in <em>The Bedford?</em>",
@@ -3508,6 +3509,102 @@ PLANS_JS = r"""<script>
 
 
 
+SHOWCASE_ASSETS = """<style>
+  .sc { padding: 2.5rem 3rem; }
+  .sc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; max-width: 1240px; margin: 0 auto; }
+  .sc-box { position: relative; aspect-ratio: 1 / 1; border-radius: 6px; overflow: hidden; background: #fff;
+            border: 1px solid var(--border); }
+  .sc-track { display: flex; height: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+              -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+  .sc-track::-webkit-scrollbar { display: none; }
+  .sc-slide { flex: 0 0 100%; height: 100%; scroll-snap-align: start; position: relative; display: block;
+              color: inherit; text-decoration: none; cursor: pointer; }
+  .sc-slide picture, .sc-slide img { display: block; width: 100%; height: 100%; }
+  .sc-photos .sc-slide img { object-fit: cover; }
+  .sc-plans .sc-slide img { object-fit: contain; padding: 1.5rem 1.5rem 6rem; box-sizing: border-box; }
+  .sc-tag { position: absolute; top: 1rem; left: 1rem; z-index: 2; background: rgba(255,255,255,0.94); color: var(--navy);
+            font-size: 0.62rem; letter-spacing: 0.16em; text-transform: uppercase; padding: 0.45rem 0.75rem; border-radius: 999px;
+            pointer-events: none; }
+  .sc-photos .sc-tag { background: rgba(14,22,38,0.72); color: #fff; }
+  .sc-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 1rem 1.25rem; pointer-events: none; }
+  .sc-photos .sc-cap { color: #fff; font-size: 0.85rem; background: linear-gradient(transparent, rgba(0,0,0,0.55)); padding-top: 3rem; }
+  .sc-plans .sc-cap { background: #fff; border-top: 1px solid var(--border); }
+  .sc-cap b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 500; color: var(--navy); line-height: 1.1; }
+  .sc-cap span { display: block; font-size: 0.78rem; color: var(--muted, #6b6b6b); margin-top: 0.2rem; }
+  .sc-cap i { display: block; font-style: normal; font-weight: 600; color: var(--navy); margin-top: 0.3rem; }
+  .sc-nav { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; width: 40px; height: 40px; border-radius: 50%;
+            border: 0; background: rgba(255,255,255,0.94); color: var(--navy); font-size: 1.1rem; cursor: pointer;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15); display: grid; place-items: center; }
+  .sc-prev { left: 0.75rem; } .sc-next { right: 0.75rem; }
+  .sc-count { position: absolute; top: 1rem; right: 1rem; z-index: 2; background: rgba(14,22,38,0.72); color: #fff;
+              font-size: 0.7rem; padding: 0.35rem 0.65rem; border-radius: 999px; pointer-events: none; }
+  .sc-plans .sc-count { background: var(--navy); }
+  @media (hover: none) { .sc-nav { display: none; } }
+  @media (max-width: 700px) {
+    .sc { padding: 1.25rem 1rem; }
+    .sc-grid { grid-template-columns: 1fr; gap: 1rem; }
+    .sc-photos { aspect-ratio: 4 / 3; }
+    .sc-plans { aspect-ratio: 1 / 1; }
+  }
+</style>
+<script>
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('.sc-box'), function (box) {
+    var track = box.querySelector('.sc-track'), n = track.children.length, count = box.querySelector('.sc-count');
+    function idx() { return Math.round(track.scrollLeft / track.clientWidth); }
+    function go(i) { track.scrollTo({ left: ((i + n) % n) * track.clientWidth, behavior: 'smooth' }); }
+    track.addEventListener('scroll', function () { count.textContent = (idx() + 1) + ' / ' + n; }, { passive: true });
+    box.querySelector('.sc-prev').addEventListener('click', function () { go(idx() - 1); });
+    box.querySelector('.sc-next').addEventListener('click', function () { go(idx() + 1); });
+  });
+  document.addEventListener('click', function (e) {
+    var s = e.target.closest('.sc-plans .sc-slide'); if (!s) return;
+    var fig = document.getElementById('plan-' + s.getAttribute('data-plan'));
+    if (fig) { e.preventDefault(); fig.click(); }
+  });
+})();
+</script>
+"""
+
+
+def showcase_html(p, plans, plans_dir):
+    """Two swipeable squares under the facts: renderings and floor plans, to catch the eye."""
+    photos = "\n".join(
+        '      <a class="sc-slide" href="#gallery">%s<div class="sc-cap">%s</div></a>'
+        % (picture(n, a, "(max-width: 700px) 100vw, 50vw", CARD_W).replace("\n      ", ""), a)
+        for n, a in p["gallery"])
+    prices = price_index(p["tables"], plans) if plans else {}
+    slides = []
+    for pl in sorted(plans, key=lambda x: (x["sqft"], x["slug"])):
+        base = "%s/%s" % (plans_dir, pl.get("file", pl["slug"]))
+        widths = [w for w in (pl.get("_widths") or [480, 800, 1280]) if w <= 1280]
+        beds = str(pl["beds"])
+        beds_lbl = ("Bachelor" if beds.lower().startswith("bach")
+                    else "%s bed + den" % beds.split("+")[0].strip() if "den" in beds else "%s bed" % beds)
+        price = ("From %s" % _money(prices[pl["slug"]]["min"]) if pl["slug"] in prices else "Price on request")
+        slides.append(
+            '      <a class="sc-slide" href="#floor-plans" data-plan="%s"><picture>'
+            '<source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="%s">'
+            '<source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="%s">'
+            '<img src="%s.jpg" alt="%s floor plan" loading="lazy" decoding="async"></picture>'
+            '<div class="sc-cap"><b>%s</b><span>%s &middot; %s sq ft</span><i>%s</i></div></a>' % (
+                pl["slug"],
+                ", ".join("%s-%d.avif %dw" % (base, w, w) for w in widths),
+                ", ".join("%s-%d.webp %dw" % (base, w, w) for w in widths),
+                base, html.escape(pl["name"], quote=True), pl["name"], beds_lbl,
+                "{:,}".format(pl["sqft"]), price))
+    box = ('    <div class="sc-box %s">\n      <div class="sc-tag">%s</div><div class="sc-count">1 / %d</div>\n'
+           '      <div class="sc-track">\n%s\n      </div>\n'
+           '      <button type="button" class="sc-nav sc-prev" aria-label="Previous">&lsaquo;</button>'
+           '<button type="button" class="sc-nav sc-next" aria-label="Next">&rsaquo;</button>\n    </div>')
+    out = ['<section class="sc" aria-label="Renderings and floor plans">\n  <div class="sc-grid">']
+    out.append(box % ("sc-photos", "Renderings", len(p["gallery"]), photos))
+    if slides:
+        out.append(box % ("sc-plans", "Floor plans &middot; tap to enlarge", len(slides), "\n".join(slides)))
+    out.append("  </div>\n</section>\n" + SHOWCASE_ASSETS)
+    return "\n".join(out)
+
+
 def build(slug, p):
     facts = "\n".join(
         '      <div class="fact"><div class="fact-lbl">%s</div><div class="fact-val">%s</div></div>'
@@ -3737,6 +3834,8 @@ def build(slug, p):
         feat = [pl for x in p["featured"] for pl in plans if pl["slug"] == x]
         blocks["featured"] = plans_section(p, feat, plans_dir, featured=True)
         plans = [pl for pl in plans if pl["slug"] not in p["featured"]]
+    if p.get("showcase"):
+        blocks["showcase"] = showcase_html(p, [pl for pl in plans if not gate], plans_dir)
     if plans:
         # gated: the form sits inside the plan section, between previews and locked plans
         blocks["plans"] = plans_section(p, plans, plans_dir, register_section if gate else "")
@@ -3745,7 +3844,7 @@ def build(slug, p):
     order = p.get("order", ["register", "overview", "pricing", "plans", "incentives", "deposit_example",
                             "setting", "site_plan", "gallery", "nearby"])
     unknown = [k for k in order if k not in ("register", "overview", "pricing", "plans", "incentives",
-                                             "deposit_example", "setting", "site_plan", "gallery", "nearby", "video", "featured")]
+                                             "deposit_example", "setting", "site_plan", "gallery", "nearby", "video", "featured", "showcase")]
     if unknown:
         raise SystemExit("%s: unknown section(s) in order: %s" % (slug, unknown))
     body = "\n".join(blocks[k] for k in order if k in blocks)
