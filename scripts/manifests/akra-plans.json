@@ -1,0 +1,123 @@
+{
+ "pdf": "~/Desktop/Akra Floorplans/AKRA Marketing Plans - Corp Release-1.pdf",
+ "out": "buildings/images/plans/akra",
+ "whiten": true,
+ "crop": {
+  "top": 0.04,
+  "bottom": 0.895,
+  "left": 0.155,
+  "right": 0.924
+ },
+ "plans": [
+  {
+   "slug": "ak-1",
+   "type": "Penthouse",
+   "name": "Suite PH01",
+   "sqft": 528,
+   "beds": "1",
+   "level": "Penthouse level &middot; North West &middot; 415 sq ft terrace",
+   "pdf": "~/Desktop/Akra Floorplans/AKRA Marketing Plans - Corp Release-1.pdf",
+   "page": 1,
+   "half": "F"
+  },
+  {
+   "slug": "ak-2",
+   "type": "Suite",
+   "name": "Suite 310 / 611",
+   "sqft": 619,
+   "beds": "1 + den",
+   "level": "Levels 3&ndash;6 &middot; South",
+   "pdf": "~/Desktop/Akra Floorplans/AKRA Marketing Plans - Corp Release-2.pdf",
+   "page": 1,
+   "half": "F"
+  },
+  {
+   "slug": "ak-3",
+   "type": "Suite",
+   "name": "Suite 1209",
+   "sqft": 690,
+   "beds": "2",
+   "level": "Level 12 &middot; South West",
+   "pdf": "~/Desktop/Akra Floorplans/AKRA Marketing Plans - Corp Release-3.pdf",
+   "page": 1,
+   "half": "F"
+  },
+  {
+   "slug": "ak-4",
+   "type": "Suite",
+   "name": "Suite 904 / 1004",
+   "sqft": 739,
+   "beds": "2",
+   "level": "Levels 9&ndash;10 &middot; North East",
+   "pdf": "~/Desktop/Akra Floorplans/AKRA Marketing Plans - Corp Release-4.pdf",
+   "page": 1,
+   "half": "F"
+  },
+  {
+   "slug": "ak-5",
+   "type": "Suite",
+   "name": "Suite 1809",
+   "sqft": 882,
+   "beds": "2",
+   "level": "Level 18 &middot; West",
+   "pdf": "~/Desktop/Akra Floorplans/AKRA Marketing Plans - Corp Release-5.pdf",
+   "page": 1,
+   "half": "F"
+  },
+  {
+   "slug": "ak-6",
+   "type": "Suite",
+   "name": "Suite 801-1701",
+   "sqft": 926,
+   "beds": "2",
+   "level": "Levels 8&ndash;17 &middot; West",
+   "pdf": "~/Desktop/Akra Floorplans/AKRA Marketing Plans - Corp Release-6.pdf",
+   "page": 1,
+   "half": "F"
+  },
+  {
+   "slug": "ak-7",
+   "type": "Suite",
+   "name": "Suite 810",
+   "sqft": 946,
+   "beds": "3",
+   "level": "Level 8 &middot; South West",
+   "pdf": "~/Desktop/Akra Floorplans/AKRA Marketing Plans - Corp Release-7.pdf",
+   "page": 1,
+   "half": "F"
+  },
+  {
+   "slug": "ak-8",
+   "type": "Penthouse",
+   "name": "Suite LPH06",
+   "sqft": 1097,
+   "beds": "2 + den",
+   "level": "Lower penthouse &middot; South West",
+   "pdf": "~/Desktop/Akra Floorplans/AKRA Marketing Plans - Corp Release-8.pdf",
+   "page": 1,
+   "half": "F"
+  },
+  {
+   "slug": "ak-9",
+   "type": "Suite",
+   "name": "Suite 1508",
+   "sqft": 1203,
+   "beds": "3",
+   "level": "Level 15 &middot; South West",
+   "pdf": "~/Desktop/Akra Floorplans/AKRA Marketing Plans - Corp Release-9.pdf",
+   "page": 1,
+   "half": "F"
+  },
+  {
+   "slug": "ak-10",
+   "type": "Penthouse",
+   "name": "Suite LPH02",
+   "sqft": 1722,
+   "beds": "3",
+   "level": "Lower penthouse &middot; North East &middot; 569 sq ft outdoor",
+   "pdf": "~/Desktop/Akra Floorplans/AKRA Marketing Plans - Corp Release-10 copy.pdf",
+   "page": 1,
+   "half": "F"
+  }
+ ]
+}

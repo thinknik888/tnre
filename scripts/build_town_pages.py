@@ -1771,6 +1771,150 @@ PROJECTS = {
                          "sp-1": "d928", "sp-2": "d993", "sp-3": "d1396", "sp-4": "d2322", "sp-5": "d2448",
                          "sp-6": "e1100", "sp-7": "e1169", "sp-8": "e1446", "sp-9": "e1465", "sp-10": "e1466"},
     },
+    "akra": {
+        "name": "AKRA",
+        "builder": "Curated Properties",
+        "hub": {"name": "Yonge &amp; Eglinton", "href": "../neighbourhoods/yonge-eglinton.html",
+                "extra_label": "All Yonge &amp; Eglinton plans",
+                "extra_href": "../neighbourhoods/yonge-eglinton.html"},
+        "status": "Now selling &middot; Closing 2026",
+        "status_kind": "live",
+        "tagline": "A 22-storey wellness residence at Yonge &amp; Eglinton, from $899,900.",
+        "address": "109 Erskine Avenue, Toronto &middot; Yonge &amp; Eglinton",
+        "area": "Yonge &amp; Eglinton",
+        "hero": "akra-hero",
+        "hero_alt": "Kitchen and living room in an AKRA suite",
+        "meta": "AKRA by Curated Properties: a 22-storey, 211-suite wellness residence at 109 Erskine Avenue, "
+                "Yonge and Eglinton, with interiors by Chapi Chapo Design. 10 floor plans from 528 to 1,722 sq ft, "
+                "one bedroom to three bedrooms and penthouses, from $899,900. Prices and floor plans.",
+        "facts": [
+            ("From", "$899,900"),
+            ("Size", "528 &ndash; 1,722 sq ft"),
+            ("Bedrooms", "1 &ndash; 3"),
+            ("Suites", "211 &middot; 22 storeys"),
+            ("Walk score", "98 &middot; transit 99"),
+            ("Occupancy", "2026"),
+        ],
+        "intro": [
+            "AKRA is a 22-storey wellness residence by Curated Properties on Erskine Avenue, steps from "
+            "Yonge Street and the Eglinton Crosstown LRT, with interiors by Chapi Chapo Design.",
+        ],
+        "about_rows": [
+            ("Developer", "Curated Properties"),
+            ("Interiors", "Chapi Chapo Design"),
+            ("Building", "22 storeys &middot; 211 suites"),
+            ("Facade", "Hand-made Petersen Tegl brick from Denmark"),
+            ("Wellness", "Ritual centre with infrared saunas, hot &amp; cold plunge pools"),
+            ("Fitness", "Fitness studio &amp; separate yoga studio, Aura Air filtration"),
+            ("Outdoors", "Terrace, zen garden, BBQ area &amp; community garden"),
+            ("Lobby", "Double-height lobby lounge &middot; full-time concierge"),
+            ("Smart home", "Smartphone access, smart parcel room, ERV fresh air in every suite"),
+            ("Occupancy", "2026"),
+        ],
+        "plans": "scripts/manifests/akra-plans.json",
+        "plans_only_priced": True,
+        "plans_gate": False,
+        "plans_ratio": "3 / 2",
+        "plans_title": "10 suites on the <em>price list</em>",
+        "plans_intro": "From the 528 sq ft one-bedroom penthouse with a 415 sq ft terrace to the 1,722 sq ft "
+                       "three-bedroom lower penthouse.",
+        "plans_price_label": "From",
+        "plans_note": "Plans and prices from the AKRA marketing floor plans (corporate release). Prices are "
+                      "starting points and vary by floor. Layouts and dimensions are approximate and subject to "
+                      "change without notice. E.&amp;O.E.",
+        "order": ["plans", "overview", "gallery", "pricing", "register", "setting", "nearby"],
+        "register": {
+            "title": "Interested in <em>AKRA?</em>",
+            "text": "Leave your number and Nikhil will confirm which suites are still available and walk you "
+                    "through the deposit and closing. No pressure, no spam.",
+            "button": "Check availability",
+            "hero_button": "See floor plans &amp; prices",
+            "hero_href": "#floor-plans",
+            "done_title": "Got it.",
+            "done_text": "Nikhil will be in touch shortly. Sooner? Call or text "
+                         "<a href=\"tel:6479240848\">647-924-0848</a>.",
+        },
+        "pricing_title": "Suite <em>prices</em>",
+        "tables": [
+            {
+                "title": "All 10 suites",
+                "note": "Prices from the AKRA marketing floor plans. Where a plan repeats on several floors the "
+                        "lowest price is shown first. Subject to change without notice. E.&amp;O.E.",
+                "cols": ["Model", "Type", "Level", "Sq ft", "Outdoor", "From"],
+                "plan_cols": {"model": 0, "sqft": 3, "price": 5},
+                "groups": [
+                    ("One bedroom", [
+                        ["Suite PH01", "1 bed &middot; penthouse", "PH", "528", "415 sq ft terrace", "$899,900"],
+                        ["Suite 310 / 611", "1 bed + den", "3&ndash;6", "619", "51 sq ft", "$974,900"],
+                    ]),
+                    ("Two bedroom", [
+                        ["Suite 1209", "2 bed", "12", "690", "123 sq ft", "$1,109,900"],
+                        ["Suite 904 / 1004", "2 bed", "9&ndash;10", "739", "54 sq ft", "$1,144,900"],
+                        ["Suite 1809", "2 bed", "18", "882", "239 sq ft", "$1,534,900"],
+                        ["Suite 801-1701", "2 bed", "8&ndash;17", "926", "180 sq ft", "$1,529,900"],
+                        ["Suite LPH06", "2 bed + den &middot; penthouse", "LPH", "1,097", "243 sq ft", "$1,869,900"],
+                    ]),
+                    ("Three bedroom", [
+                        ["Suite 810", "3 bed", "8", "946", "187 sq ft", "$1,419,900"],
+                        ["Suite 1508", "3 bed", "15", "1,203", "252 sq ft", "$1,974,900"],
+                        ["Suite LPH02", "3 bed &middot; penthouse", "LPH", "1,722", "569 sq ft", "$2,599,900"],
+                    ]),
+                ],
+            },
+            {
+                "title": "Prices by floor",
+                "compact": True,
+                "note": "Plans that repeat on several floors, from the AKRA marketing floor plans. Price rises with the floor.",
+                "cols": ["Suite", "Price"],
+                "groups": [("", [
+                    ["801", "$1,529,900"], ["901", "$1,534,900"], ["1101", "$1,544,900"], ["1201", "$1,549,900"],
+                    ["1301", "$1,554,900"], ["1501", "$1,564,900"], ["1701", "$1,574,900"],
+                    ["310 (1 bed + den)", "$974,900"], ["611 (1 bed + den)", "$989,900"],
+                    ["904 (2 bed)", "$1,144,900"], ["1004 (2 bed)", "$1,149,900"],
+                ])],
+            },
+        ],
+        "incentives": [],
+        "deposit": None,
+        "commute": [
+            ("Steps away", "Eglinton station (Line 1) &amp; the Eglinton Crosstown LRT"),
+            ("Across the street", "Redpath Avenue Parkette"),
+            ("Short walk", "The Beltline trail &amp; Eglinton Park"),
+            ("Short walk", "North Toronto Memorial Community Centre"),
+            ("Nearby", "Whole Foods, Farm Boy, Summerhill Market &amp; Loblaws"),
+        ],
+        "setting": {
+            "image": "akra-ritual-centre",
+            "image_alt": "The AKRA ritual centre with plunge pool",
+            "eyebrow": "Wellness",
+            "title": "Built around <em>everyday rituals</em>",
+            "text": [
+                "A ritual centre on the 7th floor with infrared saunas offering chromotherapy, red light and "
+                "halotherapy, hot and cold plunge pools, and a meditative outdoor terrace.",
+                "A second-floor fitness studio and separate yoga studio, a zen garden and community garden with "
+                "medicinal plants and herbs, and HEPA/MERV filtered air throughout.",
+            ],
+        },
+        "gallery_title": "Renderings &amp; <em>interiors</em>",
+        "gallery": [
+            ("akra-exterior", "AKRA from Erskine Avenue"),
+            ("akra-entrance", "Entrance and Petersen Tegl brick facade"),
+            ("akra-lobby", "Double-height lobby"),
+            ("akra-ritual-centre", "Ritual centre"),
+            ("akra-yoga", "Yoga studio"),
+            ("akra-zen-garden", "Zen garden"),
+            ("akra-kitchen", "Kitchen and living room"),
+            ("akra-bedroom", "Bedroom"),
+            ("akra-bathroom", "Bathroom"),
+        ],
+        "nearby_title": "More at <em>Yonge &amp; Eglinton</em>",
+        "nearby": [
+            {"href": "../neighbourhoods/yonge-eglinton.html", "image": "akra-exterior",
+             "alt": "Yonge and Eglinton", "label": "The neighbourhood", "name": "All Yonge &amp; Eglinton plans"},
+        ],
+        "cta_line": "Let&rsquo;s talk suites.",
+        "source": "Curated Properties AKRA marketing floor plans (corporate release) and the AKRA brochure.",
+    },
 }
 
 # Condo towers in this neighbourhood. Their suites live on their own building page;
@@ -1800,7 +1944,7 @@ SIBLINGS = {slug: PROJECTS[slug]["name"] for slug in ORDER}
 
 # Pages built the same way that belong to another neighbourhood hub: written like the
 # rest, but kept out of the Dixie & Lakeshore cards, compare table and counts.
-EXTRA_PAGES = ["8-temple", "exhale", "50-scollard", "101-spadina"]
+EXTRA_PAGES = ["8-temple", "exhale", "50-scollard", "101-spadina", "akra"]
 DEFAULT_HUB = {"name": "Dixie &amp; Lakeshore", "href": "../neighbourhoods/dixie-lakeshore.html#townhomes",
                "extra_label": "Compare townhomes", "extra_href": "../neighbourhoods/dixie-lakeshore.html#compare"}
 

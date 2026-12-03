@@ -78,6 +78,11 @@ def main():
             if key not in cache:
                 cache = {key: render(doc_for(key[0]), p["page"], 200)}   # one page at a time
             im = cache[key]
+            if m.get("whiten"):
+                # a tinted paper background (e.g. beige): scale each channel so the paper reads white
+                bg = im.getpixel((im.width // 2, round(im.height * 0.02)))
+                im = Image.merge("RGB", [ch.point(lambda v, b=b: min(255, round(v * 255 / max(b, 1))))
+                                         for ch, b in zip(im.split(), bg)])
             w, h = im.size
             x0, x1 = {"L": (0.0, 0.5), "R": (0.5, 1.0), "F": (0.0, 1.0)}[p["half"]]
             # a page laid out differently from the rest of the book can carry its own crop

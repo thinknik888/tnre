@@ -1,0 +1,15 @@
+{
+ "source_dir": "~/Desktop/Akra Floorplans/RENDERINGS",
+ "images": [
+  {"name": "akra-hero", "file": "Kitchen-Living.jpg", "widths": "hero"},
+  {"name": "akra-exterior", "file": "AKRA Hero.jpg"},
+  {"name": "akra-entrance", "file": "Entrance.jpg"},
+  {"name": "akra-lobby", "file": "Lobby.jpg"},
+  {"name": "akra-ritual-centre", "file": "Ritual Centre.jpg"},
+  {"name": "akra-yoga", "file": "Yoga Studio.jpg"},
+  {"name": "akra-zen-garden", "file": "Zen Garden.jpg"},
+  {"name": "akra-kitchen", "file": "Kitchen-Living.jpg"},
+  {"name": "akra-bedroom", "file": "Bedroom.jpg"},
+  {"name": "akra-bathroom", "file": "Bathroom.jpg"}
+ ]
+}
