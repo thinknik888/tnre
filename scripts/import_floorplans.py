@@ -117,7 +117,7 @@ def main():
             width = min(width, plan.width)
             return plan.resize((width, max(1, round(plan.height * width / plan.width))), Image.LANCZOS)
 
-        slug = p["slug"]
+        slug = p.get("file", p["slug"])   # a new "file" name makes browsers fetch a re-cropped image
         size = 0
         fb = os.path.join(out, slug + ".jpg")
         at(1280).save(fb, "JPEG", quality=78, optimize=True, progressive=True)
