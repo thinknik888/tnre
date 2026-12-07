@@ -483,8 +483,9 @@ def homepage():
   .sc-photos .sc-cap span { color: rgba(255,255,255,0.85); }
   .sc-proj-img { width: 100%; height: 100%; object-fit: cover; display: block; }
   @media (max-width: 768px) { .sc { padding: 16px 10px 0; } }
-  /* phones: projects square first (a bit shorter), floor plans square under it */
-  @media (max-width: 700px) { .sc .sc-photos { aspect-ratio: 16 / 10; } }
+  /* no "Projects" label on the homepage photos square; the swipe hint takes its spot */
+  .sc .sc-photos .sc-tag { display: none; }
+  .sc .sc-photos .sc-hint { top: 1rem; }
 </style>
 <!-- home-showcase:end -->""")
     a, b = src.find("<!-- home-showcase:start -->"), src.find("<!-- home-showcase:end -->")
