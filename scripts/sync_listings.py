@@ -136,7 +136,7 @@ def new_card(page, slug, pl, like, key):
     if m:
         lines.append('        <div class="fp-closing-tag">%s</div>' % m.group(1))
     if "fp-view-building" in like:
-        lines.append('        <a href="%s" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>' % href)
+        lines.append('        <a href="%s" class="fp-view-building" onclick="event.stopPropagation()">View Building &rarr;</a>' % href.split("?")[0])   # the building itself, not the same plan
     lines += ['      </div>', '    </div>', '']
     data = None
     if "openModal('" in like:

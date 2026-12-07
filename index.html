@@ -805,7 +805,7 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
     lb.querySelector('.lb-t').textContent = p.t + ' · ' + p.s.toLocaleString('en-CA') + ' sq ft'
       + (p.c ? ' · ' + p.c + ' occupancy' : '');
     lb.querySelector('.lb-p').textContent = money(p.p);
-    lb.querySelector('.lb-go').href = p.u;
+    lb.querySelector('.lb-go').href = p.u.split('?')[0];   // the building page itself, not the same plan again
     lb.hidden = false; document.body.style.overflow = 'hidden';
   }
   function closeLb() { lb.hidden = true; document.body.style.overflow = ''; lb.querySelector('img').src = ''; }
