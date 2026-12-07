@@ -3379,7 +3379,7 @@ PLANS_CSS = """
     .plan-lightbox { position: fixed; inset: 0; z-index: 1000; background: rgba(8,18,36,0.95); display: grid;
                      grid-template-rows: 1fr auto; place-items: center; padding: 3.25rem 1rem 1.25rem; }
     .plan-lightbox[hidden] { display: none; }
-    .lb-media { width: min(96vw, 1400px); height: 74vh; display: grid; place-items: center; }
+    .lb-media { width: min(100%, 1400px); height: 74vh; display: grid; place-items: center; }
     .lb-media picture { display: contents; }
     .lb-media img { max-width: 100%; max-height: 74vh; width: auto; height: auto; object-fit: contain; background: #fff; border-radius: 8px; }
     .lb-cap { color: #fff; font-size: 0.85rem; margin-top: 0.75rem; text-align: center; padding: 0 3.5rem; }
