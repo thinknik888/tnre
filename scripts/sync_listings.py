@@ -482,7 +482,9 @@ def homepage():
   .sc-photos .sc-cap b, .sc-photos .sc-cap i { color: #fff; }
   .sc-photos .sc-cap span { color: rgba(255,255,255,0.85); }
   .sc-proj-img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  @media (max-width: 768px) { .sc { padding: 16px 10px 0; } .sc .sc-photos { display: none; } }   /* phones: floor plans square only */
+  @media (max-width: 768px) { .sc { padding: 16px 10px 0; } }
+  /* phones: floor plans square first, projects square under it and shorter */
+  @media (max-width: 700px) { .sc .sc-plans { order: -1; } .sc .sc-photos { aspect-ratio: 16 / 10; } }
 </style>
 <!-- home-showcase:end -->""")
     a, b = src.find("<!-- home-showcase:start -->"), src.find("<!-- home-showcase:end -->")
