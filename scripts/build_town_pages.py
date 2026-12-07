@@ -3404,6 +3404,7 @@ PLANS_CSS = """
       .plan-group span { font-size: 1.35rem; }
       .plan-jump { margin-left: 0; }
       .lb-media { height: 66vh; }
+      .lb-media img { max-height: 66vh; }   /* whole plan fits on phones, nothing cut off */
       .lb-prev, .lb-next { top: auto; bottom: 14px; transform: none; }
       .lb-cap { padding: 0 3.5rem 2.75rem; }
     }
