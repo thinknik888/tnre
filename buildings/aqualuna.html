@@ -531,13 +531,22 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
     try { (document.scrollingElement || document.documentElement).scrollTo({ top: y, behavior: 'instant' }); }
     catch (e) { window.scrollTo(0, y); }
   }
+  // A gentle scroll for the hero button; if images loading on the way moved the
+  // target, a second gentle nudge lands it in the right place.
+  function glide(el) {
+    var se = document.scrollingElement || document.documentElement;
+    var at = function () { return el.getBoundingClientRect().top + se.scrollTop - 70; };
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return jump(el);
+    se.scrollTo({ top: at(), behavior: 'smooth' });
+    setTimeout(function () { if (Math.abs(se.scrollTop - at()) > 6) se.scrollTo({ top: at(), behavior: 'smooth' }); }, 900);
+  }
   Array.prototype.forEach.call(sec.querySelectorAll('.plan-chip'), function (ch) {
     ch.addEventListener('click', function () { applyFilter(ch.getAttribute('data-filter'), true); });
   });
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href="#floor-plans"]');
     if (!a) return;
-    e.preventDefault(); jump(sec);
+    e.preventDefault(); glide(sec);
     if (window.history && history.replaceState) history.replaceState(null, '', location.pathname + location.search);
   });
 
