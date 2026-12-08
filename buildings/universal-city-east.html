@@ -121,6 +121,43 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
+<style>
+/* bt:start: blue header, size buttons and the two squares (scripts/building_top.py) */
+.bt-head { background: #002244; color: #fff; padding: 26px 3rem 24px; }
+.bt-badge { display: inline-block; background: #c9a84c; color: #17130a; font-size: 10.5px; font-weight: 600; letter-spacing: 0.1em;
+            text-transform: uppercase; padding: 6px 10px; border-radius: 3px; margin-bottom: 12px; }
+.bt-eyebrow { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-bottom: 8px; }
+.bt-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(28px, 3.4vw, 44px); font-weight: 400; color: #fff; line-height: 1.08; margin: 0; }
+.bt-addr { font-size: 13px; color: rgba(255,255,255,0.6); margin-top: 8px; }
+.bt-desc { font-size: 13.5px; line-height: 1.6; color: rgba(255,255,255,0.72); margin: 10px 0 0; max-width: 760px; }
+.bt-facts { display: flex; flex-wrap: wrap; gap: 14px 34px; margin-top: 18px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.12); }
+.bt-fact span { display: block; font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(255,255,255,0.45); }
+.bt-fact b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 400; color: #e0c77d; margin-top: 3px; }
+.bt-head + .facts { background: #002244; border-top: 1px solid rgba(255,255,255,0.1); }
+.bt-chips { display: flex; flex-wrap: wrap; gap: 10px; padding: 0 0 18px; }
+.bt-chip { font: 500 13px/1 'Outfit', system-ui, sans-serif; color: #2b2b2b; background: #fff; border: 1px solid #e3ddd1;
+           padding: 11px 16px; border-radius: 2px; cursor: pointer; letter-spacing: 0.01em; }
+.bt-chip:hover { border-color: #c9a84c; color: #9a7b2c; }
+.bt-chip.on { background: #c9a84c; border-color: #c9a84c; color: #fff; }
+.sc .sc-slide[hidden] { display: none; }
+.sc-plans .sc-cap b, .sc-plans .sc-cap i { color: #002244; }
+.sc-plans .sc-cap span { color: #6b6b6b; }
+.sc-plans .sc-tag { color: #002244; }
+.sc-plans .sc-cap { background: #fff; }
+.sc.one .sc-grid { grid-template-columns: minmax(0, 640px); }
+.sc-slide.no-link { cursor: default; }
+@media (max-width: 700px) {
+  .bt-head { padding: 18px 1.1rem 18px; }
+  .bt-facts { gap: 12px 22px; }
+  .bt-fact b { font-size: 18px; }
+  .bt-chips { gap: 8px; padding-bottom: 14px; overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none; }
+  .bt-chips::-webkit-scrollbar { display: none; }
+  .bt-chip { white-space: nowrap; padding: 10px 13px; font-size: 12.5px; }
+  .sc.one .sc-grid { grid-template-columns: 1fr; }
+}
+.page-header { display: none !important; }
+/* bt:end */
+</style>
 </head>
 <body>
 
@@ -130,10 +167,149 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 <a href="../about.html" style="font-size:0.68rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--text-muted); text-decoration:none;" onmouseover="this.style.color='#002244'" onmouseout="this.style.color='var(--text-muted)'">About</a>
   <a href="tel:6479240848" class="nav-cta">647-924-0848</a>
 </nav>
+<!-- bt-head:start -->
+<header class="bt-head">
+  <div class="bt-eyebrow">Chestnut Hill Developments &middot; Pickering</div>
+  <h1 class="bt-title">Universal City East</h1>
+  <div class="bt-addr">Universal City, Pickering &middot; steps from Pickering GO</div>
+  <div class="bt-facts"><div class="bt-fact"><span>From</span><b>$819K</b></div><div class="bt-fact"><span>Suites</span><b>320</b></div><div class="bt-fact"><span>Storeys</span><b>27</b></div><div class="bt-fact"><span>Closing</span><b>2026</b></div><div class="bt-fact"><span>Avg $/sq ft</span><b>$1,006</b></div></div>
+</header>
+<!-- bt-head:end -->
+<!-- bt-squares:start -->
+<section class="sc one" aria-label="Photos and floor plans">
+  <div class="bt-chips"><button type="button" class="bt-chip on" data-k="all">All</button><button type="button" class="bt-chip" data-k="700">700 &ndash; 1,000 sq ft</button><button type="button" class="bt-chip" data-k="1000">1,000+ sq ft</button></div>
+  <div class="sc-grid">
+    <div class="sc-box sc-plans">
+      <div class="sc-tag">Floor plans &middot; tap to enlarge</div><div class="sc-count">1 / 4</div><div class="sc-hint">Swipe for more &rsaquo;</div>
+      <div class="sc-track">
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="3" data-sqft="1006"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/uce-3b-d-600.avif 600w, ../neighbourhoods/images/uce-3b-d-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/uce-3b-d-600.webp 600w, ../neighbourhoods/images/uce-3b-d-1200.webp 1200w"><img src="../neighbourhoods/images/uce-3b-d.jpg" alt="Suite 3B+D Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,006 sq ft · 3 Bedroom + Den</b><span>Universal City East &middot; 3 Bedroom + Den</span><i>$979,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="2" data-sqft="993"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/uce-3a-d-600.avif 600w, ../neighbourhoods/images/uce-3a-d-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/uce-3a-d-600.webp 600w, ../neighbourhoods/images/uce-3a-d-1200.webp 1200w"><img src="../neighbourhoods/images/uce-3a-d.jpg" alt="Suite 3A+D Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>993 sq ft · 3 Bedroom + Den</b><span>Universal City East &middot; 3 Bedroom + Den</span><i>$963,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="1" data-sqft="1022"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/uce-3b-600.avif 600w, ../neighbourhoods/images/uce-3b-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/uce-3b-600.webp 600w, ../neighbourhoods/images/uce-3b-1200.webp 1200w"><img src="../neighbourhoods/images/uce-3b.jpg" alt="Suite 3B Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,022 sq ft · 3 Bedroom</b><span>Universal City East &middot; 3 Bedroom</span><i>$1,008,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="0" data-sqft="729"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/uce-2c-600.avif 600w, ../neighbourhoods/images/uce-2c-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/uce-2c-600.webp 600w, ../neighbourhoods/images/uce-2c-1200.webp 1200w"><img src="../neighbourhoods/images/uce-2c.jpg" alt="Suite 2C Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>729 sq ft · 2 Bedroom</b><span>Universal City East &middot; 2 Bedroom</span><i>$819,900</i></div></a>
+      </div>
+      <button type="button" class="sc-nav sc-prev" aria-label="Previous">&lsaquo;</button><button type="button" class="sc-nav sc-next" aria-label="Next">&rsaquo;</button>
+    </div>
+  </div>
+</section>
+<style>
+  .sc { padding: 2.5rem 3rem; }
+  .sc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .sc-box { position: relative; aspect-ratio: 4 / 3; max-height: 78vh; border-radius: 6px; overflow: hidden; background: #fff;
+            border: 1px solid var(--border); }
+  .sc-track { display: flex; height: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+              -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+  .sc-track::-webkit-scrollbar { display: none; }
+  .sc-slide { flex: 0 0 100%; height: 100%; scroll-snap-align: start; position: relative; display: block;
+              color: inherit; text-decoration: none; cursor: pointer; }
+  .sc-slide picture, .sc-slide img { display: block; width: 100%; height: 100%; }
+  .sc-photos .sc-slide img { object-fit: cover; }
+  .sc-plans .sc-slide img { object-fit: contain; padding: 3.6rem 1.5rem 6.5rem; box-sizing: border-box; }   /* clear of the label */
+  .sc-tag { position: absolute; top: 1rem; left: 1rem; z-index: 2; background: rgba(255,255,255,0.94); color: var(--navy);
+            font-size: 0.62rem; letter-spacing: 0.16em; text-transform: uppercase; padding: 0.45rem 0.75rem; border-radius: 999px;
+            pointer-events: none; }
+  .sc-photos .sc-tag { background: rgba(14,22,38,0.72); color: #fff; }
+  .sc-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 1rem 1.25rem; pointer-events: none; }
+  .sc-photos .sc-cap { color: #fff; font-size: 0.85rem; background: linear-gradient(transparent, rgba(0,0,0,0.55)); padding-top: 3rem; }
+  .sc-plans .sc-cap { background: #fff; border-top: 1px solid var(--border); }
+  .sc-cap b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 500; color: var(--navy); line-height: 1.1; }
+  .sc-cap span { display: block; font-size: 0.78rem; color: var(--muted, #6b6b6b); margin-top: 0.2rem; }
+  .sc-cap i { display: block; font-style: normal; font-weight: 600; color: var(--navy); margin-top: 0.3rem; }
+  .sc-nav { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; width: 40px; height: 40px; border-radius: 50%;
+            border: 0; background: rgba(255,255,255,0.94); color: var(--navy); font-size: 1.1rem; cursor: pointer;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15); display: grid; place-items: center; }
+  .sc-prev { left: 0.75rem; } .sc-next { right: 0.75rem; }
+  .sc-count { position: absolute; top: 1rem; right: 1rem; z-index: 2; background: rgba(14,22,38,0.72); color: #fff;
+              font-size: 0.7rem; padding: 0.35rem 0.65rem; border-radius: 999px; pointer-events: none; }
+  .sc-plans .sc-count { background: var(--navy); }
+  /* arrows stay on phones too, so people know there is more to swipe */
+  .sc-hint { position: absolute; left: 50%; bottom: 0.9rem; transform: translateX(-50%); z-index: 3; pointer-events: none;
+             background: rgba(14,22,38,0.78); color: #fff; font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase;
+             padding: 0.4rem 0.8rem; border-radius: 999px; transition: opacity 0.4s; white-space: nowrap; }
+  .sc-plans .sc-hint { bottom: 6.9rem; }
+  .sc-photos .sc-hint { bottom: auto; top: 3.4rem; left: 1rem; transform: none; }
+  .sc-box.swiped .sc-hint { opacity: 0; }
+  @media (max-width: 700px) {
+    .sc { padding: 1.25rem 1rem; }
+    .sc-grid { grid-template-columns: 1fr; gap: 1rem; }
+    .sc-photos { aspect-ratio: 4 / 3; }
+    .sc-plans { aspect-ratio: 4 / 5; }
+    .sc-nav { width: 34px; height: 34px; font-size: 1rem; }
+    .sc-prev { left: 0.4rem; } .sc-next { right: 0.4rem; }
+    .sc-plans .sc-slide img { padding: 3.4rem 0.75rem 6.5rem; }
+  }
+</style>
+<script>
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('.sc-box'), function (box) {
+    var track = box.querySelector('.sc-track'), count = box.querySelector('.sc-count');
+    // slides a filter has hidden don't count
+    function n() { return Array.prototype.filter.call(track.children, function (c) { return !c.hidden; }).length || 1; }
+    function idx() { return Math.round(track.scrollLeft / track.clientWidth); }
+    function go(i) { var k = n(); track.scrollTo({ left: ((i + k) % k) * track.clientWidth, behavior: 'smooth' }); }
+    track.addEventListener('scroll', function () {
+      count.textContent = (idx() + 1) + ' / ' + n();
+      if (idx() > 0) box.classList.add('swiped');
+    }, { passive: true });
+    // a little nudge the first time the square comes into view: it slides, so there is more
+    if ('IntersectionObserver' in window && n() > 1) {
+      var io = new IntersectionObserver(function (es) {
+        if (!es[0].isIntersecting) return;
+        io.disconnect();
+        setTimeout(function () {
+          track.scrollTo({ left: track.clientWidth * 0.18, behavior: 'smooth' });
+          setTimeout(function () { track.scrollTo({ left: 0, behavior: 'smooth' }); }, 650);
+        }, 500);
+      }, { threshold: 0.6 });
+      io.observe(box);
+    }
+    box.querySelector('.sc-prev').addEventListener('click', function () { go(idx() - 1); });
+    box.querySelector('.sc-next').addEventListener('click', function () { go(idx() + 1); });
+  });
+  document.addEventListener('click', function (e) {
+    var s = e.target.closest('.sc-plans .sc-slide'); if (!s) return;
+    var fig = document.getElementById('plan-' + s.getAttribute('data-plan'));
+    if (fig) { e.preventDefault(); fig.click(); }
+  });
+})();
+</script>
+<script>
+(function () {
+  // size buttons: show only the floor plans in that range in the plans square
+  var bar = document.querySelector('.bt-chips'); if (!bar) return;
+  function fits(k, s, ph) {
+    if (k === 'all') return true; if (k === 'ph') return ph;
+    if (k === 'lt500') return s > 0 && s < 500; if (k === '500') return s >= 500 && s < 700;
+    if (k === '700') return s >= 700 && s < 1000; return s >= 1000;
+  }
+  bar.addEventListener('click', function (e) {
+    var b = e.target.closest('.bt-chip'); if (!b) return;
+    Array.prototype.forEach.call(bar.children, function (c) { c.classList.toggle('on', c === b); });
+    var k = b.getAttribute('data-k');
+    Array.prototype.forEach.call(document.querySelectorAll('.sc-plans .sc-slide'), function (s) {
+      s.hidden = !fits(k, +s.getAttribute('data-sqft'), s.hasAttribute('data-ph'));
+    });
+    var t = document.querySelector('.sc-plans .sc-track');
+    if (t) { t.scrollLeft = 0; t.dispatchEvent(new Event('scroll')); }
+  });
+})();
+// a plan in the square opens that plan's own card (hand-built pages)
+document.addEventListener('click', function (e) {
+  var s = e.target.closest('.sc-plans .sc-slide[data-sel]'); if (!s) return;
+  e.preventDefault();
+  var c = document.querySelectorAll(s.getAttribute('data-sel'))[+s.getAttribute('data-i')]; if (c) c.click();
+});
+document.addEventListener('click', function (e) { if (e.target.closest('.sc-slide.no-link')) e.preventDefault(); });
+</script>
+<!-- bt-squares:end -->
+
+
+
+
+
 
 <div class="page-header">
   <div class="page-eyebrow">Pickering &middot; Chestnut Hill Developments</div>
-  <h1 class="page-title">Universal City <em>East</em></h1>
+  <div class="page-title">Universal City <em>East</em></div>
   <p class="page-desc">Part of Pickering&rsquo;s master-planned Universal City community, Universal City East is a 27-storey tower steps from Pickering GO Station &mdash; 25 minutes to Union Station by express train. Located at Bayly St &amp; Sandy Beach Rd, minutes from Hwy 401 and Pickering Town Centre.</p>
   <div class="page-stats">
     <div class="stat-item"><div class="stat-val">320</div><div class="stat-lbl">Suites</div></div>
@@ -282,6 +458,5 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 <script src="../js/sofia.js"></script>
 <script src="../js/protect.js"></script>
 <script src="../js/modal-full-plan.js"></script>
-<script src="../js/swipe-rows.js?v=1" defer></script>
 </body>
 </html>

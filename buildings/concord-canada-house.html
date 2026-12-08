@@ -194,6 +194,43 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
+<style>
+/* bt:start: blue header, size buttons and the two squares (scripts/building_top.py) */
+.bt-head { background: #002244; color: #fff; padding: 26px 3rem 24px; }
+.bt-badge { display: inline-block; background: #c9a84c; color: #17130a; font-size: 10.5px; font-weight: 600; letter-spacing: 0.1em;
+            text-transform: uppercase; padding: 6px 10px; border-radius: 3px; margin-bottom: 12px; }
+.bt-eyebrow { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-bottom: 8px; }
+.bt-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(28px, 3.4vw, 44px); font-weight: 400; color: #fff; line-height: 1.08; margin: 0; }
+.bt-addr { font-size: 13px; color: rgba(255,255,255,0.6); margin-top: 8px; }
+.bt-desc { font-size: 13.5px; line-height: 1.6; color: rgba(255,255,255,0.72); margin: 10px 0 0; max-width: 760px; }
+.bt-facts { display: flex; flex-wrap: wrap; gap: 14px 34px; margin-top: 18px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.12); }
+.bt-fact span { display: block; font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(255,255,255,0.45); }
+.bt-fact b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 400; color: #e0c77d; margin-top: 3px; }
+.bt-head + .facts { background: #002244; border-top: 1px solid rgba(255,255,255,0.1); }
+.bt-chips { display: flex; flex-wrap: wrap; gap: 10px; padding: 0 0 18px; }
+.bt-chip { font: 500 13px/1 'Outfit', system-ui, sans-serif; color: #2b2b2b; background: #fff; border: 1px solid #e3ddd1;
+           padding: 11px 16px; border-radius: 2px; cursor: pointer; letter-spacing: 0.01em; }
+.bt-chip:hover { border-color: #c9a84c; color: #9a7b2c; }
+.bt-chip.on { background: #c9a84c; border-color: #c9a84c; color: #fff; }
+.sc .sc-slide[hidden] { display: none; }
+.sc-plans .sc-cap b, .sc-plans .sc-cap i { color: #002244; }
+.sc-plans .sc-cap span { color: #6b6b6b; }
+.sc-plans .sc-tag { color: #002244; }
+.sc-plans .sc-cap { background: #fff; }
+.sc.one .sc-grid { grid-template-columns: minmax(0, 640px); }
+.sc-slide.no-link { cursor: default; }
+@media (max-width: 700px) {
+  .bt-head { padding: 18px 1.1rem 18px; }
+  .bt-facts { gap: 12px 22px; }
+  .bt-fact b { font-size: 18px; }
+  .bt-chips { gap: 8px; padding-bottom: 14px; overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none; }
+  .bt-chips::-webkit-scrollbar { display: none; }
+  .bt-chip { white-space: nowrap; padding: 10px 13px; font-size: 12.5px; }
+  .sc.one .sc-grid { grid-template-columns: 1fr; }
+}
+.hero { display: none !important; }
+/* bt:end */
+</style>
 </head>
 <body>
 
@@ -203,6 +240,196 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 <a href="../about.html" style="font-size:0.68rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--text-muted); text-decoration:none;" onmouseover="this.style.color='#002244'" onmouseout="this.style.color='var(--text-muted)'">About</a>
   <a href="tel:6479240848" class="nav-cta">647-924-0848</a>
 </nav>
+<!-- bt-head:start -->
+<header class="bt-head">
+  <div class="bt-eyebrow">Concord Adex &middot; CityPlace &middot; CN Tower</div>
+  <h1 class="bt-title">Concord Canada House</h1>
+  <div class="bt-addr">1 &amp; 3 Concord CityPlace Way, Toronto</div>
+  <div class="bt-facts"><div class="bt-fact"><span>From</span><b>$482,000</b></div><div class="bt-fact"><span>Floor plans</span><b>43</b></div><div class="bt-fact"><span>East Tower</span><b>68 storeys</b></div><div class="bt-fact"><span>West Tower</span><b>79 storeys</b></div><div class="bt-fact"><span>Penthouses</span><b>Floors 69&ndash;70 &amp; 80&ndash;81</b></div></div>
+</header>
+<!-- bt-head:end -->
+<!-- bt-squares:start -->
+<section class="sc" aria-label="Photos and floor plans">
+  <div class="bt-chips"><button type="button" class="bt-chip on" data-k="all">All</button><button type="button" class="bt-chip" data-k="lt500">Under 500 sq ft</button><button type="button" class="bt-chip" data-k="500">500 &ndash; 700 sq ft</button><button type="button" class="bt-chip" data-k="700">700 &ndash; 1,000 sq ft</button><button type="button" class="bt-chip" data-k="1000">1,000+ sq ft</button><button type="button" class="bt-chip" data-k="ph">Penthouses</button></div>
+  <div class="sc-grid">
+    <div class="sc-box sc-photos">
+      <div class="sc-count">1 / 12</div><div class="sc-hint">Swipe for more &rsaquo;</div>
+      <div class="sc-track">
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-social-01-600.avif 600w, ../neighbourhoods/images/ch-social-01-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-social-01-600.webp 600w, ../neighbourhoods/images/ch-social-01-1200.webp 1200w"><img src="../neighbourhoods/images/ch-social-01.jpg" alt="Concord Canada House" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-social-02-600.avif 600w, ../neighbourhoods/images/ch-social-02-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-social-02-600.webp 600w, ../neighbourhoods/images/ch-social-02-1200.webp 1200w"><img src="../neighbourhoods/images/ch-social-02.jpg" alt="Concord Canada House" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-cn-tower-night-clean-600.avif 600w, ../neighbourhoods/images/ch-cn-tower-night-clean-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-cn-tower-night-clean-600.webp 600w, ../neighbourhoods/images/ch-cn-tower-night-clean-1200.webp 1200w"><img src="../neighbourhoods/images/ch-cn-tower-night-clean.jpg" alt="Concord Canada House" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-maple-leaf-clean-600.avif 600w, ../neighbourhoods/images/ch-maple-leaf-clean-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-maple-leaf-clean-600.webp 600w, ../neighbourhoods/images/ch-maple-leaf-clean-1200.webp 1200w"><img src="../neighbourhoods/images/ch-maple-leaf-clean.jpg" alt="Concord Canada House" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-view-clean-600.avif 600w, ../neighbourhoods/images/ch-east-view-clean-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-view-clean-600.webp 600w, ../neighbourhoods/images/ch-east-view-clean-1200.webp 1200w"><img src="../neighbourhoods/images/ch-east-view-clean.jpg" alt="Concord Canada House" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-balcony-lake-view-clean-600.avif 600w, ../neighbourhoods/images/ch-balcony-lake-view-clean-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-balcony-lake-view-clean-600.webp 600w, ../neighbourhoods/images/ch-balcony-lake-view-clean-1200.webp 1200w"><img src="../neighbourhoods/images/ch-balcony-lake-view-clean.jpg" alt="Concord Canada House" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-balcony-clean-600.avif 600w, ../neighbourhoods/images/ch-balcony-clean-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-balcony-clean-600.webp 600w, ../neighbourhoods/images/ch-balcony-clean-1200.webp 1200w"><img src="../neighbourhoods/images/ch-balcony-clean.jpg" alt="Concord Canada House" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-living-room-clean-600.avif 600w, ../neighbourhoods/images/ch-living-room-clean-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-living-room-clean-600.webp 600w, ../neighbourhoods/images/ch-living-room-clean-1200.webp 1200w"><img src="../neighbourhoods/images/ch-living-room-clean.jpg" alt="Concord Canada House" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-sky-pool-clean-600.avif 600w, ../neighbourhoods/images/ch-sky-pool-clean-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-sky-pool-clean-600.webp 600w, ../neighbourhoods/images/ch-sky-pool-clean-1200.webp 1200w"><img src="../neighbourhoods/images/ch-sky-pool-clean.jpg" alt="Concord Canada House" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-sky-lounge-clean-600.avif 600w, ../neighbourhoods/images/ch-sky-lounge-clean-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-sky-lounge-clean-600.webp 600w, ../neighbourhoods/images/ch-sky-lounge-clean-1200.webp 1200w"><img src="../neighbourhoods/images/ch-sky-lounge-clean.jpg" alt="Concord Canada House" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-sky-gym-clean-600.avif 600w, ../neighbourhoods/images/ch-sky-gym-clean-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-sky-gym-clean-600.webp 600w, ../neighbourhoods/images/ch-sky-gym-clean-1200.webp 1200w"><img src="../neighbourhoods/images/ch-sky-gym-clean.jpg" alt="Concord Canada House" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-amenity-kitchen-clean-600.avif 600w, ../neighbourhoods/images/ch-amenity-kitchen-clean-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-amenity-kitchen-clean-600.webp 600w, ../neighbourhoods/images/ch-amenity-kitchen-clean-1200.webp 1200w"><img src="../neighbourhoods/images/ch-amenity-kitchen-clean.jpg" alt="Concord Canada House" loading="lazy" decoding="async"></picture></a>
+      </div>
+      <button type="button" class="sc-nav sc-prev" aria-label="Previous">&lsaquo;</button><button type="button" class="sc-nav sc-next" aria-label="Next">&rsaquo;</button>
+    </div>
+    <div class="sc-box sc-plans">
+      <div class="sc-tag">Floor plans &middot; tap to enlarge</div><div class="sc-count">1 / 37</div><div class="sc-hint">Swipe for more &rsaquo;</div>
+      <div class="sc-track">
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="32" data-sqft="770"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-1911-600.avif 600w, ../neighbourhoods/images/ch-west-1911-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-1911-600.webp 600w, ../neighbourhoods/images/ch-west-1911-1200.webp 1200w"><img src="../neighbourhoods/images/ch-west-1911.jpg" alt="Suite 1911 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>770 sq ft</b><span>West Tower · Model Suite &middot; 2 Bedroom</span><i>$789,000</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="33" data-sqft="770"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-4311-600.avif 600w, ../neighbourhoods/images/ch-west-4311-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-4311-600.webp 600w, ../neighbourhoods/images/ch-west-4311-1200.webp 1200w"><img src="../neighbourhoods/images/ch-west-4311.jpg" alt="Suite 4311 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>770 sq ft</b><span>West Tower &middot; 2 Bedroom</span><i>$844,000</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="7" data-sqft="760"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-3010-600.avif 600w, ../neighbourhoods/images/ch-east-3010-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-3010-600.webp 600w, ../neighbourhoods/images/ch-east-3010-1200.webp 1200w"><img src="../neighbourhoods/images/ch-east-3010.jpg" alt="Suite 3010 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>760 sq ft</b><span>East Tower · Model Suite &middot; 2 Bedroom</span><i>$799,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="8" data-sqft="760"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-2903-600.avif 600w, ../neighbourhoods/images/ch-east-2903-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-2903-600.webp 600w, ../neighbourhoods/images/ch-east-2903-1200.webp 1200w"><img src="../neighbourhoods/images/ch-east-2903.jpg" alt="Suite 2903 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>760 sq ft</b><span>East Tower &middot; 2 Bedroom</span><i>$749,000</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="9" data-sqft="760"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-3903-600.avif 600w, ../neighbourhoods/images/ch-east-3903-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-3903-600.webp 600w, ../neighbourhoods/images/ch-east-3903-1200.webp 1200w"><img src="../neighbourhoods/images/ch-east-3903.jpg" alt="Suite 3903 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>760 sq ft</b><span>East Tower &middot; 2 Bedroom</span><i>$777,000</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="10" data-sqft="760"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-4203-600.avif 600w, ../neighbourhoods/images/ch-east-4203-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-4203-600.webp 600w, ../neighbourhoods/images/ch-east-4203-1200.webp 1200w"><img src="../neighbourhoods/images/ch-east-4203.jpg" alt="Suite 4203 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>760 sq ft</b><span>East Tower &middot; 2 Bedroom</span><i>$829,000</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="16" data-sqft="760" data-ph><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-east-7006-600.avif 600w, ../neighbourhoods/images/ch-ph-east-7006-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-east-7006-600.webp 600w, ../neighbourhoods/images/ch-ph-east-7006-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-east-7006.jpg" alt="East Tower penthouse 760 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>760 sq ft</b><span>East Tower &middot; Penthouse · 2 Bedroom + Study</span><i>Price on request</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="31" data-sqft="740"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-5203-600.avif 600w, ../neighbourhoods/images/ch-west-5203-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-5203-600.webp 600w, ../neighbourhoods/images/ch-west-5203-1200.webp 1200w"><img src="../neighbourhoods/images/ch-west-5203.jpg" alt="Suite 5203 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>740 sq ft</b><span>West Tower &middot; 2 Bedroom</span><i>$799,000</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="17" data-sqft="718" data-ph><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-east-7007-600.avif 600w, ../neighbourhoods/images/ch-ph-east-7007-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-east-7007-600.webp 600w, ../neighbourhoods/images/ch-ph-east-7007-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-east-7007.jpg" alt="East Tower penthouse 718 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>718 sq ft</b><span>East Tower &middot; Penthouse · 2 Bedroom</span><i>Price on request</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="30" data-sqft="692"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-5105-600.avif 600w, ../neighbourhoods/images/ch-west-5105-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-5105-600.webp 600w, ../neighbourhoods/images/ch-west-5105-1200.webp 1200w"><img src="../neighbourhoods/images/ch-west-5105.jpg" alt="Suite 5105 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>692 sq ft</b><span>West Tower · Model Suite &middot; 2 Bedroom</span><i>$699,000</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="4" data-sqft="650"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-4807-600.avif 600w, ../neighbourhoods/images/ch-east-4807-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-4807-600.webp 600w, ../neighbourhoods/images/ch-east-4807-1200.webp 1200w"><img src="../neighbourhoods/images/ch-east-4807.jpg" alt="Suite 4807 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>650 sq ft</b><span>East Tower &middot; 1 Bedroom + Den</span><i>$699,000</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="29" data-sqft="650"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-2706-600.avif 600w, ../neighbourhoods/images/ch-west-2706-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-2706-600.webp 600w, ../neighbourhoods/images/ch-west-2706-1200.webp 1200w"><img src="../neighbourhoods/images/ch-west-2706.jpg" alt="Suite 2706 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>650 sq ft</b><span>West Tower &middot; 1 Bedroom + Den (2 Bath)</span><i>$665,000</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="11" data-sqft="908"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-1805-600.avif 600w, ../neighbourhoods/images/ch-east-1805-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-1805-600.webp 600w, ../neighbourhoods/images/ch-east-1805-1200.webp 1200w"><img src="../neighbourhoods/images/ch-east-1805.jpg" alt="Suite 1805 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>908 sq ft</b><span>East Tower &middot; 3 Bedroom</span><i>$849,000</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="34" data-sqft="920"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-1910-600.avif 600w, ../neighbourhoods/images/ch-west-1910-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-1910-600.webp 600w, ../neighbourhoods/images/ch-west-1910-1200.webp 1200w"><img src="../neighbourhoods/images/ch-west-1910.jpg" alt="Suite 1910 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>920 sq ft</b><span>West Tower &middot; 3 Bedroom</span><i>$889,000</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="35" data-sqft="920"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-4310-600.avif 600w, ../neighbourhoods/images/ch-west-4310-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-4310-600.webp 600w, ../neighbourhoods/images/ch-west-4310-1200.webp 1200w"><img src="../neighbourhoods/images/ch-west-4310.jpg" alt="Suite 4310 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>920 sq ft</b><span>West Tower &middot; 3 Bedroom</span><i>$999,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="12" data-sqft="923"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-4808-600.avif 600w, ../neighbourhoods/images/ch-east-4808-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-4808-600.webp 600w, ../neighbourhoods/images/ch-east-4808-1200.webp 1200w"><img src="../neighbourhoods/images/ch-east-4808.jpg" alt="Suite 4808 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>923 sq ft</b><span>East Tower &middot; 3 Bedroom</span><i>$939,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="3" data-sqft="578"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-2807-600.avif 600w, ../neighbourhoods/images/ch-east-2807-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-2807-600.webp 600w, ../neighbourhoods/images/ch-east-2807-1200.webp 1200w"><img src="../neighbourhoods/images/ch-east-2807.jpg" alt="Suite 2807 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>578 sq ft</b><span>East Tower &middot; 1 Bedroom</span><i>$599,000</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="5" data-sqft="578"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-5606-600.avif 600w, ../neighbourhoods/images/ch-east-5606-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-5606-600.webp 600w, ../neighbourhoods/images/ch-east-5606-1200.webp 1200w"><img src="../neighbourhoods/images/ch-east-5606.jpg" alt="Suite 5606 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>578 sq ft</b><span>East Tower · Model Suite &middot; 1 Bedroom + Den</span><i>$619,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="24" data-sqft="505"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-3302-600.avif 600w, ../neighbourhoods/images/ch-west-3302-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-3302-600.webp 600w, ../neighbourhoods/images/ch-west-3302-1200.webp 1200w"><img src="../neighbourhoods/images/ch-west-3302.jpg" alt="Suite 3302 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>505 sq ft</b><span>West Tower &middot; 1 Bedroom</span><i>$499,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="1" data-sqft="502"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-4512-600.avif 600w, ../neighbourhoods/images/ch-east-4512-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-4512-600.webp 600w, ../neighbourhoods/images/ch-east-4512-1200.webp 1200w"><img src="../neighbourhoods/images/ch-east-4512.jpg" alt="Suite 4512 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>502 sq ft</b><span>East Tower &middot; 1 Bedroom</span><i>$509,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="2" data-sqft="502"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-4912-600.avif 600w, ../neighbourhoods/images/ch-east-4912-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-4912-600.webp 600w, ../neighbourhoods/images/ch-east-4912-1200.webp 1200w"><img src="../neighbourhoods/images/ch-east-4912.jpg" alt="Suite 4912 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>502 sq ft</b><span>East Tower &middot; 1 Bedroom</span><i>$499,000</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="18" data-sqft="1038" data-ph><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-east-7008-600.avif 600w, ../neighbourhoods/images/ch-ph-east-7008-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-east-7008-600.webp 600w, ../neighbourhoods/images/ch-ph-east-7008-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-east-7008.jpg" alt="East Tower penthouse 1,038 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,038 sq ft</b><span>East Tower &middot; Penthouse · 3 Bedroom</span><i>Price on request</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="23" data-sqft="492"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-2115-600.avif 600w, ../neighbourhoods/images/ch-west-2115-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-2115-600.webp 600w, ../neighbourhoods/images/ch-west-2115-1200.webp 1200w"><img src="../neighbourhoods/images/ch-west-2115.jpg" alt="Suite 2115 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>492 sq ft</b><span>West Tower &middot; 1 Bedroom</span><i>$482,000</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="25" data-sqft="492"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-5701-600.avif 600w, ../neighbourhoods/images/ch-west-5701-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-5701-600.webp 600w, ../neighbourhoods/images/ch-west-5701-1200.webp 1200w"><img src="../neighbourhoods/images/ch-west-5701.jpg" alt="Suite 5701 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>492 sq ft</b><span>West Tower &middot; 1 Bedroom</span><i>$510,500</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="15" data-sqft="1050"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-loft-6512-600.avif 600w, ../neighbourhoods/images/ch-east-loft-6512-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-loft-6512-600.webp 600w, ../neighbourhoods/images/ch-east-loft-6512-1200.webp 1200w"><img src="../neighbourhoods/images/ch-east-loft-6512.jpg" alt="Sky Loft 6512 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,050 sq ft</b><span>East Tower · Sky Loft &middot; Sky Loft · 2 Bedroom</span><i>$999,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="37" data-sqft="1051" data-ph><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-west-8101-600.avif 600w, ../neighbourhoods/images/ch-ph-west-8101-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-west-8101-600.webp 600w, ../neighbourhoods/images/ch-ph-west-8101-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-west-8101.jpg" alt="West Tower penthouse 1,051 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,051 sq ft</b><span>West Tower &middot; Penthouse · 3 Bedroom</span><i>Price on request</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="0" data-sqft="485"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-3801-600.avif 600w, ../neighbourhoods/images/ch-east-3801-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-east-3801-600.webp 600w, ../neighbourhoods/images/ch-east-3801-1200.webp 1200w"><img src="../neighbourhoods/images/ch-east-3801.jpg" alt="Suite 3801 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>485 sq ft</b><span>East Tower &middot; 1 Bedroom</span><i>$489,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="19" data-sqft="1198" data-ph><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-east-7005-600.avif 600w, ../neighbourhoods/images/ch-ph-east-7005-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-east-7005-600.webp 600w, ../neighbourhoods/images/ch-ph-east-7005-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-east-7005.jpg" alt="East Tower penthouse 1,198 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,198 sq ft</b><span>East Tower &middot; Penthouse · 3 Bedroom</span><i>Price on request</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="36" data-sqft="1198"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-7905-600.avif 600w, ../neighbourhoods/images/ch-west-7905-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-west-7905-600.webp 600w, ../neighbourhoods/images/ch-west-7905-1200.webp 1200w"><img src="../neighbourhoods/images/ch-west-7905.jpg" alt="Suite 7905 Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,198 sq ft</b><span>West Tower · Upper &middot; 3 Bedroom</span><i>$1,554,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="38" data-sqft="1198" data-ph><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-west-8103-600.avif 600w, ../neighbourhoods/images/ch-ph-west-8103-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-west-8103-600.webp 600w, ../neighbourhoods/images/ch-ph-west-8103-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-west-8103.jpg" alt="West Tower penthouse 1,198 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,198 sq ft</b><span>West Tower &middot; Penthouse · 3 Bedroom</span><i>Price on request</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="39" data-sqft="1448" data-ph><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-west-8102-600.avif 600w, ../neighbourhoods/images/ch-ph-west-8102-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-west-8102-600.webp 600w, ../neighbourhoods/images/ch-ph-west-8102-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-west-8102.jpg" alt="West Tower penthouse 1,448 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,448 sq ft</b><span>West Tower &middot; Penthouse · 3 Bedroom</span><i>Price on request</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="20" data-sqft="1590" data-ph><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-east-7002-600.avif 600w, ../neighbourhoods/images/ch-ph-east-7002-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-east-7002-600.webp 600w, ../neighbourhoods/images/ch-ph-east-7002-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-east-7002.jpg" alt="East Tower penthouse 1,590 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,590 sq ft</b><span>East Tower &middot; Penthouse · 3 Bedroom + Family</span><i>Price on request</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="40" data-sqft="1628" data-ph><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-west-8106-600.avif 600w, ../neighbourhoods/images/ch-ph-west-8106-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-west-8106-600.webp 600w, ../neighbourhoods/images/ch-ph-west-8106-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-west-8106.jpg" alt="West Tower penthouse 1,628 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,628 sq ft</b><span>West Tower &middot; Penthouse · 3 Bedroom + Family</span><i>Price on request</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="21" data-sqft="1992" data-ph><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-east-7001-600.avif 600w, ../neighbourhoods/images/ch-ph-east-7001-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-east-7001-600.webp 600w, ../neighbourhoods/images/ch-ph-east-7001-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-east-7001.jpg" alt="East Tower penthouse 1,992 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,992 sq ft</b><span>East Tower &middot; Penthouse · 3 Bedroom + Media · two levels</span><i>Price on request</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="41" data-sqft="2020" data-ph><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-west-8107-600.avif 600w, ../neighbourhoods/images/ch-ph-west-8107-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-west-8107-600.webp 600w, ../neighbourhoods/images/ch-ph-west-8107-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-west-8107.jpg" alt="West Tower penthouse 2,020 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>2,020 sq ft</b><span>West Tower &middot; Penthouse · 3 Bedroom + Media · two levels</span><i>Price on request</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="42" data-sqft="2288" data-ph><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-west-8105-600.avif 600w, ../neighbourhoods/images/ch-ph-west-8105-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-west-8105-600.webp 600w, ../neighbourhoods/images/ch-ph-west-8105-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-west-8105.jpg" alt="West Tower penthouse 2,288 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>2,288 sq ft</b><span>West Tower &middot; Penthouse · 3 Bedroom + Media + Den · two levels</span><i>Price on request</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="22" data-sqft="2308" data-ph><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-east-7003-600.avif 600w, ../neighbourhoods/images/ch-ph-east-7003-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/ch-ph-east-7003-600.webp 600w, ../neighbourhoods/images/ch-ph-east-7003-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-east-7003.jpg" alt="East Tower penthouse 2,308 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>2,308 sq ft</b><span>East Tower &middot; Penthouse · 3 Bedroom + Media · two levels</span><i>Price on request</i></div></a>
+      </div>
+      <button type="button" class="sc-nav sc-prev" aria-label="Previous">&lsaquo;</button><button type="button" class="sc-nav sc-next" aria-label="Next">&rsaquo;</button>
+    </div>
+  </div>
+</section>
+<style>
+  .sc { padding: 2.5rem 3rem; }
+  .sc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .sc-box { position: relative; aspect-ratio: 4 / 3; max-height: 78vh; border-radius: 6px; overflow: hidden; background: #fff;
+            border: 1px solid var(--border); }
+  .sc-track { display: flex; height: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+              -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+  .sc-track::-webkit-scrollbar { display: none; }
+  .sc-slide { flex: 0 0 100%; height: 100%; scroll-snap-align: start; position: relative; display: block;
+              color: inherit; text-decoration: none; cursor: pointer; }
+  .sc-slide picture, .sc-slide img { display: block; width: 100%; height: 100%; }
+  .sc-photos .sc-slide img { object-fit: cover; }
+  .sc-plans .sc-slide img { object-fit: contain; padding: 3.6rem 1.5rem 6.5rem; box-sizing: border-box; }   /* clear of the label */
+  .sc-tag { position: absolute; top: 1rem; left: 1rem; z-index: 2; background: rgba(255,255,255,0.94); color: var(--navy);
+            font-size: 0.62rem; letter-spacing: 0.16em; text-transform: uppercase; padding: 0.45rem 0.75rem; border-radius: 999px;
+            pointer-events: none; }
+  .sc-photos .sc-tag { background: rgba(14,22,38,0.72); color: #fff; }
+  .sc-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 1rem 1.25rem; pointer-events: none; }
+  .sc-photos .sc-cap { color: #fff; font-size: 0.85rem; background: linear-gradient(transparent, rgba(0,0,0,0.55)); padding-top: 3rem; }
+  .sc-plans .sc-cap { background: #fff; border-top: 1px solid var(--border); }
+  .sc-cap b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 500; color: var(--navy); line-height: 1.1; }
+  .sc-cap span { display: block; font-size: 0.78rem; color: var(--muted, #6b6b6b); margin-top: 0.2rem; }
+  .sc-cap i { display: block; font-style: normal; font-weight: 600; color: var(--navy); margin-top: 0.3rem; }
+  .sc-nav { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; width: 40px; height: 40px; border-radius: 50%;
+            border: 0; background: rgba(255,255,255,0.94); color: var(--navy); font-size: 1.1rem; cursor: pointer;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15); display: grid; place-items: center; }
+  .sc-prev { left: 0.75rem; } .sc-next { right: 0.75rem; }
+  .sc-count { position: absolute; top: 1rem; right: 1rem; z-index: 2; background: rgba(14,22,38,0.72); color: #fff;
+              font-size: 0.7rem; padding: 0.35rem 0.65rem; border-radius: 999px; pointer-events: none; }
+  .sc-plans .sc-count { background: var(--navy); }
+  /* arrows stay on phones too, so people know there is more to swipe */
+  .sc-hint { position: absolute; left: 50%; bottom: 0.9rem; transform: translateX(-50%); z-index: 3; pointer-events: none;
+             background: rgba(14,22,38,0.78); color: #fff; font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase;
+             padding: 0.4rem 0.8rem; border-radius: 999px; transition: opacity 0.4s; white-space: nowrap; }
+  .sc-plans .sc-hint { bottom: 6.9rem; }
+  .sc-photos .sc-hint { bottom: auto; top: 3.4rem; left: 1rem; transform: none; }
+  .sc-box.swiped .sc-hint { opacity: 0; }
+  @media (max-width: 700px) {
+    .sc { padding: 1.25rem 1rem; }
+    .sc-grid { grid-template-columns: 1fr; gap: 1rem; }
+    .sc-photos { aspect-ratio: 4 / 3; }
+    .sc-plans { aspect-ratio: 4 / 5; }
+    .sc-nav { width: 34px; height: 34px; font-size: 1rem; }
+    .sc-prev { left: 0.4rem; } .sc-next { right: 0.4rem; }
+    .sc-plans .sc-slide img { padding: 3.4rem 0.75rem 6.5rem; }
+  }
+</style>
+<script>
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('.sc-box'), function (box) {
+    var track = box.querySelector('.sc-track'), count = box.querySelector('.sc-count');
+    // slides a filter has hidden don't count
+    function n() { return Array.prototype.filter.call(track.children, function (c) { return !c.hidden; }).length || 1; }
+    function idx() { return Math.round(track.scrollLeft / track.clientWidth); }
+    function go(i) { var k = n(); track.scrollTo({ left: ((i + k) % k) * track.clientWidth, behavior: 'smooth' }); }
+    track.addEventListener('scroll', function () {
+      count.textContent = (idx() + 1) + ' / ' + n();
+      if (idx() > 0) box.classList.add('swiped');
+    }, { passive: true });
+    // a little nudge the first time the square comes into view: it slides, so there is more
+    if ('IntersectionObserver' in window && n() > 1) {
+      var io = new IntersectionObserver(function (es) {
+        if (!es[0].isIntersecting) return;
+        io.disconnect();
+        setTimeout(function () {
+          track.scrollTo({ left: track.clientWidth * 0.18, behavior: 'smooth' });
+          setTimeout(function () { track.scrollTo({ left: 0, behavior: 'smooth' }); }, 650);
+        }, 500);
+      }, { threshold: 0.6 });
+      io.observe(box);
+    }
+    box.querySelector('.sc-prev').addEventListener('click', function () { go(idx() - 1); });
+    box.querySelector('.sc-next').addEventListener('click', function () { go(idx() + 1); });
+  });
+  document.addEventListener('click', function (e) {
+    var s = e.target.closest('.sc-plans .sc-slide'); if (!s) return;
+    var fig = document.getElementById('plan-' + s.getAttribute('data-plan'));
+    if (fig) { e.preventDefault(); fig.click(); }
+  });
+})();
+</script>
+<script>
+(function () {
+  // size buttons: show only the floor plans in that range in the plans square
+  var bar = document.querySelector('.bt-chips'); if (!bar) return;
+  function fits(k, s, ph) {
+    if (k === 'all') return true; if (k === 'ph') return ph;
+    if (k === 'lt500') return s > 0 && s < 500; if (k === '500') return s >= 500 && s < 700;
+    if (k === '700') return s >= 700 && s < 1000; return s >= 1000;
+  }
+  bar.addEventListener('click', function (e) {
+    var b = e.target.closest('.bt-chip'); if (!b) return;
+    Array.prototype.forEach.call(bar.children, function (c) { c.classList.toggle('on', c === b); });
+    var k = b.getAttribute('data-k');
+    Array.prototype.forEach.call(document.querySelectorAll('.sc-plans .sc-slide'), function (s) {
+      s.hidden = !fits(k, +s.getAttribute('data-sqft'), s.hasAttribute('data-ph'));
+    });
+    var t = document.querySelector('.sc-plans .sc-track');
+    if (t) { t.scrollLeft = 0; t.dispatchEvent(new Event('scroll')); }
+  });
+})();
+// a plan in the square opens that plan's own card (hand-built pages)
+document.addEventListener('click', function (e) {
+  var s = e.target.closest('.sc-plans .sc-slide[data-sel]'); if (!s) return;
+  e.preventDefault();
+  var c = document.querySelectorAll(s.getAttribute('data-sel'))[+s.getAttribute('data-i')]; if (c) c.click();
+});
+document.addEventListener('click', function (e) { if (e.target.closest('.sc-slide.no-link')) e.preventDefault(); });
+</script>
+<!-- bt-squares:end -->
+
+
+
+
+
 
 <!-- HERO -->
 <div class="hero">
@@ -210,7 +437,7 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
   <div class="hero-overlay"></div>
   <div class="hero-content">
     <div class="hero-eyebrow">Toronto &middot; CityPlace &middot; Concord Adex</div>
-    <h1 class="hero-title">Concord <em>Canada House</em></h1>
+    <div class="hero-title">Concord <em>Canada House</em></div>
     <div class="hero-meta">
       <div class="hero-meta-item"><strong>1 &amp; 3 Concord CityPlace Way</strong></div>
       <div class="hero-meta-item"><strong>East Tower:</strong> 68 Storeys</div>
@@ -256,7 +483,7 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
     <button class="fp-filter-btn" data-filter="1000+">1,000+ sq ft</button>
   </div>
 
-  <h3 class="tower-heading" data-tower="east">East Tower <em>1 Concord CityPlace Way</em> <span class="tower-addr" data-east-count>23 suites</span></h3>
+  <h3 class="tower-heading" data-tower="east">East Tower <em>1 Concord CityPlace Way</em> <span class="tower-addr" data-east-count>16 suites</span></h3>
   <div class="fp-grid" id="fp-grid-east">
 
     <div class="fp-card" data-sqft="485" data-tower="east" onclick="openModal('e-3801')">
@@ -486,6 +713,17 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
       </div>
     </div>
 
+
+
+
+
+
+
+
+  </div>
+
+  <h3 class="tower-heading" data-tower="east">East Tower <em>Penthouses</em> <span class="tower-addr">Floors 69&ndash;70 &middot; 7 suites</span></h3>
+  <div class="fp-grid" id="fp-grid-east-ph">
     <div class="fp-card" data-sqft="760" data-tower="east" onclick="openModal('e-ph-7006')">
       <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-east-7006-600.avif 600w, ../neighbourhoods/images/ch-ph-east-7006-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-east-7006-600.webp 600w, ../neighbourhoods/images/ch-ph-east-7006-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-east-7006.jpg" alt="East Tower penthouse 760 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
@@ -498,7 +736,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         </div>
       </div>
     </div>
-
     <div class="fp-card" data-sqft="718" data-tower="east" onclick="openModal('e-ph-7007')">
       <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-east-7007-600.avif 600w, ../neighbourhoods/images/ch-ph-east-7007-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-east-7007-600.webp 600w, ../neighbourhoods/images/ch-ph-east-7007-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-east-7007.jpg" alt="East Tower penthouse 718 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
@@ -511,7 +748,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         </div>
       </div>
     </div>
-
     <div class="fp-card" data-sqft="1038" data-tower="east" onclick="openModal('e-ph-7008')">
       <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-east-7008-600.avif 600w, ../neighbourhoods/images/ch-ph-east-7008-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-east-7008-600.webp 600w, ../neighbourhoods/images/ch-ph-east-7008-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-east-7008.jpg" alt="East Tower penthouse 1,038 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
@@ -524,7 +760,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         </div>
       </div>
     </div>
-
     <div class="fp-card" data-sqft="1198" data-tower="east" onclick="openModal('e-ph-7005')">
       <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-east-7005-600.avif 600w, ../neighbourhoods/images/ch-ph-east-7005-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-east-7005-600.webp 600w, ../neighbourhoods/images/ch-ph-east-7005-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-east-7005.jpg" alt="East Tower penthouse 1,198 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
@@ -537,7 +772,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         </div>
       </div>
     </div>
-
     <div class="fp-card" data-sqft="1590" data-tower="east" onclick="openModal('e-ph-7002')">
       <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-east-7002-600.avif 600w, ../neighbourhoods/images/ch-ph-east-7002-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-east-7002-600.webp 600w, ../neighbourhoods/images/ch-ph-east-7002-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-east-7002.jpg" alt="East Tower penthouse 1,590 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
@@ -550,7 +784,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         </div>
       </div>
     </div>
-
     <div class="fp-card" data-sqft="1992" data-tower="east" onclick="openModal('e-ph-7001')">
       <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-east-7001-600.avif 600w, ../neighbourhoods/images/ch-ph-east-7001-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-east-7001-600.webp 600w, ../neighbourhoods/images/ch-ph-east-7001-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-east-7001.jpg" alt="East Tower penthouse 1,992 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
@@ -563,7 +796,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         </div>
       </div>
     </div>
-
     <div class="fp-card" data-sqft="2308" data-tower="east" onclick="openModal('e-ph-7003')">
       <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-east-7003-600.avif 600w, ../neighbourhoods/images/ch-ph-east-7003-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-east-7003-600.webp 600w, ../neighbourhoods/images/ch-ph-east-7003-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-east-7003.jpg" alt="East Tower penthouse 2,308 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
@@ -576,12 +808,11 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         </div>
       </div>
     </div>
-
   </div>
 
   <p class="parking-note">&dagger; 3 Bedroom suites in the East Tower require parking purchase (separate fee).</p>
 
-  <h3 class="tower-heading" data-tower="west">West Tower <em>3 Concord CityPlace Way</em> <span class="tower-addr">20 suites</span></h3>
+  <h3 class="tower-heading" data-tower="west">West Tower <em>3 Concord CityPlace Way</em> <span class="tower-addr">14 suites</span></h3>
   <div class="fp-grid" id="fp-grid-west">
 
     <div class="fp-card" data-sqft="492" data-tower="west" onclick="openModal('w-2115')">
@@ -782,6 +1013,16 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
       </div>
     </div>
 
+
+
+
+
+
+
+  </div>
+
+  <h3 class="tower-heading" data-tower="west">West Tower <em>Penthouses</em> <span class="tower-addr">Floors 80&ndash;81 &middot; 6 suites</span></h3>
+  <div class="fp-grid" id="fp-grid-west-ph">
     <div class="fp-card" data-sqft="1051" data-tower="west" onclick="openModal('w-ph-8101')">
       <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-west-8101-600.avif 600w, ../neighbourhoods/images/ch-ph-west-8101-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-west-8101-600.webp 600w, ../neighbourhoods/images/ch-ph-west-8101-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-west-8101.jpg" alt="West Tower penthouse 1,051 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
@@ -794,7 +1035,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         </div>
       </div>
     </div>
-
     <div class="fp-card" data-sqft="1198" data-tower="west" onclick="openModal('w-ph-8103')">
       <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-west-8103-600.avif 600w, ../neighbourhoods/images/ch-ph-west-8103-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-west-8103-600.webp 600w, ../neighbourhoods/images/ch-ph-west-8103-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-west-8103.jpg" alt="West Tower penthouse 1,198 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
@@ -807,7 +1047,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         </div>
       </div>
     </div>
-
     <div class="fp-card" data-sqft="1448" data-tower="west" onclick="openModal('w-ph-8102')">
       <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-west-8102-600.avif 600w, ../neighbourhoods/images/ch-ph-west-8102-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-west-8102-600.webp 600w, ../neighbourhoods/images/ch-ph-west-8102-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-west-8102.jpg" alt="West Tower penthouse 1,448 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
@@ -820,7 +1059,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         </div>
       </div>
     </div>
-
     <div class="fp-card" data-sqft="1628" data-tower="west" onclick="openModal('w-ph-8106')">
       <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-west-8106-600.avif 600w, ../neighbourhoods/images/ch-ph-west-8106-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-west-8106-600.webp 600w, ../neighbourhoods/images/ch-ph-west-8106-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-west-8106.jpg" alt="West Tower penthouse 1,628 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
@@ -833,7 +1071,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         </div>
       </div>
     </div>
-
     <div class="fp-card" data-sqft="2020" data-tower="west" onclick="openModal('w-ph-8107')">
       <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-west-8107-600.avif 600w, ../neighbourhoods/images/ch-ph-west-8107-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-west-8107-600.webp 600w, ../neighbourhoods/images/ch-ph-west-8107-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-west-8107.jpg" alt="West Tower penthouse 2,020 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
@@ -846,7 +1083,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         </div>
       </div>
     </div>
-
     <div class="fp-card" data-sqft="2288" data-tower="west" onclick="openModal('w-ph-8105')">
       <div class="fp-image"><picture><source type="image/avif" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-west-8105-600.avif 600w, ../neighbourhoods/images/ch-ph-west-8105-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 900px) 100vw, 46vw" srcset="../neighbourhoods/images/ch-ph-west-8105-600.webp 600w, ../neighbourhoods/images/ch-ph-west-8105-1200.webp 1200w"><img src="../neighbourhoods/images/ch-ph-west-8105.jpg" alt="West Tower penthouse 2,288 sq ft floor plan" loading="lazy" decoding="async"></picture></div>
       <div class="fp-info">
@@ -859,7 +1095,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         </div>
       </div>
     </div>
-
   </div>
 
   <p class="parking-note">&dagger; 3 Bedroom suites in the West Tower require parking purchase (separate fee).</p>
@@ -869,34 +1104,34 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 <!-- GALLERY -->
 <div class="gallery" id="gallery">
   <div class="gallery-item" onclick="openLightbox(galleryImages, 0)">
-    <img src="../neighbourhoods/images/ch-maple-leaf.jpg" alt="Concord Canada House aerial view" loading="lazy" />
+    <img src="../neighbourhoods/images/ch-maple-leaf-clean.jpg" alt="Concord Canada House aerial view" loading="lazy" />
   </div>
   <div class="gallery-item" onclick="openLightbox(galleryImages, 1)">
-    <img src="../neighbourhoods/images/ch-sky-pool.jpg" alt="Sky Pool with CN Tower views" loading="lazy" />
+    <img src="../neighbourhoods/images/ch-sky-pool-clean.jpg" alt="Sky Pool with CN Tower views" loading="lazy" />
   </div>
   <div class="gallery-item" onclick="openLightbox(galleryImages, 2)">
-    <img src="../neighbourhoods/images/ch-sky-lounge.jpg" alt="Sky Lounge" loading="lazy" />
+    <img src="../neighbourhoods/images/ch-sky-lounge-clean.jpg" alt="Sky Lounge" loading="lazy" />
   </div>
   <div class="gallery-item" onclick="openLightbox(galleryImages, 3)">
-    <img src="../neighbourhoods/images/ch-sky-gym.jpg" alt="Sky Gym" loading="lazy" />
+    <img src="../neighbourhoods/images/ch-sky-gym-clean.jpg" alt="Sky Gym" loading="lazy" />
   </div>
   <div class="gallery-item" onclick="openLightbox(galleryImages, 4)">
-    <img src="../neighbourhoods/images/ch-amenity-kitchen.jpg" alt="Amenity Kitchen" loading="lazy" />
+    <img src="../neighbourhoods/images/ch-amenity-kitchen-clean.jpg" alt="Amenity Kitchen" loading="lazy" />
   </div>
   <div class="gallery-item" onclick="openLightbox(galleryImages, 5)">
-    <img src="../neighbourhoods/images/ch-balcony-lake-view.jpg" alt="Balcony with lake view" loading="lazy" />
+    <img src="../neighbourhoods/images/ch-balcony-lake-view-clean.jpg" alt="Balcony with lake view" loading="lazy" />
   </div>
   <div class="gallery-item" onclick="openLightbox(galleryImages, 6)">
-    <img src="../neighbourhoods/images/ch-balcony.jpg" alt="Private balcony" loading="lazy" />
+    <img src="../neighbourhoods/images/ch-balcony-clean.jpg" alt="Private balcony" loading="lazy" />
   </div>
   <div class="gallery-item" onclick="openLightbox(galleryImages, 7)">
-    <img src="../neighbourhoods/images/ch-living-room.jpg" alt="Living room" loading="lazy" />
+    <img src="../neighbourhoods/images/ch-living-room-clean.jpg" alt="Living room" loading="lazy" />
   </div>
   <div class="gallery-item" onclick="openLightbox(galleryImages, 8)">
-    <img src="../neighbourhoods/images/ch-east-view.jpg" alt="East view of CN Tower" loading="lazy" />
+    <img src="../neighbourhoods/images/ch-east-view-clean.jpg" alt="East view of CN Tower" loading="lazy" />
   </div>
   <div class="gallery-item" onclick="openLightbox(galleryImages, 9)">
-    <img src="../neighbourhoods/images/ch-cn-tower-night.jpg" alt="CN Tower night view" loading="lazy" />
+    <img src="../neighbourhoods/images/ch-cn-tower-night-clean.jpg" alt="CN Tower night view" loading="lazy" />
   </div>
   <div class="gallery-item" onclick="openLightbox(galleryImages, 10)">
     <img src="../neighbourhoods/images/ch-social-01.jpg" alt="Concord Canada House rendering" loading="lazy" />
@@ -1123,7 +1358,7 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
       document.querySelectorAll('.fp-filter-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
       const filter = btn.dataset.filter;
-      document.querySelectorAll('#fp-grid-east .fp-card, #fp-grid-west .fp-card').forEach(card => {
+      document.querySelectorAll('.fp-grid .fp-card').forEach(card => {
         const sqft = parseInt(card.dataset.sqft);
         let show = true;
         if (filter === '0-500') show = sqft < 500;
@@ -1137,16 +1372,16 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 
   // Lightbox
   const galleryImages = [
-    '../neighbourhoods/images/ch-maple-leaf.jpg',
-    '../neighbourhoods/images/ch-sky-pool.jpg',
-    '../neighbourhoods/images/ch-sky-lounge.jpg',
-    '../neighbourhoods/images/ch-sky-gym.jpg',
-    '../neighbourhoods/images/ch-amenity-kitchen.jpg',
-    '../neighbourhoods/images/ch-balcony-lake-view.jpg',
-    '../neighbourhoods/images/ch-balcony.jpg',
-    '../neighbourhoods/images/ch-living-room.jpg',
-    '../neighbourhoods/images/ch-east-view.jpg',
-    '../neighbourhoods/images/ch-cn-tower-night.jpg',
+    '../neighbourhoods/images/ch-maple-leaf-clean.jpg',
+    '../neighbourhoods/images/ch-sky-pool-clean.jpg',
+    '../neighbourhoods/images/ch-sky-lounge-clean.jpg',
+    '../neighbourhoods/images/ch-sky-gym-clean.jpg',
+    '../neighbourhoods/images/ch-amenity-kitchen-clean.jpg',
+    '../neighbourhoods/images/ch-balcony-lake-view-clean.jpg',
+    '../neighbourhoods/images/ch-balcony-clean.jpg',
+    '../neighbourhoods/images/ch-living-room-clean.jpg',
+    '../neighbourhoods/images/ch-east-view-clean.jpg',
+    '../neighbourhoods/images/ch-cn-tower-night-clean.jpg',
     '../neighbourhoods/images/ch-social-01.jpg',
     '../neighbourhoods/images/ch-social-02.jpg'
   ];
@@ -1208,6 +1443,5 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 <script src="../js/sofia.js"></script>
 <script src="../js/protect.js"></script>
 <script src="../js/modal-full-plan.js"></script>
-<script src="../js/swipe-rows.js?v=1" defer></script>
 </body>
 </html>

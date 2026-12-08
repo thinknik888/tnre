@@ -2461,7 +2461,7 @@ PROJECTS = {
                       "details. Prices from the builder's broker portal, December 2026; floor and exterior space "
                       "premiums apply. Suites without a price are priced on request. Layouts and dimensions are approximate and subject to change "
                       "without notice. E.&amp;O.E.",
-        "showcase": True,
+        # the squares now open every building page (scripts/building_top.py), so no extra pair here
         "showcase_first": ["2208", "1903", "1954", "2749", "2868", "2890"],
         "order": ["showcase", "plans", "overview", "incentives", "gallery", "pricing", "register", "setting",
                   "site_plan", "nearby"],
@@ -3913,10 +3913,6 @@ def build(slug, p):
                                              "deposit_example", "setting", "site_plan", "gallery", "nearby", "video", "featured", "showcase")]
     if unknown:
         raise SystemExit("%s: unknown section(s) in order: %s" % (slug, unknown))
-    # photos sit right under the floor plans: swipe through plans, then swipe through pictures
-    if "gallery" in order and "plans" in order:
-        order = [k for k in order if k != "gallery"]
-        order.insert(order.index("plans") + 1, "gallery")
     body = "\n".join(blocks[k] for k in order if k in blocks)
 
     return TEMPLATE.format(

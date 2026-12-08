@@ -497,26 +497,11 @@ def homepage():
     open(path, "w", encoding="utf-8").write(src)
 
 
-SWIPE_TAG = '<script src="../js/swipe-rows.js?v=1" defer></script>'
-
-
-def add_swipe():
-    """Every building page loads the shared swipe rows (floor plans, then photos)."""
-    import glob
-    for path in glob.glob(os.path.join(ROOT, "buildings", "*.html")):
-        if os.path.basename(path) in ("map.html", "8-temple-info.html"):
-            continue
-        src = open(path, encoding="utf-8").read()
-        new = re.sub(r'<script src="\.\./js/swipe-rows\.js[^"]*" defer></script>\n?', "", src)
-        new = new.replace("</body>", SWIPE_TAG + "\n</body>", 1)
-        if new != src:
-            open(path, "w", encoding="utf-8").write(new)
-
-
 def main():
     _main()
     rename_all()
-    add_swipe()
+    import building_top
+    building_top.run()   # blue header, size buttons, photos + floor plans squares
 
 
 def _main():

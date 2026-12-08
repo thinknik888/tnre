@@ -369,6 +369,43 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
+<style>
+/* bt:start: blue header, size buttons and the two squares (scripts/building_top.py) */
+.bt-head { background: #002244; color: #fff; padding: 26px 3rem 24px; }
+.bt-badge { display: inline-block; background: #c9a84c; color: #17130a; font-size: 10.5px; font-weight: 600; letter-spacing: 0.1em;
+            text-transform: uppercase; padding: 6px 10px; border-radius: 3px; margin-bottom: 12px; }
+.bt-eyebrow { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-bottom: 8px; }
+.bt-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(28px, 3.4vw, 44px); font-weight: 400; color: #fff; line-height: 1.08; margin: 0; }
+.bt-addr { font-size: 13px; color: rgba(255,255,255,0.6); margin-top: 8px; }
+.bt-desc { font-size: 13.5px; line-height: 1.6; color: rgba(255,255,255,0.72); margin: 10px 0 0; max-width: 760px; }
+.bt-facts { display: flex; flex-wrap: wrap; gap: 14px 34px; margin-top: 18px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.12); }
+.bt-fact span { display: block; font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(255,255,255,0.45); }
+.bt-fact b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 400; color: #e0c77d; margin-top: 3px; }
+.bt-head + .facts { background: #002244; border-top: 1px solid rgba(255,255,255,0.1); }
+.bt-chips { display: flex; flex-wrap: wrap; gap: 10px; padding: 0 0 18px; }
+.bt-chip { font: 500 13px/1 'Outfit', system-ui, sans-serif; color: #2b2b2b; background: #fff; border: 1px solid #e3ddd1;
+           padding: 11px 16px; border-radius: 2px; cursor: pointer; letter-spacing: 0.01em; }
+.bt-chip:hover { border-color: #c9a84c; color: #9a7b2c; }
+.bt-chip.on { background: #c9a84c; border-color: #c9a84c; color: #fff; }
+.sc .sc-slide[hidden] { display: none; }
+.sc-plans .sc-cap b, .sc-plans .sc-cap i { color: #002244; }
+.sc-plans .sc-cap span { color: #6b6b6b; }
+.sc-plans .sc-tag { color: #002244; }
+.sc-plans .sc-cap { background: #fff; }
+.sc.one .sc-grid { grid-template-columns: minmax(0, 640px); }
+.sc-slide.no-link { cursor: default; }
+@media (max-width: 700px) {
+  .bt-head { padding: 18px 1.1rem 18px; }
+  .bt-facts { gap: 12px 22px; }
+  .bt-fact b { font-size: 18px; }
+  .bt-chips { gap: 8px; padding-bottom: 14px; overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none; }
+  .bt-chips::-webkit-scrollbar { display: none; }
+  .bt-chip { white-space: nowrap; padding: 10px 13px; font-size: 12.5px; }
+  .sc.one .sc-grid { grid-template-columns: 1fr; }
+}
+
+/* bt:end */
+</style>
 </head>
 <body>
 
@@ -379,26 +416,14 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
   <a href="tel:6479240848" class="nav-cta">647-924-0848</a>
 </nav>
 
-<header class="hero">
-  <picture>
-        <source type="image/avif" media="(max-width: 700px)" sizes="100vw" srcset="images/towns/101-spadina-hero-480.avif 480w, images/towns/101-spadina-hero-800.avif 800w">
-        <source type="image/avif" media="(max-width: 1600px)" sizes="100vw" srcset="images/towns/101-spadina-hero-480.avif 480w, images/towns/101-spadina-hero-800.avif 800w, images/towns/101-spadina-hero-1280.avif 1280w, images/towns/101-spadina-hero-1920.avif 1920w">
-        <source type="image/avif" sizes="100vw" srcset="images/towns/101-spadina-hero-480.avif 480w, images/towns/101-spadina-hero-800.avif 800w, images/towns/101-spadina-hero-1280.avif 1280w, images/towns/101-spadina-hero-1920.avif 1920w, images/towns/101-spadina-hero-2560.avif 2560w">
-        <source type="image/webp" media="(max-width: 700px)" sizes="100vw" srcset="images/towns/101-spadina-hero-480.webp 480w, images/towns/101-spadina-hero-800.webp 800w">
-        <source type="image/webp" media="(max-width: 1600px)" sizes="100vw" srcset="images/towns/101-spadina-hero-480.webp 480w, images/towns/101-spadina-hero-800.webp 800w, images/towns/101-spadina-hero-1280.webp 1280w, images/towns/101-spadina-hero-1920.webp 1920w">
-        <source type="image/webp" sizes="100vw" srcset="images/towns/101-spadina-hero-480.webp 480w, images/towns/101-spadina-hero-800.webp 800w, images/towns/101-spadina-hero-1280.webp 1280w, images/towns/101-spadina-hero-1920.webp 1920w, images/towns/101-spadina-hero-2560.webp 2560w">
-        <img src="images/towns/101-spadina-hero.jpg" alt="101 Spadina rising over Spadina Avenue" loading="eager" fetchpriority="high" decoding="async" class="hero-img">
-      </picture>
-  <div class="hero-inner">
-    <div class="hero-status live">Pre-construction &middot; Occupancy 2030</div>
-    <div class="hero-builder">Devron Developments &middot; Entertainment District</div>
-    <h1 class="hero-title">101 Spadina</h1>
-    <div class="hero-tag">A 39-storey stone tower at Spadina &amp; Adelaide, from $587,000.</div>
-    <div class="hero-addr">101 Spadina Avenue, Toronto &middot; Spadina &amp; Adelaide, Entertainment District</div>
-    <a class="hero-cta" href="#floor-plans">See floor plans &amp; prices &rarr;</a>
-  </div>
-  <div class="hero-credit">Artist&rsquo;s concept</div>
+<!-- bt-head:start -->
+<header class="bt-head">
+  <div class="bt-badge">Pre-construction &middot; Occupancy 2030</div>
+  <div class="bt-eyebrow">Devron Developments &middot; Entertainment District</div>
+  <h1 class="bt-title">101 Spadina</h1>
+  <div class="bt-addr">101 Spadina Avenue, Toronto &middot; Spadina &amp; Adelaide, Entertainment District</div>
 </header>
+<!-- bt-head:end -->
 
 <div class="facts">
       <div class="fact"><div class="fact-lbl">From</div><div class="fact-val">$587,000</div></div>
@@ -408,6 +433,162 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
       <div class="fact"><div class="fact-lbl">Deposit</div><div class="fact-val">$10K, then 20% total</div></div>
       <div class="fact"><div class="fact-lbl">Occupancy</div><div class="fact-val">2030</div></div>
 </div>
+<!-- bt-squares:start -->
+<section class="sc" aria-label="Photos and floor plans">
+  <div class="bt-chips"><button type="button" class="bt-chip on" data-k="all">All</button><button type="button" class="bt-chip" data-k="500">500 &ndash; 700 sq ft</button><button type="button" class="bt-chip" data-k="700">700 &ndash; 1,000 sq ft</button><button type="button" class="bt-chip" data-k="1000">1,000+ sq ft</button></div>
+  <div class="sc-grid">
+    <div class="sc-box sc-photos">
+      <div class="sc-count">1 / 12</div><div class="sc-hint">Swipe for more &rsaquo;</div>
+      <div class="sc-track">
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-tower-480.avif 480w, images/towns/101-spadina-tower-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-tower-480.avif 480w, images/towns/101-spadina-tower-800.avif 800w, images/towns/101-spadina-tower-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-tower-480.webp 480w, images/towns/101-spadina-tower-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-tower-480.webp 480w, images/towns/101-spadina-tower-800.webp 800w, images/towns/101-spadina-tower-1280.webp 1280w">  <img src="images/towns/101-spadina-tower.jpg" alt="101 Spadina at dusk" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-street-480.avif 480w, images/towns/101-spadina-street-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-street-480.avif 480w, images/towns/101-spadina-street-800.avif 800w, images/towns/101-spadina-street-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-street-480.webp 480w, images/towns/101-spadina-street-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-street-480.webp 480w, images/towns/101-spadina-street-800.webp 800w, images/towns/101-spadina-street-1280.webp 1280w">  <img src="images/towns/101-spadina-street.jpg" alt="Looking north up Spadina Avenue" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-courtyard-480.avif 480w, images/towns/101-spadina-courtyard-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-courtyard-480.avif 480w, images/towns/101-spadina-courtyard-800.avif 800w, images/towns/101-spadina-courtyard-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-courtyard-480.webp 480w, images/towns/101-spadina-courtyard-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-courtyard-480.webp 480w, images/towns/101-spadina-courtyard-800.webp 800w, images/towns/101-spadina-courtyard-1280.webp 1280w">  <img src="images/towns/101-spadina-courtyard.jpg" alt="Landscaped courtyard" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-lobby-480.avif 480w, images/towns/101-spadina-lobby-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-lobby-480.avif 480w, images/towns/101-spadina-lobby-800.avif 800w, images/towns/101-spadina-lobby-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-lobby-480.webp 480w, images/towns/101-spadina-lobby-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-lobby-480.webp 480w, images/towns/101-spadina-lobby-800.webp 800w, images/towns/101-spadina-lobby-1280.webp 1280w">  <img src="images/towns/101-spadina-lobby.jpg" alt="Lobby" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-lounge-480.avif 480w, images/towns/101-spadina-lounge-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-lounge-480.avif 480w, images/towns/101-spadina-lounge-800.avif 800w, images/towns/101-spadina-lounge-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-lounge-480.webp 480w, images/towns/101-spadina-lounge-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-lounge-480.webp 480w, images/towns/101-spadina-lounge-800.webp 800w, images/towns/101-spadina-lounge-1280.webp 1280w">  <img src="images/towns/101-spadina-lounge.jpg" alt="Lounge" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-rooftop-lounge-480.avif 480w, images/towns/101-spadina-rooftop-lounge-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-rooftop-lounge-480.avif 480w, images/towns/101-spadina-rooftop-lounge-800.avif 800w, images/towns/101-spadina-rooftop-lounge-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-rooftop-lounge-480.webp 480w, images/towns/101-spadina-rooftop-lounge-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-rooftop-lounge-480.webp 480w, images/towns/101-spadina-rooftop-lounge-800.webp 800w, images/towns/101-spadina-rooftop-lounge-1280.webp 1280w">  <img src="images/towns/101-spadina-rooftop-lounge.jpg" alt="Double-height rooftop dining lounge" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-rooftop-terrace-480.avif 480w, images/towns/101-spadina-rooftop-terrace-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-rooftop-terrace-480.avif 480w, images/towns/101-spadina-rooftop-terrace-800.avif 800w, images/towns/101-spadina-rooftop-terrace-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-rooftop-terrace-480.webp 480w, images/towns/101-spadina-rooftop-terrace-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-rooftop-terrace-480.webp 480w, images/towns/101-spadina-rooftop-terrace-800.webp 800w, images/towns/101-spadina-rooftop-terrace-1280.webp 1280w">  <img src="images/towns/101-spadina-rooftop-terrace.jpg" alt="Rooftop terrace" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-fitness-480.avif 480w, images/towns/101-spadina-fitness-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-fitness-480.avif 480w, images/towns/101-spadina-fitness-800.avif 800w, images/towns/101-spadina-fitness-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-fitness-480.webp 480w, images/towns/101-spadina-fitness-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-fitness-480.webp 480w, images/towns/101-spadina-fitness-800.webp 800w, images/towns/101-spadina-fitness-1280.webp 1280w">  <img src="images/towns/101-spadina-fitness.jpg" alt="Fitness studio" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-kitchen-480.avif 480w, images/towns/101-spadina-kitchen-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-kitchen-480.avif 480w, images/towns/101-spadina-kitchen-800.avif 800w, images/towns/101-spadina-kitchen-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-kitchen-480.webp 480w, images/towns/101-spadina-kitchen-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-kitchen-480.webp 480w, images/towns/101-spadina-kitchen-800.webp 800w, images/towns/101-spadina-kitchen-1280.webp 1280w">  <img src="images/towns/101-spadina-kitchen.jpg" alt="Suite kitchen and living room" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-bedroom-480.avif 480w, images/towns/101-spadina-bedroom-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-bedroom-480.avif 480w, images/towns/101-spadina-bedroom-800.avif 800w, images/towns/101-spadina-bedroom-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-bedroom-480.webp 480w, images/towns/101-spadina-bedroom-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-bedroom-480.webp 480w, images/towns/101-spadina-bedroom-800.webp 800w, images/towns/101-spadina-bedroom-1280.webp 1280w">  <img src="images/towns/101-spadina-bedroom.jpg" alt="Primary bedroom" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-ensuite-480.avif 480w, images/towns/101-spadina-ensuite-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-ensuite-480.avif 480w, images/towns/101-spadina-ensuite-800.avif 800w, images/towns/101-spadina-ensuite-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-ensuite-480.webp 480w, images/towns/101-spadina-ensuite-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-ensuite-480.webp 480w, images/towns/101-spadina-ensuite-800.webp 800w, images/towns/101-spadina-ensuite-1280.webp 1280w">  <img src="images/towns/101-spadina-ensuite.jpg" alt="Ensuite" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-skyline-480.avif 480w, images/towns/101-spadina-skyline-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-skyline-480.avif 480w, images/towns/101-spadina-skyline-800.avif 800w, images/towns/101-spadina-skyline-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-skyline-480.webp 480w, images/towns/101-spadina-skyline-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-skyline-480.webp 480w, images/towns/101-spadina-skyline-800.webp 800w, images/towns/101-spadina-skyline-1280.webp 1280w">  <img src="images/towns/101-spadina-skyline.jpg" alt="View toward the CN Tower" loading="lazy" decoding="async"></picture></a>
+      </div>
+      <button type="button" class="sc-nav sc-prev" aria-label="Previous">&lsaquo;</button><button type="button" class="sc-nav sc-next" aria-label="Next">&rsaquo;</button>
+    </div>
+    <div class="sc-box sc-plans">
+      <div class="sc-tag">Floor plans &middot; tap to enlarge</div><div class="sc-count">1 / 15</div><div class="sc-hint">Swipe for more &rsaquo;</div>
+      <div class="sc-track">
+      <a class="sc-slide" href="#floor-plans" data-plan="e1100" data-sqft="1100"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/e1100-480.avif 480w, images/plans/101-spadina/e1100-800.avif 800w, images/plans/101-spadina/e1100-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/e1100-480.webp 480w, images/plans/101-spadina/e1100-800.webp 800w, images/plans/101-spadina/e1100-1280.webp 1280w"><img src="images/plans/101-spadina/e1100.jpg" alt="1,100 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,100 sq ft</b><span>3 bed &middot; 2 bath</span><i>$2,200,000</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="e1169" data-sqft="1169"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/e1169-480.avif 480w, images/plans/101-spadina/e1169-800.avif 800w, images/plans/101-spadina/e1169-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/e1169-480.webp 480w, images/plans/101-spadina/e1169-800.webp 800w, images/plans/101-spadina/e1169-1280.webp 1280w"><img src="images/plans/101-spadina/e1169.jpg" alt="1,169 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,169 sq ft</b><span>3 bed &middot; 2 bath</span><i>$2,338,000</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="d993" data-sqft="993"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/d993-480.avif 480w, images/plans/101-spadina/d993-800.avif 800w, images/plans/101-spadina/d993-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/d993-480.webp 480w, images/plans/101-spadina/d993-800.webp 800w, images/plans/101-spadina/d993-1280.webp 1280w"><img src="images/plans/101-spadina/d993.jpg" alt="993 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>993 sq ft</b><span>2 bed &middot; 2 bath</span><i>$1,986,000</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="d928" data-sqft="928"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/d928-480.avif 480w, images/plans/101-spadina/d928-800.avif 800w, images/plans/101-spadina/d928-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/d928-480.webp 480w, images/plans/101-spadina/d928-800.webp 800w, images/plans/101-spadina/d928-1280.webp 1280w"><img src="images/plans/101-spadina/d928.jpg" alt="928 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>928 sq ft</b><span>2 bed + den &middot; 2 bath</span><i>$1,856,000</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="d830" data-sqft="832"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/d830-480.avif 480w, images/plans/101-spadina/d830-800.avif 800w, images/plans/101-spadina/d830-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/d830-480.webp 480w, images/plans/101-spadina/d830-800.webp 800w, images/plans/101-spadina/d830-1280.webp 1280w"><img src="images/plans/101-spadina/d830.jpg" alt="832 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>832 sq ft</b><span>2 bed &middot; 2 bath</span><i>$1,130,000</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="d818" data-sqft="818"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/d818-480.avif 480w, images/plans/101-spadina/d818-800.avif 800w, images/plans/101-spadina/d818-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/d818-480.webp 480w, images/plans/101-spadina/d818-800.webp 800w, images/plans/101-spadina/d818-1280.webp 1280w"><img src="images/plans/101-spadina/d818.jpg" alt="818 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>818 sq ft</b><span>2 bed &middot; 2 bath</span><i>$1,045,000</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="d1396" data-sqft="1396"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/d1396-480.avif 480w, images/plans/101-spadina/d1396-800.avif 800w, images/plans/101-spadina/d1396-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/d1396-480.webp 480w, images/plans/101-spadina/d1396-800.webp 800w, images/plans/101-spadina/d1396-1280.webp 1280w"><img src="images/plans/101-spadina/d1396.jpg" alt="1,396 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,396 sq ft</b><span>2 bed &middot; 2 bath</span><i>$2,792,000</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="d762" data-sqft="762"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/d762-480.avif 480w, images/plans/101-spadina/d762-800.avif 800w, images/plans/101-spadina/d762-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/d762-480.webp 480w, images/plans/101-spadina/d762-800.webp 800w, images/plans/101-spadina/d762-1280.webp 1280w"><img src="images/plans/101-spadina/d762.jpg" alt="762 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>762 sq ft</b><span>2 bed &middot; 2 bath</span><i>$1,099,000</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="e1446" data-sqft="1446"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/e1446-480.avif 480w, images/plans/101-spadina/e1446-800.avif 800w, images/plans/101-spadina/e1446-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/e1446-480.webp 480w, images/plans/101-spadina/e1446-800.webp 800w, images/plans/101-spadina/e1446-1280.webp 1280w"><img src="images/plans/101-spadina/e1446.jpg" alt="1,446 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,446 sq ft</b><span>3 bed &middot; 4 bath</span><i>$2,892,000</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="d753" data-sqft="753"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/d753-480.avif 480w, images/plans/101-spadina/d753-800.avif 800w, images/plans/101-spadina/d753-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/d753-480.webp 480w, images/plans/101-spadina/d753-800.webp 800w, images/plans/101-spadina/d753-1280.webp 1280w"><img src="images/plans/101-spadina/d753.jpg" alt="753 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>753 sq ft</b><span>2 bed &middot; 2 bath</span><i>$995,000</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="e1465" data-sqft="1465"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/e1465-480.avif 480w, images/plans/101-spadina/e1465-800.avif 800w, images/plans/101-spadina/e1465-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/e1465-480.webp 480w, images/plans/101-spadina/e1465-800.webp 800w, images/plans/101-spadina/e1465-1280.webp 1280w"><img src="images/plans/101-spadina/e1465.jpg" alt="1,465 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,465 sq ft</b><span>3 bed &middot; 3 bath</span><i>$2,930,000</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="e1466" data-sqft="1466"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/e1466-480.avif 480w, images/plans/101-spadina/e1466-800.avif 800w, images/plans/101-spadina/e1466-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/e1466-480.webp 480w, images/plans/101-spadina/e1466-800.webp 800w, images/plans/101-spadina/e1466-1280.webp 1280w"><img src="images/plans/101-spadina/e1466.jpg" alt="1,466 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,466 sq ft</b><span>3 bed &middot; 2 bath</span><i>$2,932,000</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="d592" data-sqft="592"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/d592-480.avif 480w, images/plans/101-spadina/d592-800.avif 800w, images/plans/101-spadina/d592-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/d592-480.webp 480w, images/plans/101-spadina/d592-800.webp 800w, images/plans/101-spadina/d592-1280.webp 1280w"><img src="images/plans/101-spadina/d592.jpg" alt="592 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>592 sq ft</b><span>2 bed &middot; 1 bath</span><i>$775,000</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="d2322" data-sqft="2322"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/d2322-480.avif 480w, images/plans/101-spadina/d2322-800.avif 800w, images/plans/101-spadina/d2322-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/d2322-480.webp 480w, images/plans/101-spadina/d2322-800.webp 800w, images/plans/101-spadina/d2322-1280.webp 1280w"><img src="images/plans/101-spadina/d2322.jpg" alt="2,322 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>2,322 sq ft</b><span>2 bed + den &middot; 3 bath</span><i>$4,644,000</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="d2448" data-sqft="2448"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/d2448-480.avif 480w, images/plans/101-spadina/d2448-800.avif 800w, images/plans/101-spadina/d2448-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/101-spadina/d2448-480.webp 480w, images/plans/101-spadina/d2448-800.webp 800w, images/plans/101-spadina/d2448-1280.webp 1280w"><img src="images/plans/101-spadina/d2448.jpg" alt="2,448 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>2,448 sq ft</b><span>2 bed + den &middot; 3 bath</span><i>$4,896,000</i></div></a>
+      </div>
+      <button type="button" class="sc-nav sc-prev" aria-label="Previous">&lsaquo;</button><button type="button" class="sc-nav sc-next" aria-label="Next">&rsaquo;</button>
+    </div>
+  </div>
+</section>
+<style>
+  .sc { padding: 2.5rem 3rem; }
+  .sc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .sc-box { position: relative; aspect-ratio: 4 / 3; max-height: 78vh; border-radius: 6px; overflow: hidden; background: #fff;
+            border: 1px solid var(--border); }
+  .sc-track { display: flex; height: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+              -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+  .sc-track::-webkit-scrollbar { display: none; }
+  .sc-slide { flex: 0 0 100%; height: 100%; scroll-snap-align: start; position: relative; display: block;
+              color: inherit; text-decoration: none; cursor: pointer; }
+  .sc-slide picture, .sc-slide img { display: block; width: 100%; height: 100%; }
+  .sc-photos .sc-slide img { object-fit: cover; }
+  .sc-plans .sc-slide img { object-fit: contain; padding: 3.6rem 1.5rem 6.5rem; box-sizing: border-box; }   /* clear of the label */
+  .sc-tag { position: absolute; top: 1rem; left: 1rem; z-index: 2; background: rgba(255,255,255,0.94); color: var(--navy);
+            font-size: 0.62rem; letter-spacing: 0.16em; text-transform: uppercase; padding: 0.45rem 0.75rem; border-radius: 999px;
+            pointer-events: none; }
+  .sc-photos .sc-tag { background: rgba(14,22,38,0.72); color: #fff; }
+  .sc-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 1rem 1.25rem; pointer-events: none; }
+  .sc-photos .sc-cap { color: #fff; font-size: 0.85rem; background: linear-gradient(transparent, rgba(0,0,0,0.55)); padding-top: 3rem; }
+  .sc-plans .sc-cap { background: #fff; border-top: 1px solid var(--border); }
+  .sc-cap b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 500; color: var(--navy); line-height: 1.1; }
+  .sc-cap span { display: block; font-size: 0.78rem; color: var(--muted, #6b6b6b); margin-top: 0.2rem; }
+  .sc-cap i { display: block; font-style: normal; font-weight: 600; color: var(--navy); margin-top: 0.3rem; }
+  .sc-nav { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; width: 40px; height: 40px; border-radius: 50%;
+            border: 0; background: rgba(255,255,255,0.94); color: var(--navy); font-size: 1.1rem; cursor: pointer;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15); display: grid; place-items: center; }
+  .sc-prev { left: 0.75rem; } .sc-next { right: 0.75rem; }
+  .sc-count { position: absolute; top: 1rem; right: 1rem; z-index: 2; background: rgba(14,22,38,0.72); color: #fff;
+              font-size: 0.7rem; padding: 0.35rem 0.65rem; border-radius: 999px; pointer-events: none; }
+  .sc-plans .sc-count { background: var(--navy); }
+  /* arrows stay on phones too, so people know there is more to swipe */
+  .sc-hint { position: absolute; left: 50%; bottom: 0.9rem; transform: translateX(-50%); z-index: 3; pointer-events: none;
+             background: rgba(14,22,38,0.78); color: #fff; font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase;
+             padding: 0.4rem 0.8rem; border-radius: 999px; transition: opacity 0.4s; white-space: nowrap; }
+  .sc-plans .sc-hint { bottom: 6.9rem; }
+  .sc-photos .sc-hint { bottom: auto; top: 3.4rem; left: 1rem; transform: none; }
+  .sc-box.swiped .sc-hint { opacity: 0; }
+  @media (max-width: 700px) {
+    .sc { padding: 1.25rem 1rem; }
+    .sc-grid { grid-template-columns: 1fr; gap: 1rem; }
+    .sc-photos { aspect-ratio: 4 / 3; }
+    .sc-plans { aspect-ratio: 4 / 5; }
+    .sc-nav { width: 34px; height: 34px; font-size: 1rem; }
+    .sc-prev { left: 0.4rem; } .sc-next { right: 0.4rem; }
+    .sc-plans .sc-slide img { padding: 3.4rem 0.75rem 6.5rem; }
+  }
+</style>
+<script>
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('.sc-box'), function (box) {
+    var track = box.querySelector('.sc-track'), count = box.querySelector('.sc-count');
+    // slides a filter has hidden don't count
+    function n() { return Array.prototype.filter.call(track.children, function (c) { return !c.hidden; }).length || 1; }
+    function idx() { return Math.round(track.scrollLeft / track.clientWidth); }
+    function go(i) { var k = n(); track.scrollTo({ left: ((i + k) % k) * track.clientWidth, behavior: 'smooth' }); }
+    track.addEventListener('scroll', function () {
+      count.textContent = (idx() + 1) + ' / ' + n();
+      if (idx() > 0) box.classList.add('swiped');
+    }, { passive: true });
+    // a little nudge the first time the square comes into view: it slides, so there is more
+    if ('IntersectionObserver' in window && n() > 1) {
+      var io = new IntersectionObserver(function (es) {
+        if (!es[0].isIntersecting) return;
+        io.disconnect();
+        setTimeout(function () {
+          track.scrollTo({ left: track.clientWidth * 0.18, behavior: 'smooth' });
+          setTimeout(function () { track.scrollTo({ left: 0, behavior: 'smooth' }); }, 650);
+        }, 500);
+      }, { threshold: 0.6 });
+      io.observe(box);
+    }
+    box.querySelector('.sc-prev').addEventListener('click', function () { go(idx() - 1); });
+    box.querySelector('.sc-next').addEventListener('click', function () { go(idx() + 1); });
+  });
+  document.addEventListener('click', function (e) {
+    var s = e.target.closest('.sc-plans .sc-slide'); if (!s) return;
+    var fig = document.getElementById('plan-' + s.getAttribute('data-plan'));
+    if (fig) { e.preventDefault(); fig.click(); }
+  });
+})();
+</script>
+<script>
+(function () {
+  // size buttons: show only the floor plans in that range in the plans square
+  var bar = document.querySelector('.bt-chips'); if (!bar) return;
+  function fits(k, s, ph) {
+    if (k === 'all') return true; if (k === 'ph') return ph;
+    if (k === 'lt500') return s > 0 && s < 500; if (k === '500') return s >= 500 && s < 700;
+    if (k === '700') return s >= 700 && s < 1000; return s >= 1000;
+  }
+  bar.addEventListener('click', function (e) {
+    var b = e.target.closest('.bt-chip'); if (!b) return;
+    Array.prototype.forEach.call(bar.children, function (c) { c.classList.toggle('on', c === b); });
+    var k = b.getAttribute('data-k');
+    Array.prototype.forEach.call(document.querySelectorAll('.sc-plans .sc-slide'), function (s) {
+      s.hidden = !fits(k, +s.getAttribute('data-sqft'), s.hasAttribute('data-ph'));
+    });
+    var t = document.querySelector('.sc-plans .sc-track');
+    if (t) { t.scrollLeft = 0; t.dispatchEvent(new Event('scroll')); }
+  });
+})();
+// a plan in the square opens that plan's own card (hand-built pages)
+document.addEventListener('click', function (e) {
+  var s = e.target.closest('.sc-plans .sc-slide[data-sel]'); if (!s) return;
+  e.preventDefault();
+  var c = document.querySelectorAll(s.getAttribute('data-sel'))[+s.getAttribute('data-i')]; if (c) c.click();
+});
+document.addEventListener('click', function (e) { if (e.target.closest('.sc-slide.no-link')) e.preventDefault(); });
+</script>
+<!-- bt-squares:end -->
+
 <section id="floor-plans" class="plans-sec" style="--plan-ratio: 3 / 2" data-param="beds">
   <div class="sec-eyebrow">Floor plans &amp; prices</div>
   <h2 class="sec-title">15 suites with <em>floor plans</em></h2>
@@ -699,6 +880,64 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 </script>
 </section>
 
+<section>
+  <div class="overview">
+    <div>
+      <div class="sec-eyebrow">Overview</div>
+      <h2 class="sec-title">About <em>101 Spadina</em></h2>
+      <div class="cm-row"><span class="cm-time">Developer</span><span class="cm-place">Devron Developments</span></div>
+      <div class="cm-row"><span class="cm-time">Architect</span><span class="cm-place">Audax Architecture</span></div>
+      <div class="cm-row"><span class="cm-time">Interiors</span><span class="cm-place">II BY IV DESIGN</span></div>
+      <div class="cm-row"><span class="cm-time">Building</span><span class="cm-place">39 storeys &middot; 245 suites &middot; 4 elevators</span></div>
+      <div class="cm-row"><span class="cm-time">Heating</span><span class="cm-place">Geothermal heating &amp; cooling</span></div>
+      <div class="cm-row"><span class="cm-time">Ceilings</span><span class="cm-place">About 9&rsquo; smooth ceilings</span></div>
+      <div class="cm-row"><span class="cm-time">Amenities</span><span class="cm-place">Over 12,000 sq ft, incl. a double-height rooftop dining lounge</span></div>
+      <div class="cm-row"><span class="cm-time">Parking</span><span class="cm-place">$145,000 (suites 900 sq ft +) &middot; locker $15,000</span></div>
+      <div class="cm-row"><span class="cm-time">Fees</span><span class="cm-place">About $0.75 / sq ft, excl. hydro, water &amp; gas</span></div>
+      <div class="cm-row"><span class="cm-time">Occupancy</span><span class="cm-place">2030</span></div>
+      <div style="height:1.5rem"></div>
+    </div>
+    <div>
+      <h3 class="side-title">Getting around</h3>
+        <div class="cm-row"><span class="cm-time">About 2 min walk</span><span class="cm-place">New Spadina &amp; Queen subway station (under construction)</span></div>
+        <div class="cm-row"><span class="cm-time">At the door</span><span class="cm-place">Spadina streetcar</span></div>
+        <div class="cm-row"><span class="cm-time">About 4 min walk</span><span class="cm-place">The Well shops &amp; restaurants</span></div>
+        <div class="cm-row"><span class="cm-time">About 5 min walk</span><span class="cm-place">TIFF Bell Lightbox</span></div>
+        <div class="cm-row"><span class="cm-time">About 7 min walk</span><span class="cm-place">New GO station at Front St (planned)</span></div>
+        <div class="cm-row"><span class="cm-time">About 10 min walk</span><span class="cm-place">Roy Thomson Hall</span></div>
+        <div class="cm-row"><span class="cm-time">About 4 min drive</span><span class="cm-place">Gardiner Expressway</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="two-col">
+    <div>
+      <div class="sec-eyebrow">What&rsquo;s included</div>
+      <h2 class="sec-title">Package <em>terms</em></h2>
+      <ul class="inc-list">
+        <li>Extended deposit: $10,000 on signing, 20% in total spread to occupancy</li>
+        <li>Parking reduced by $50,000, from $195,000 to $145,000</li>
+        <li>Capped development levies</li>
+        <li>$0 assignment fee ($750 + HST solicitor fee)</li>
+        <li>Permission to lease during interim occupancy</li>
+      </ul>
+    </div>
+    <div>
+      <div class="dep-card">
+        <h3 class="side-title">Extended deposit structure</h3>
+          <div class="dep-row"><span class="dep-when">On signing</span><span class="dep-amt">$10,000</span></div>
+          <div class="dep-row"><span class="dep-when">30 days</span><span class="dep-amt">Balance to 5%</span></div>
+          <div class="dep-row"><span class="dep-when">365 days</span><span class="dep-amt">5%</span></div>
+          <div class="dep-row"><span class="dep-when">1,000 days</span><span class="dep-amt">5%</span></div>
+          <div class="dep-row"><span class="dep-when">Occupancy (2030)</span><span class="dep-amt">5%</span></div>
+          <div class="dep-row"><span class="dep-when">Total</span><span class="dep-amt">20%</span></div>
+        <p class="dep-foot">From the builder&rsquo;s September 23, 2025 package, where these terms were offered until December 31, 2025. Ask Nikhil what applies today.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="gallery">
   <div class="sec-eyebrow">Gallery</div>
   <h2 class="sec-title">Renderings &amp; <em>interiors</em></h2>
@@ -787,64 +1026,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/101-spadina-skyline-480.webp 480w, images/towns/101-spadina-skyline-800.webp 800w, images/towns/101-spadina-skyline-1280.webp 1280w">
         <img src="images/towns/101-spadina-skyline.jpg" alt="View toward the CN Tower" loading="lazy" decoding="async">
       </picture><figcaption>View toward the CN Tower</figcaption></figure>
-  </div>
-</section>
-
-<section>
-  <div class="overview">
-    <div>
-      <div class="sec-eyebrow">Overview</div>
-      <h2 class="sec-title">About <em>101 Spadina</em></h2>
-      <div class="cm-row"><span class="cm-time">Developer</span><span class="cm-place">Devron Developments</span></div>
-      <div class="cm-row"><span class="cm-time">Architect</span><span class="cm-place">Audax Architecture</span></div>
-      <div class="cm-row"><span class="cm-time">Interiors</span><span class="cm-place">II BY IV DESIGN</span></div>
-      <div class="cm-row"><span class="cm-time">Building</span><span class="cm-place">39 storeys &middot; 245 suites &middot; 4 elevators</span></div>
-      <div class="cm-row"><span class="cm-time">Heating</span><span class="cm-place">Geothermal heating &amp; cooling</span></div>
-      <div class="cm-row"><span class="cm-time">Ceilings</span><span class="cm-place">About 9&rsquo; smooth ceilings</span></div>
-      <div class="cm-row"><span class="cm-time">Amenities</span><span class="cm-place">Over 12,000 sq ft, incl. a double-height rooftop dining lounge</span></div>
-      <div class="cm-row"><span class="cm-time">Parking</span><span class="cm-place">$145,000 (suites 900 sq ft +) &middot; locker $15,000</span></div>
-      <div class="cm-row"><span class="cm-time">Fees</span><span class="cm-place">About $0.75 / sq ft, excl. hydro, water &amp; gas</span></div>
-      <div class="cm-row"><span class="cm-time">Occupancy</span><span class="cm-place">2030</span></div>
-      <div style="height:1.5rem"></div>
-    </div>
-    <div>
-      <h3 class="side-title">Getting around</h3>
-        <div class="cm-row"><span class="cm-time">About 2 min walk</span><span class="cm-place">New Spadina &amp; Queen subway station (under construction)</span></div>
-        <div class="cm-row"><span class="cm-time">At the door</span><span class="cm-place">Spadina streetcar</span></div>
-        <div class="cm-row"><span class="cm-time">About 4 min walk</span><span class="cm-place">The Well shops &amp; restaurants</span></div>
-        <div class="cm-row"><span class="cm-time">About 5 min walk</span><span class="cm-place">TIFF Bell Lightbox</span></div>
-        <div class="cm-row"><span class="cm-time">About 7 min walk</span><span class="cm-place">New GO station at Front St (planned)</span></div>
-        <div class="cm-row"><span class="cm-time">About 10 min walk</span><span class="cm-place">Roy Thomson Hall</span></div>
-        <div class="cm-row"><span class="cm-time">About 4 min drive</span><span class="cm-place">Gardiner Expressway</span></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="two-col">
-    <div>
-      <div class="sec-eyebrow">What&rsquo;s included</div>
-      <h2 class="sec-title">Package <em>terms</em></h2>
-      <ul class="inc-list">
-        <li>Extended deposit: $10,000 on signing, 20% in total spread to occupancy</li>
-        <li>Parking reduced by $50,000, from $195,000 to $145,000</li>
-        <li>Capped development levies</li>
-        <li>$0 assignment fee ($750 + HST solicitor fee)</li>
-        <li>Permission to lease during interim occupancy</li>
-      </ul>
-    </div>
-    <div>
-      <div class="dep-card">
-        <h3 class="side-title">Extended deposit structure</h3>
-          <div class="dep-row"><span class="dep-when">On signing</span><span class="dep-amt">$10,000</span></div>
-          <div class="dep-row"><span class="dep-when">30 days</span><span class="dep-amt">Balance to 5%</span></div>
-          <div class="dep-row"><span class="dep-when">365 days</span><span class="dep-amt">5%</span></div>
-          <div class="dep-row"><span class="dep-when">1,000 days</span><span class="dep-amt">5%</span></div>
-          <div class="dep-row"><span class="dep-when">Occupancy (2030)</span><span class="dep-amt">5%</span></div>
-          <div class="dep-row"><span class="dep-when">Total</span><span class="dep-amt">20%</span></div>
-        <p class="dep-foot">From the builder&rsquo;s September 23, 2025 package, where these terms were offered until December 31, 2025. Ask Nikhil what applies today.</p>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -1043,6 +1224,5 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 <script src="../js/save.js"></script>
 <script src="../js/sofia.js"></script>
 <script src="../js/protect.js"></script>
-<script src="../js/swipe-rows.js?v=1" defer></script>
 </body>
 </html>

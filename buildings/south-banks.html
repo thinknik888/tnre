@@ -369,6 +369,43 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
+<style>
+/* bt:start: blue header, size buttons and the two squares (scripts/building_top.py) */
+.bt-head { background: #002244; color: #fff; padding: 26px 3rem 24px; }
+.bt-badge { display: inline-block; background: #c9a84c; color: #17130a; font-size: 10.5px; font-weight: 600; letter-spacing: 0.1em;
+            text-transform: uppercase; padding: 6px 10px; border-radius: 3px; margin-bottom: 12px; }
+.bt-eyebrow { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-bottom: 8px; }
+.bt-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(28px, 3.4vw, 44px); font-weight: 400; color: #fff; line-height: 1.08; margin: 0; }
+.bt-addr { font-size: 13px; color: rgba(255,255,255,0.6); margin-top: 8px; }
+.bt-desc { font-size: 13.5px; line-height: 1.6; color: rgba(255,255,255,0.72); margin: 10px 0 0; max-width: 760px; }
+.bt-facts { display: flex; flex-wrap: wrap; gap: 14px 34px; margin-top: 18px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.12); }
+.bt-fact span { display: block; font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(255,255,255,0.45); }
+.bt-fact b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 400; color: #e0c77d; margin-top: 3px; }
+.bt-head + .facts { background: #002244; border-top: 1px solid rgba(255,255,255,0.1); }
+.bt-chips { display: flex; flex-wrap: wrap; gap: 10px; padding: 0 0 18px; }
+.bt-chip { font: 500 13px/1 'Outfit', system-ui, sans-serif; color: #2b2b2b; background: #fff; border: 1px solid #e3ddd1;
+           padding: 11px 16px; border-radius: 2px; cursor: pointer; letter-spacing: 0.01em; }
+.bt-chip:hover { border-color: #c9a84c; color: #9a7b2c; }
+.bt-chip.on { background: #c9a84c; border-color: #c9a84c; color: #fff; }
+.sc .sc-slide[hidden] { display: none; }
+.sc-plans .sc-cap b, .sc-plans .sc-cap i { color: #002244; }
+.sc-plans .sc-cap span { color: #6b6b6b; }
+.sc-plans .sc-tag { color: #002244; }
+.sc-plans .sc-cap { background: #fff; }
+.sc.one .sc-grid { grid-template-columns: minmax(0, 640px); }
+.sc-slide.no-link { cursor: default; }
+@media (max-width: 700px) {
+  .bt-head { padding: 18px 1.1rem 18px; }
+  .bt-facts { gap: 12px 22px; }
+  .bt-fact b { font-size: 18px; }
+  .bt-chips { gap: 8px; padding-bottom: 14px; overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none; }
+  .bt-chips::-webkit-scrollbar { display: none; }
+  .bt-chip { white-space: nowrap; padding: 10px 13px; font-size: 12.5px; }
+  .sc.one .sc-grid { grid-template-columns: 1fr; }
+}
+
+/* bt:end */
+</style>
 </head>
 <body>
 
@@ -379,26 +416,14 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
   <a href="tel:6479240848" class="nav-cta">647-924-0848</a>
 </nav>
 
-<header class="hero">
-  <picture>
-        <source type="image/avif" media="(max-width: 700px)" sizes="100vw" srcset="images/towns/south-banks-hero-480.avif 480w, images/towns/south-banks-hero-800.avif 800w">
-        <source type="image/avif" media="(max-width: 1600px)" sizes="100vw" srcset="images/towns/south-banks-hero-480.avif 480w, images/towns/south-banks-hero-800.avif 800w, images/towns/south-banks-hero-1280.avif 1280w, images/towns/south-banks-hero-1920.avif 1920w">
-        <source type="image/avif" sizes="100vw" srcset="images/towns/south-banks-hero-480.avif 480w, images/towns/south-banks-hero-800.avif 800w, images/towns/south-banks-hero-1280.avif 1280w, images/towns/south-banks-hero-1920.avif 1920w, images/towns/south-banks-hero-2560.avif 2560w">
-        <source type="image/webp" media="(max-width: 700px)" sizes="100vw" srcset="images/towns/south-banks-hero-480.webp 480w, images/towns/south-banks-hero-800.webp 800w">
-        <source type="image/webp" media="(max-width: 1600px)" sizes="100vw" srcset="images/towns/south-banks-hero-480.webp 480w, images/towns/south-banks-hero-800.webp 800w, images/towns/south-banks-hero-1280.webp 1280w, images/towns/south-banks-hero-1920.webp 1920w">
-        <source type="image/webp" sizes="100vw" srcset="images/towns/south-banks-hero-480.webp 480w, images/towns/south-banks-hero-800.webp 800w, images/towns/south-banks-hero-1280.webp 1280w, images/towns/south-banks-hero-1920.webp 1920w, images/towns/south-banks-hero-2560.webp 2560w">
-        <img src="images/towns/south-banks-hero.jpg" alt="South Banks townhomes, Elevation C rendering" loading="eager" fetchpriority="high" decoding="async" class="hero-img">
-      </picture>
-  <div class="hero-inner">
-    <div class="hero-status live">Now selling &middot; VIP launch</div>
-    <div class="hero-builder">DECO Homes &amp; OPUS Homes &middot; Lakeview Village</div>
-    <h1 class="hero-title">South Banks</h1>
-    <div class="hero-tag">Coastal townhomes in Lakeview Village, from $549,990.</div>
-    <div class="hero-addr">Jim Tovey Blvd &amp; Marina Vista &middot; Lakeview Village, Mississauga</div>
-    <a class="hero-cta" href="#floor-plans">See floor plans &amp; prices &rarr;</a>
-  </div>
-  <div class="hero-credit">Artist&rsquo;s concept</div>
+<!-- bt-head:start -->
+<header class="bt-head">
+  <div class="bt-badge">Now selling &middot; VIP launch</div>
+  <div class="bt-eyebrow">DECO Homes &amp; OPUS Homes &middot; Lakeview Village</div>
+  <h1 class="bt-title">South Banks</h1>
+  <div class="bt-addr">Jim Tovey Blvd &amp; Marina Vista &middot; Lakeview Village, Mississauga</div>
 </header>
+<!-- bt-head:end -->
 
 <div class="facts">
       <div class="fact"><div class="fact-lbl">From</div><div class="fact-val">$549,990*</div></div>
@@ -408,6 +433,149 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
       <div class="fact"><div class="fact-lbl">Deposit</div><div class="fact-val">$70K &ndash; $95K</div></div>
       <div class="fact"><div class="fact-lbl">Occupancy</div><div class="fact-val">2029</div></div>
 </div>
+<!-- bt-squares:start -->
+<section class="sc" aria-label="Photos and floor plans">
+  <div class="bt-chips"><button type="button" class="bt-chip on" data-k="all">All</button><button type="button" class="bt-chip" data-k="700">700 &ndash; 1,000 sq ft</button><button type="button" class="bt-chip" data-k="1000">1,000+ sq ft</button></div>
+  <div class="sc-grid">
+    <div class="sc-box sc-photos">
+      <div class="sc-count">1 / 8</div><div class="sc-hint">Swipe for more &rsaquo;</div>
+      <div class="sc-track">
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-street-480.avif 480w, images/towns/south-banks-street-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-street-480.avif 480w, images/towns/south-banks-street-800.avif 800w, images/towns/south-banks-street-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-street-480.webp 480w, images/towns/south-banks-street-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-street-480.webp 480w, images/towns/south-banks-street-800.webp 800w, images/towns/south-banks-street-1280.webp 1280w">  <img src="images/towns/south-banks-street.jpg" alt="South Banks from the street" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-park-480.avif 480w, images/towns/south-banks-park-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-park-480.avif 480w, images/towns/south-banks-park-800.avif 800w, images/towns/south-banks-park-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-park-480.webp 480w, images/towns/south-banks-park-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-park-480.webp 480w, images/towns/south-banks-park-800.webp 800w, images/towns/south-banks-park-1280.webp 1280w">  <img src="images/towns/south-banks-park.jpg" alt="The courtyard and park side of the community" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-elevation-a-480.avif 480w, images/towns/south-banks-elevation-a-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-elevation-a-480.avif 480w, images/towns/south-banks-elevation-a-800.avif 800w, images/towns/south-banks-elevation-a-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-elevation-a-480.webp 480w, images/towns/south-banks-elevation-a-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-elevation-a-480.webp 480w, images/towns/south-banks-elevation-a-800.webp 800w, images/towns/south-banks-elevation-a-1280.webp 1280w">  <img src="images/towns/south-banks-elevation-a.jpg" alt="Elevation A" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-living-480.avif 480w, images/towns/south-banks-living-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-living-480.avif 480w, images/towns/south-banks-living-800.avif 800w, images/towns/south-banks-living-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-living-480.webp 480w, images/towns/south-banks-living-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-living-480.webp 480w, images/towns/south-banks-living-800.webp 800w, images/towns/south-banks-living-1280.webp 1280w">  <img src="images/towns/south-banks-living.jpg" alt="Living and dining, main level" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-kitchen-480.avif 480w, images/towns/south-banks-kitchen-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-kitchen-480.avif 480w, images/towns/south-banks-kitchen-800.avif 800w, images/towns/south-banks-kitchen-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-kitchen-480.webp 480w, images/towns/south-banks-kitchen-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-kitchen-480.webp 480w, images/towns/south-banks-kitchen-800.webp 800w, images/towns/south-banks-kitchen-1280.webp 1280w">  <img src="images/towns/south-banks-kitchen.jpg" alt="Kitchen finishes, Package B" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-amenities-480.avif 480w, images/towns/south-banks-amenities-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-amenities-480.avif 480w, images/towns/south-banks-amenities-800.avif 800w, images/towns/south-banks-amenities-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-amenities-480.webp 480w, images/towns/south-banks-amenities-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-amenities-480.webp 480w, images/towns/south-banks-amenities-800.webp 800w, images/towns/south-banks-amenities-1280.webp 1280w">  <img src="images/towns/south-banks-amenities.jpg" alt="Courtyard amenity plan: covered dining, bocce, games and seating" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-village-480.avif 480w, images/towns/south-banks-village-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-village-480.avif 480w, images/towns/south-banks-village-800.avif 800w, images/towns/south-banks-village-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-village-480.webp 480w, images/towns/south-banks-village-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-village-480.webp 480w, images/towns/south-banks-village-800.webp 800w, images/towns/south-banks-village-1280.webp 1280w">  <img src="images/towns/south-banks-village.jpg" alt="South Banks within the Lakeview Village master plan" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-waterfront-480.avif 480w, images/towns/south-banks-waterfront-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-waterfront-480.avif 480w, images/towns/south-banks-waterfront-800.avif 800w, images/towns/south-banks-waterfront-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-waterfront-480.webp 480w, images/towns/south-banks-waterfront-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-waterfront-480.webp 480w, images/towns/south-banks-waterfront-800.webp 800w, images/towns/south-banks-waterfront-1280.webp 1280w">  <img src="images/towns/south-banks-waterfront.jpg" alt="The waterfront trail at Lakeview Village" loading="lazy" decoding="async"></picture></a>
+      </div>
+      <button type="button" class="sc-nav sc-prev" aria-label="Previous">&lsaquo;</button><button type="button" class="sc-nav sc-next" aria-label="Next">&rsaquo;</button>
+    </div>
+    <div class="sc-box sc-plans">
+      <div class="sc-tag">Floor plans &middot; tap to enlarge</div><div class="sc-count">1 / 6</div><div class="sc-hint">Swipe for more &rsaquo;</div>
+      <div class="sc-track">
+      <a class="sc-slide" href="#floor-plans" data-plan="drift-end" data-sqft="1252"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/south-banks/drift-end-480.avif 480w, images/plans/south-banks/drift-end-800.avif 800w, images/plans/south-banks/drift-end-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/south-banks/drift-end-480.webp 480w, images/plans/south-banks/drift-end-800.webp 800w, images/plans/south-banks/drift-end-1280.webp 1280w"><img src="images/plans/south-banks/drift-end.jpg" alt="Drift End floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>Drift End</b><span>3 + opt. 4th bed &middot; 2 bath &middot; 1,252 sq ft</span><i>$699,990</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="coast" data-sqft="1179"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/south-banks/coast-480.avif 480w, images/plans/south-banks/coast-800.avif 800w, images/plans/south-banks/coast-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/south-banks/coast-480.webp 480w, images/plans/south-banks/coast-800.webp 800w, images/plans/south-banks/coast-1280.webp 1280w"><img src="images/plans/south-banks/coast.jpg" alt="Coast floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>Coast</b><span>2 + opt. 3rd bed &middot; 2 bath &middot; 1,179 sq ft</span><i>From $669,990</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="coast-rooftop" data-sqft="1385"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/south-banks/coast-rooftop-480.avif 480w, images/plans/south-banks/coast-rooftop-800.avif 800w, images/plans/south-banks/coast-rooftop-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/south-banks/coast-rooftop-480.webp 480w, images/plans/south-banks/coast-rooftop-800.webp 800w, images/plans/south-banks/coast-rooftop-1280.webp 1280w"><img src="images/plans/south-banks/coast-rooftop.jpg" alt="Coast with Rooftop Terrace floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>Coast with Rooftop Terrace</b><span>2 + opt. 3rd bed &middot; 2 bath &middot; 1,385 sq ft</span><i>From $739,990</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="drift-rooftop-end" data-sqft="1463"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/south-banks/drift-rooftop-end-480.avif 480w, images/plans/south-banks/drift-rooftop-end-800.avif 800w, images/plans/south-banks/drift-rooftop-end-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/south-banks/drift-rooftop-end-480.webp 480w, images/plans/south-banks/drift-rooftop-end-800.webp 800w, images/plans/south-banks/drift-rooftop-end-1280.webp 1280w"><img src="images/plans/south-banks/drift-rooftop-end.jpg" alt="Drift with Rooftop Terrace End floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>Drift with Rooftop Terrace End</b><span>3 + opt. 4th bed &middot; 2 bath &middot; 1,463 sq ft</span><i>$754,990</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="breeze-end" data-sqft="997"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/south-banks/breeze-end-480.avif 480w, images/plans/south-banks/breeze-end-800.avif 800w, images/plans/south-banks/breeze-end-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/south-banks/breeze-end-480.webp 480w, images/plans/south-banks/breeze-end-800.webp 800w, images/plans/south-banks/breeze-end-1280.webp 1280w"><img src="images/plans/south-banks/breeze-end.jpg" alt="Breeze End floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>Breeze End</b><span>3 bed &middot; 2 bath &middot; 997 sq ft</span><i>$609,990</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="azure" data-sqft="931"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/south-banks/azure-480.avif 480w, images/plans/south-banks/azure-800.avif 800w, images/plans/south-banks/azure-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/south-banks/azure-480.webp 480w, images/plans/south-banks/azure-800.webp 800w, images/plans/south-banks/azure-1280.webp 1280w"><img src="images/plans/south-banks/azure.jpg" alt="Azure floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>Azure</b><span>2 bed &middot; 2 bath &middot; 931 sq ft</span><i>From $549,990</i></div></a>
+      </div>
+      <button type="button" class="sc-nav sc-prev" aria-label="Previous">&lsaquo;</button><button type="button" class="sc-nav sc-next" aria-label="Next">&rsaquo;</button>
+    </div>
+  </div>
+</section>
+<style>
+  .sc { padding: 2.5rem 3rem; }
+  .sc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .sc-box { position: relative; aspect-ratio: 4 / 3; max-height: 78vh; border-radius: 6px; overflow: hidden; background: #fff;
+            border: 1px solid var(--border); }
+  .sc-track { display: flex; height: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+              -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+  .sc-track::-webkit-scrollbar { display: none; }
+  .sc-slide { flex: 0 0 100%; height: 100%; scroll-snap-align: start; position: relative; display: block;
+              color: inherit; text-decoration: none; cursor: pointer; }
+  .sc-slide picture, .sc-slide img { display: block; width: 100%; height: 100%; }
+  .sc-photos .sc-slide img { object-fit: cover; }
+  .sc-plans .sc-slide img { object-fit: contain; padding: 3.6rem 1.5rem 6.5rem; box-sizing: border-box; }   /* clear of the label */
+  .sc-tag { position: absolute; top: 1rem; left: 1rem; z-index: 2; background: rgba(255,255,255,0.94); color: var(--navy);
+            font-size: 0.62rem; letter-spacing: 0.16em; text-transform: uppercase; padding: 0.45rem 0.75rem; border-radius: 999px;
+            pointer-events: none; }
+  .sc-photos .sc-tag { background: rgba(14,22,38,0.72); color: #fff; }
+  .sc-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 1rem 1.25rem; pointer-events: none; }
+  .sc-photos .sc-cap { color: #fff; font-size: 0.85rem; background: linear-gradient(transparent, rgba(0,0,0,0.55)); padding-top: 3rem; }
+  .sc-plans .sc-cap { background: #fff; border-top: 1px solid var(--border); }
+  .sc-cap b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 500; color: var(--navy); line-height: 1.1; }
+  .sc-cap span { display: block; font-size: 0.78rem; color: var(--muted, #6b6b6b); margin-top: 0.2rem; }
+  .sc-cap i { display: block; font-style: normal; font-weight: 600; color: var(--navy); margin-top: 0.3rem; }
+  .sc-nav { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; width: 40px; height: 40px; border-radius: 50%;
+            border: 0; background: rgba(255,255,255,0.94); color: var(--navy); font-size: 1.1rem; cursor: pointer;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15); display: grid; place-items: center; }
+  .sc-prev { left: 0.75rem; } .sc-next { right: 0.75rem; }
+  .sc-count { position: absolute; top: 1rem; right: 1rem; z-index: 2; background: rgba(14,22,38,0.72); color: #fff;
+              font-size: 0.7rem; padding: 0.35rem 0.65rem; border-radius: 999px; pointer-events: none; }
+  .sc-plans .sc-count { background: var(--navy); }
+  /* arrows stay on phones too, so people know there is more to swipe */
+  .sc-hint { position: absolute; left: 50%; bottom: 0.9rem; transform: translateX(-50%); z-index: 3; pointer-events: none;
+             background: rgba(14,22,38,0.78); color: #fff; font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase;
+             padding: 0.4rem 0.8rem; border-radius: 999px; transition: opacity 0.4s; white-space: nowrap; }
+  .sc-plans .sc-hint { bottom: 6.9rem; }
+  .sc-photos .sc-hint { bottom: auto; top: 3.4rem; left: 1rem; transform: none; }
+  .sc-box.swiped .sc-hint { opacity: 0; }
+  @media (max-width: 700px) {
+    .sc { padding: 1.25rem 1rem; }
+    .sc-grid { grid-template-columns: 1fr; gap: 1rem; }
+    .sc-photos { aspect-ratio: 4 / 3; }
+    .sc-plans { aspect-ratio: 4 / 5; }
+    .sc-nav { width: 34px; height: 34px; font-size: 1rem; }
+    .sc-prev { left: 0.4rem; } .sc-next { right: 0.4rem; }
+    .sc-plans .sc-slide img { padding: 3.4rem 0.75rem 6.5rem; }
+  }
+</style>
+<script>
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('.sc-box'), function (box) {
+    var track = box.querySelector('.sc-track'), count = box.querySelector('.sc-count');
+    // slides a filter has hidden don't count
+    function n() { return Array.prototype.filter.call(track.children, function (c) { return !c.hidden; }).length || 1; }
+    function idx() { return Math.round(track.scrollLeft / track.clientWidth); }
+    function go(i) { var k = n(); track.scrollTo({ left: ((i + k) % k) * track.clientWidth, behavior: 'smooth' }); }
+    track.addEventListener('scroll', function () {
+      count.textContent = (idx() + 1) + ' / ' + n();
+      if (idx() > 0) box.classList.add('swiped');
+    }, { passive: true });
+    // a little nudge the first time the square comes into view: it slides, so there is more
+    if ('IntersectionObserver' in window && n() > 1) {
+      var io = new IntersectionObserver(function (es) {
+        if (!es[0].isIntersecting) return;
+        io.disconnect();
+        setTimeout(function () {
+          track.scrollTo({ left: track.clientWidth * 0.18, behavior: 'smooth' });
+          setTimeout(function () { track.scrollTo({ left: 0, behavior: 'smooth' }); }, 650);
+        }, 500);
+      }, { threshold: 0.6 });
+      io.observe(box);
+    }
+    box.querySelector('.sc-prev').addEventListener('click', function () { go(idx() - 1); });
+    box.querySelector('.sc-next').addEventListener('click', function () { go(idx() + 1); });
+  });
+  document.addEventListener('click', function (e) {
+    var s = e.target.closest('.sc-plans .sc-slide'); if (!s) return;
+    var fig = document.getElementById('plan-' + s.getAttribute('data-plan'));
+    if (fig) { e.preventDefault(); fig.click(); }
+  });
+})();
+</script>
+<script>
+(function () {
+  // size buttons: show only the floor plans in that range in the plans square
+  var bar = document.querySelector('.bt-chips'); if (!bar) return;
+  function fits(k, s, ph) {
+    if (k === 'all') return true; if (k === 'ph') return ph;
+    if (k === 'lt500') return s > 0 && s < 500; if (k === '500') return s >= 500 && s < 700;
+    if (k === '700') return s >= 700 && s < 1000; return s >= 1000;
+  }
+  bar.addEventListener('click', function (e) {
+    var b = e.target.closest('.bt-chip'); if (!b) return;
+    Array.prototype.forEach.call(bar.children, function (c) { c.classList.toggle('on', c === b); });
+    var k = b.getAttribute('data-k');
+    Array.prototype.forEach.call(document.querySelectorAll('.sc-plans .sc-slide'), function (s) {
+      s.hidden = !fits(k, +s.getAttribute('data-sqft'), s.hasAttribute('data-ph'));
+    });
+    var t = document.querySelector('.sc-plans .sc-track');
+    if (t) { t.scrollLeft = 0; t.dispatchEvent(new Event('scroll')); }
+  });
+})();
+// a plan in the square opens that plan's own card (hand-built pages)
+document.addEventListener('click', function (e) {
+  var s = e.target.closest('.sc-plans .sc-slide[data-sel]'); if (!s) return;
+  e.preventDefault();
+  var c = document.querySelectorAll(s.getAttribute('data-sel'))[+s.getAttribute('data-i')]; if (c) c.click();
+});
+document.addEventListener('click', function (e) { if (e.target.closest('.sc-slide.no-link')) e.preventDefault(); });
+</script>
+<!-- bt-squares:end -->
+
 <section id="floor-plans" class="plans-sec" style="--plan-ratio: 1224 / 792" data-param="beds">
   <div class="sec-eyebrow">Floor plans &amp; prices</div>
   <h2 class="sec-title">9 homes on the <em>VIP launch price list</em></h2>
@@ -617,69 +785,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 </script>
 </section>
 
-<section id="gallery">
-  <div class="sec-eyebrow">Gallery</div>
-  <h2 class="sec-title">Renderings &amp; <em>setting</em></h2>
-  <div class="gal">
-      <figure class="gal-item"><picture>
-        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-street-480.avif 480w, images/towns/south-banks-street-800.avif 800w">
-        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-street-480.avif 480w, images/towns/south-banks-street-800.avif 800w, images/towns/south-banks-street-1280.avif 1280w">
-        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-street-480.webp 480w, images/towns/south-banks-street-800.webp 800w">
-        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-street-480.webp 480w, images/towns/south-banks-street-800.webp 800w, images/towns/south-banks-street-1280.webp 1280w">
-        <img src="images/towns/south-banks-street.jpg" alt="South Banks from the street" loading="lazy" decoding="async">
-      </picture><figcaption>South Banks from the street</figcaption></figure>
-      <figure class="gal-item"><picture>
-        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-park-480.avif 480w, images/towns/south-banks-park-800.avif 800w">
-        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-park-480.avif 480w, images/towns/south-banks-park-800.avif 800w, images/towns/south-banks-park-1280.avif 1280w">
-        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-park-480.webp 480w, images/towns/south-banks-park-800.webp 800w">
-        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-park-480.webp 480w, images/towns/south-banks-park-800.webp 800w, images/towns/south-banks-park-1280.webp 1280w">
-        <img src="images/towns/south-banks-park.jpg" alt="The courtyard and park side of the community" loading="lazy" decoding="async">
-      </picture><figcaption>The courtyard and park side of the community</figcaption></figure>
-      <figure class="gal-item"><picture>
-        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-elevation-a-480.avif 480w, images/towns/south-banks-elevation-a-800.avif 800w">
-        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-elevation-a-480.avif 480w, images/towns/south-banks-elevation-a-800.avif 800w, images/towns/south-banks-elevation-a-1280.avif 1280w">
-        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-elevation-a-480.webp 480w, images/towns/south-banks-elevation-a-800.webp 800w">
-        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-elevation-a-480.webp 480w, images/towns/south-banks-elevation-a-800.webp 800w, images/towns/south-banks-elevation-a-1280.webp 1280w">
-        <img src="images/towns/south-banks-elevation-a.jpg" alt="Elevation A" loading="lazy" decoding="async">
-      </picture><figcaption>Elevation A</figcaption></figure>
-      <figure class="gal-item"><picture>
-        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-living-480.avif 480w, images/towns/south-banks-living-800.avif 800w">
-        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-living-480.avif 480w, images/towns/south-banks-living-800.avif 800w, images/towns/south-banks-living-1280.avif 1280w">
-        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-living-480.webp 480w, images/towns/south-banks-living-800.webp 800w">
-        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-living-480.webp 480w, images/towns/south-banks-living-800.webp 800w, images/towns/south-banks-living-1280.webp 1280w">
-        <img src="images/towns/south-banks-living.jpg" alt="Living and dining, main level" loading="lazy" decoding="async">
-      </picture><figcaption>Living and dining, main level</figcaption></figure>
-      <figure class="gal-item"><picture>
-        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-kitchen-480.avif 480w, images/towns/south-banks-kitchen-800.avif 800w">
-        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-kitchen-480.avif 480w, images/towns/south-banks-kitchen-800.avif 800w, images/towns/south-banks-kitchen-1280.avif 1280w">
-        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-kitchen-480.webp 480w, images/towns/south-banks-kitchen-800.webp 800w">
-        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-kitchen-480.webp 480w, images/towns/south-banks-kitchen-800.webp 800w, images/towns/south-banks-kitchen-1280.webp 1280w">
-        <img src="images/towns/south-banks-kitchen.jpg" alt="Kitchen finishes, Package B" loading="lazy" decoding="async">
-      </picture><figcaption>Kitchen finishes, Package B</figcaption></figure>
-      <figure class="gal-item"><picture>
-        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-amenities-480.avif 480w, images/towns/south-banks-amenities-800.avif 800w">
-        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-amenities-480.avif 480w, images/towns/south-banks-amenities-800.avif 800w, images/towns/south-banks-amenities-1280.avif 1280w">
-        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-amenities-480.webp 480w, images/towns/south-banks-amenities-800.webp 800w">
-        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-amenities-480.webp 480w, images/towns/south-banks-amenities-800.webp 800w, images/towns/south-banks-amenities-1280.webp 1280w">
-        <img src="images/towns/south-banks-amenities.jpg" alt="Courtyard amenity plan: covered dining, bocce, games and seating" loading="lazy" decoding="async">
-      </picture><figcaption>Courtyard amenity plan: covered dining, bocce, games and seating</figcaption></figure>
-      <figure class="gal-item"><picture>
-        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-village-480.avif 480w, images/towns/south-banks-village-800.avif 800w">
-        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-village-480.avif 480w, images/towns/south-banks-village-800.avif 800w, images/towns/south-banks-village-1280.avif 1280w">
-        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-village-480.webp 480w, images/towns/south-banks-village-800.webp 800w">
-        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-village-480.webp 480w, images/towns/south-banks-village-800.webp 800w, images/towns/south-banks-village-1280.webp 1280w">
-        <img src="images/towns/south-banks-village.jpg" alt="South Banks within the Lakeview Village master plan" loading="lazy" decoding="async">
-      </picture><figcaption>South Banks within the Lakeview Village master plan</figcaption></figure>
-      <figure class="gal-item"><picture>
-        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-waterfront-480.avif 480w, images/towns/south-banks-waterfront-800.avif 800w">
-        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-waterfront-480.avif 480w, images/towns/south-banks-waterfront-800.avif 800w, images/towns/south-banks-waterfront-1280.avif 1280w">
-        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-waterfront-480.webp 480w, images/towns/south-banks-waterfront-800.webp 800w">
-        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-waterfront-480.webp 480w, images/towns/south-banks-waterfront-800.webp 800w, images/towns/south-banks-waterfront-1280.webp 1280w">
-        <img src="images/towns/south-banks-waterfront.jpg" alt="The waterfront trail at Lakeview Village" loading="lazy" decoding="async">
-      </picture><figcaption>The waterfront trail at Lakeview Village</figcaption></figure>
-  </div>
-</section>
-
 <section>
   <div class="overview">
     <div>
@@ -871,6 +976,69 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
   <p class="tbl-note">Illustration only, counted in calendar days from a September 26, 2026 signing. Your actual deposit dates are set out in your Agreement of Purchase and Sale; all post-dated cheques are provided at signing, payable to Bratty&rsquo;s LLP, In Trust.</p>
 </section>
 
+<section id="gallery">
+  <div class="sec-eyebrow">Gallery</div>
+  <h2 class="sec-title">Renderings &amp; <em>setting</em></h2>
+  <div class="gal">
+      <figure class="gal-item"><picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-street-480.avif 480w, images/towns/south-banks-street-800.avif 800w">
+        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-street-480.avif 480w, images/towns/south-banks-street-800.avif 800w, images/towns/south-banks-street-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-street-480.webp 480w, images/towns/south-banks-street-800.webp 800w">
+        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-street-480.webp 480w, images/towns/south-banks-street-800.webp 800w, images/towns/south-banks-street-1280.webp 1280w">
+        <img src="images/towns/south-banks-street.jpg" alt="South Banks from the street" loading="lazy" decoding="async">
+      </picture><figcaption>South Banks from the street</figcaption></figure>
+      <figure class="gal-item"><picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-park-480.avif 480w, images/towns/south-banks-park-800.avif 800w">
+        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-park-480.avif 480w, images/towns/south-banks-park-800.avif 800w, images/towns/south-banks-park-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-park-480.webp 480w, images/towns/south-banks-park-800.webp 800w">
+        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-park-480.webp 480w, images/towns/south-banks-park-800.webp 800w, images/towns/south-banks-park-1280.webp 1280w">
+        <img src="images/towns/south-banks-park.jpg" alt="The courtyard and park side of the community" loading="lazy" decoding="async">
+      </picture><figcaption>The courtyard and park side of the community</figcaption></figure>
+      <figure class="gal-item"><picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-elevation-a-480.avif 480w, images/towns/south-banks-elevation-a-800.avif 800w">
+        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-elevation-a-480.avif 480w, images/towns/south-banks-elevation-a-800.avif 800w, images/towns/south-banks-elevation-a-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-elevation-a-480.webp 480w, images/towns/south-banks-elevation-a-800.webp 800w">
+        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-elevation-a-480.webp 480w, images/towns/south-banks-elevation-a-800.webp 800w, images/towns/south-banks-elevation-a-1280.webp 1280w">
+        <img src="images/towns/south-banks-elevation-a.jpg" alt="Elevation A" loading="lazy" decoding="async">
+      </picture><figcaption>Elevation A</figcaption></figure>
+      <figure class="gal-item"><picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-living-480.avif 480w, images/towns/south-banks-living-800.avif 800w">
+        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-living-480.avif 480w, images/towns/south-banks-living-800.avif 800w, images/towns/south-banks-living-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-living-480.webp 480w, images/towns/south-banks-living-800.webp 800w">
+        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-living-480.webp 480w, images/towns/south-banks-living-800.webp 800w, images/towns/south-banks-living-1280.webp 1280w">
+        <img src="images/towns/south-banks-living.jpg" alt="Living and dining, main level" loading="lazy" decoding="async">
+      </picture><figcaption>Living and dining, main level</figcaption></figure>
+      <figure class="gal-item"><picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-kitchen-480.avif 480w, images/towns/south-banks-kitchen-800.avif 800w">
+        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-kitchen-480.avif 480w, images/towns/south-banks-kitchen-800.avif 800w, images/towns/south-banks-kitchen-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-kitchen-480.webp 480w, images/towns/south-banks-kitchen-800.webp 800w">
+        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-kitchen-480.webp 480w, images/towns/south-banks-kitchen-800.webp 800w, images/towns/south-banks-kitchen-1280.webp 1280w">
+        <img src="images/towns/south-banks-kitchen.jpg" alt="Kitchen finishes, Package B" loading="lazy" decoding="async">
+      </picture><figcaption>Kitchen finishes, Package B</figcaption></figure>
+      <figure class="gal-item"><picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-amenities-480.avif 480w, images/towns/south-banks-amenities-800.avif 800w">
+        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-amenities-480.avif 480w, images/towns/south-banks-amenities-800.avif 800w, images/towns/south-banks-amenities-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-amenities-480.webp 480w, images/towns/south-banks-amenities-800.webp 800w">
+        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-amenities-480.webp 480w, images/towns/south-banks-amenities-800.webp 800w, images/towns/south-banks-amenities-1280.webp 1280w">
+        <img src="images/towns/south-banks-amenities.jpg" alt="Courtyard amenity plan: covered dining, bocce, games and seating" loading="lazy" decoding="async">
+      </picture><figcaption>Courtyard amenity plan: covered dining, bocce, games and seating</figcaption></figure>
+      <figure class="gal-item"><picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-village-480.avif 480w, images/towns/south-banks-village-800.avif 800w">
+        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-village-480.avif 480w, images/towns/south-banks-village-800.avif 800w, images/towns/south-banks-village-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-village-480.webp 480w, images/towns/south-banks-village-800.webp 800w">
+        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-village-480.webp 480w, images/towns/south-banks-village-800.webp 800w, images/towns/south-banks-village-1280.webp 1280w">
+        <img src="images/towns/south-banks-village.jpg" alt="South Banks within the Lakeview Village master plan" loading="lazy" decoding="async">
+      </picture><figcaption>South Banks within the Lakeview Village master plan</figcaption></figure>
+      <figure class="gal-item"><picture>
+        <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-waterfront-480.avif 480w, images/towns/south-banks-waterfront-800.avif 800w">
+        <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-waterfront-480.avif 480w, images/towns/south-banks-waterfront-800.avif 800w, images/towns/south-banks-waterfront-1280.avif 1280w">
+        <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-waterfront-480.webp 480w, images/towns/south-banks-waterfront-800.webp 800w">
+        <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/south-banks-waterfront-480.webp 480w, images/towns/south-banks-waterfront-800.webp 800w, images/towns/south-banks-waterfront-1280.webp 1280w">
+        <img src="images/towns/south-banks-waterfront.jpg" alt="The waterfront trail at Lakeview Village" loading="lazy" decoding="async">
+      </picture><figcaption>The waterfront trail at Lakeview Village</figcaption></figure>
+  </div>
+</section>
+
 <section id="pricing">
   <div class="sec-eyebrow">Pricing</div>
   <h2 class="sec-title">VIP launch <em>price list</em></h2>
@@ -1050,6 +1218,5 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 <script src="../js/save.js"></script>
 <script src="../js/sofia.js"></script>
 <script src="../js/protect.js"></script>
-<script src="../js/swipe-rows.js?v=1" defer></script>
 </body>
 </html>

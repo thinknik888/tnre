@@ -370,6 +370,43 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
+<style>
+/* bt:start: blue header, size buttons and the two squares (scripts/building_top.py) */
+.bt-head { background: #002244; color: #fff; padding: 26px 3rem 24px; }
+.bt-badge { display: inline-block; background: #c9a84c; color: #17130a; font-size: 10.5px; font-weight: 600; letter-spacing: 0.1em;
+            text-transform: uppercase; padding: 6px 10px; border-radius: 3px; margin-bottom: 12px; }
+.bt-eyebrow { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-bottom: 8px; }
+.bt-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(28px, 3.4vw, 44px); font-weight: 400; color: #fff; line-height: 1.08; margin: 0; }
+.bt-addr { font-size: 13px; color: rgba(255,255,255,0.6); margin-top: 8px; }
+.bt-desc { font-size: 13.5px; line-height: 1.6; color: rgba(255,255,255,0.72); margin: 10px 0 0; max-width: 760px; }
+.bt-facts { display: flex; flex-wrap: wrap; gap: 14px 34px; margin-top: 18px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.12); }
+.bt-fact span { display: block; font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(255,255,255,0.45); }
+.bt-fact b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 400; color: #e0c77d; margin-top: 3px; }
+.bt-head + .facts { background: #002244; border-top: 1px solid rgba(255,255,255,0.1); }
+.bt-chips { display: flex; flex-wrap: wrap; gap: 10px; padding: 0 0 18px; }
+.bt-chip { font: 500 13px/1 'Outfit', system-ui, sans-serif; color: #2b2b2b; background: #fff; border: 1px solid #e3ddd1;
+           padding: 11px 16px; border-radius: 2px; cursor: pointer; letter-spacing: 0.01em; }
+.bt-chip:hover { border-color: #c9a84c; color: #9a7b2c; }
+.bt-chip.on { background: #c9a84c; border-color: #c9a84c; color: #fff; }
+.sc .sc-slide[hidden] { display: none; }
+.sc-plans .sc-cap b, .sc-plans .sc-cap i { color: #002244; }
+.sc-plans .sc-cap span { color: #6b6b6b; }
+.sc-plans .sc-tag { color: #002244; }
+.sc-plans .sc-cap { background: #fff; }
+.sc.one .sc-grid { grid-template-columns: minmax(0, 640px); }
+.sc-slide.no-link { cursor: default; }
+@media (max-width: 700px) {
+  .bt-head { padding: 18px 1.1rem 18px; }
+  .bt-facts { gap: 12px 22px; }
+  .bt-fact b { font-size: 18px; }
+  .bt-chips { gap: 8px; padding-bottom: 14px; overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none; }
+  .bt-chips::-webkit-scrollbar { display: none; }
+  .bt-chip { white-space: nowrap; padding: 10px 13px; font-size: 12.5px; }
+  .sc.one .sc-grid { grid-template-columns: 1fr; }
+}
+
+/* bt:end */
+</style>
 </head>
 <body>
 
@@ -380,26 +417,14 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
   <a href="tel:6479240848" class="nav-cta">647-924-0848</a>
 </nav>
 
-<header class="hero">
-  <picture>
-        <source type="image/avif" media="(max-width: 700px)" sizes="100vw" srcset="images/towns/50-scollard-hero-480.avif 480w, images/towns/50-scollard-hero-800.avif 800w">
-        <source type="image/avif" media="(max-width: 1600px)" sizes="100vw" srcset="images/towns/50-scollard-hero-480.avif 480w, images/towns/50-scollard-hero-800.avif 800w, images/towns/50-scollard-hero-1280.avif 1280w, images/towns/50-scollard-hero-1920.avif 1920w">
-        <source type="image/avif" sizes="100vw" srcset="images/towns/50-scollard-hero-480.avif 480w, images/towns/50-scollard-hero-800.avif 800w, images/towns/50-scollard-hero-1280.avif 1280w, images/towns/50-scollard-hero-1920.avif 1920w, images/towns/50-scollard-hero-2560.avif 2560w">
-        <source type="image/webp" media="(max-width: 700px)" sizes="100vw" srcset="images/towns/50-scollard-hero-480.webp 480w, images/towns/50-scollard-hero-800.webp 800w">
-        <source type="image/webp" media="(max-width: 1600px)" sizes="100vw" srcset="images/towns/50-scollard-hero-480.webp 480w, images/towns/50-scollard-hero-800.webp 800w, images/towns/50-scollard-hero-1280.webp 1280w, images/towns/50-scollard-hero-1920.webp 1920w">
-        <source type="image/webp" sizes="100vw" srcset="images/towns/50-scollard-hero-480.webp 480w, images/towns/50-scollard-hero-800.webp 800w, images/towns/50-scollard-hero-1280.webp 1280w, images/towns/50-scollard-hero-1920.webp 1920w, images/towns/50-scollard-hero-2560.webp 2560w">
-        <img src="images/towns/50-scollard-hero.jpg" alt="Dining room at 50 Scollard, interiors by Studio Munge" loading="eager" fetchpriority="high" decoding="async" class="hero-img">
-      </picture>
-  <div class="hero-inner">
-    <div class="hero-status live">Now selling &middot; Client promotion</div>
-    <div class="hero-builder">Lanterra Developments &middot; Yorkville</div>
-    <h1 class="hero-title">50 Scollard</h1>
-    <div class="hero-tag">Norman Foster&rsquo;s 64-residence tower in the heart of Yorkville, from $3,341,900.</div>
-    <div class="hero-addr">50 Scollard Street, Toronto &middot; Bay &amp; Scollard, Yorkville</div>
-    <a class="hero-cta" href="#floor-plans">See floor plans &amp; prices &rarr;</a>
-  </div>
-  <div class="hero-credit">Artist&rsquo;s concept</div>
+<!-- bt-head:start -->
+<header class="bt-head">
+  <div class="bt-badge">Now selling &middot; Client promotion</div>
+  <div class="bt-eyebrow">Lanterra Developments &middot; Yorkville</div>
+  <h1 class="bt-title">50 Scollard</h1>
+  <div class="bt-addr">50 Scollard Street, Toronto &middot; Bay &amp; Scollard, Yorkville</div>
 </header>
+<!-- bt-head:end -->
 
 <div class="facts">
       <div class="fact"><div class="fact-lbl">From</div><div class="fact-val">$3,341,900</div></div>
@@ -409,6 +434,158 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
       <div class="fact"><div class="fact-lbl">Deposit</div><div class="fact-val">$25K, then 17.5%</div></div>
       <div class="fact"><div class="fact-lbl">Occupancy</div><div class="fact-val">2026</div></div>
 </div>
+<!-- bt-squares:start -->
+<section class="sc" aria-label="Photos and floor plans">
+  <div class="bt-chips"><button type="button" class="bt-chip on" data-k="all">All</button><button type="button" class="bt-chip" data-k="1000">1,000+ sq ft</button><button type="button" class="bt-chip" data-k="ph">Penthouses</button></div>
+  <div class="sc-grid">
+    <div class="sc-box sc-photos">
+      <div class="sc-count">1 / 9</div><div class="sc-hint">Swipe for more &rsaquo;</div>
+      <div class="sc-track">
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-exterior-480.avif 480w, images/towns/50-scollard-exterior-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-exterior-480.avif 480w, images/towns/50-scollard-exterior-800.avif 800w, images/towns/50-scollard-exterior-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-exterior-480.webp 480w, images/towns/50-scollard-exterior-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-exterior-480.webp 480w, images/towns/50-scollard-exterior-800.webp 800w, images/towns/50-scollard-exterior-1280.webp 1280w">  <img src="images/towns/50-scollard-exterior.jpg" alt="50 Scollard from Bay Street" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-lobby-480.avif 480w, images/towns/50-scollard-lobby-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-lobby-480.avif 480w, images/towns/50-scollard-lobby-800.avif 800w, images/towns/50-scollard-lobby-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-lobby-480.webp 480w, images/towns/50-scollard-lobby-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-lobby-480.webp 480w, images/towns/50-scollard-lobby-800.webp 800w, images/towns/50-scollard-lobby-1280.webp 1280w">  <img src="images/towns/50-scollard-lobby.jpg" alt="Lobby" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-porte-cochere-480.avif 480w, images/towns/50-scollard-porte-cochere-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-porte-cochere-480.avif 480w, images/towns/50-scollard-porte-cochere-800.avif 800w, images/towns/50-scollard-porte-cochere-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-porte-cochere-480.webp 480w, images/towns/50-scollard-porte-cochere-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-porte-cochere-480.webp 480w, images/towns/50-scollard-porte-cochere-800.webp 800w, images/towns/50-scollard-porte-cochere-1280.webp 1280w">  <img src="images/towns/50-scollard-porte-cochere.jpg" alt="Porte-coch&amp;egrave;re" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-dining-480.avif 480w, images/towns/50-scollard-dining-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-dining-480.avif 480w, images/towns/50-scollard-dining-800.avif 800w, images/towns/50-scollard-dining-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-dining-480.webp 480w, images/towns/50-scollard-dining-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-dining-480.webp 480w, images/towns/50-scollard-dining-800.webp 800w, images/towns/50-scollard-dining-1280.webp 1280w">  <img src="images/towns/50-scollard-dining.jpg" alt="Dining room" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-kitchen-480.avif 480w, images/towns/50-scollard-kitchen-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-kitchen-480.avif 480w, images/towns/50-scollard-kitchen-800.avif 800w, images/towns/50-scollard-kitchen-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-kitchen-480.webp 480w, images/towns/50-scollard-kitchen-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-kitchen-480.webp 480w, images/towns/50-scollard-kitchen-800.webp 800w, images/towns/50-scollard-kitchen-1280.webp 1280w">  <img src="images/towns/50-scollard-kitchen.jpg" alt="Kitchen" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-terrace-480.avif 480w, images/towns/50-scollard-terrace-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-terrace-480.avif 480w, images/towns/50-scollard-terrace-800.avif 800w, images/towns/50-scollard-terrace-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-terrace-480.webp 480w, images/towns/50-scollard-terrace-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-terrace-480.webp 480w, images/towns/50-scollard-terrace-800.webp 800w, images/towns/50-scollard-terrace-1280.webp 1280w">  <img src="images/towns/50-scollard-terrace.jpg" alt="Living room and terrace" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-ensuite-480.avif 480w, images/towns/50-scollard-ensuite-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-ensuite-480.avif 480w, images/towns/50-scollard-ensuite-800.avif 800w, images/towns/50-scollard-ensuite-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-ensuite-480.webp 480w, images/towns/50-scollard-ensuite-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-ensuite-480.webp 480w, images/towns/50-scollard-ensuite-800.webp 800w, images/towns/50-scollard-ensuite-1280.webp 1280w">  <img src="images/towns/50-scollard-ensuite.jpg" alt="Primary ensuite" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-ensuite-2-480.avif 480w, images/towns/50-scollard-ensuite-2-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-ensuite-2-480.avif 480w, images/towns/50-scollard-ensuite-2-800.avif 800w, images/towns/50-scollard-ensuite-2-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-ensuite-2-480.webp 480w, images/towns/50-scollard-ensuite-2-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-ensuite-2-480.webp 480w, images/towns/50-scollard-ensuite-2-800.webp 800w, images/towns/50-scollard-ensuite-2-1280.webp 1280w">  <img src="images/towns/50-scollard-ensuite-2.jpg" alt="Primary ensuite and dressing room" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture>  <source type="image/avif" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-pool-480.avif 480w, images/towns/50-scollard-pool-800.avif 800w">  <source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-pool-480.avif 480w, images/towns/50-scollard-pool-800.avif 800w, images/towns/50-scollard-pool-1280.avif 1280w">  <source type="image/webp" media="(max-width: 700px)" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-pool-480.webp 480w, images/towns/50-scollard-pool-800.webp 800w">  <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-pool-480.webp 480w, images/towns/50-scollard-pool-800.webp 800w, images/towns/50-scollard-pool-1280.webp 1280w">  <img src="images/towns/50-scollard-pool.jpg" alt="Indoor/outdoor pool" loading="lazy" decoding="async"></picture></a>
+      </div>
+      <button type="button" class="sc-nav sc-prev" aria-label="Previous">&lsaquo;</button><button type="button" class="sc-nav sc-next" aria-label="Next">&rsaquo;</button>
+    </div>
+    <div class="sc-box sc-plans">
+      <div class="sc-tag">Floor plans &middot; tap to enlarge</div><div class="sc-count">1 / 14</div><div class="sc-hint">Swipe for more &rsaquo;</div>
+      <div class="sc-track">
+      <a class="sc-slide" href="#floor-plans" data-plan="5an" data-sqft="1793"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/5an-480.avif 480w, images/plans/50-scollard/5an-800.avif 800w, images/plans/50-scollard/5an-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/5an-480.webp 480w, images/plans/50-scollard/5an-800.webp 800w, images/plans/50-scollard/5an-1280.webp 1280w"><img src="images/plans/50-scollard/5an.jpg" alt="1,793 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,793 sq ft</b><span>2 bed</span><i>$4,549,900</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="40an" data-sqft="1453"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/40an-480.avif 480w, images/plans/50-scollard/40an-800.avif 800w, images/plans/50-scollard/40an-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/40an-480.webp 480w, images/plans/50-scollard/40an-800.webp 800w, images/plans/50-scollard/40an-1280.webp 1280w"><img src="images/plans/50-scollard/40an.jpg" alt="1,453 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,453 sq ft</b><span>3 bed</span><i>$4,796,900</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="6-8in" data-sqft="1425"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/6-8in-480.avif 480w, images/plans/50-scollard/6-8in-800.avif 800w, images/plans/50-scollard/6-8in-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/6-8in-480.webp 480w, images/plans/50-scollard/6-8in-800.webp 800w, images/plans/50-scollard/6-8in-1280.webp 1280w"><img src="images/plans/50-scollard/6-8in.jpg" alt="1,425 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,425 sq ft</b><span>2 bed + den</span><i>$3,763,900</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="23-25an" data-sqft="2166"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/23-25an-480.avif 480w, images/plans/50-scollard/23-25an-800.avif 800w, images/plans/50-scollard/23-25an-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/23-25an-480.webp 480w, images/plans/50-scollard/23-25an-800.webp 800w, images/plans/50-scollard/23-25an-1280.webp 1280w"><img src="images/plans/50-scollard/23-25an.jpg" alt="2,166 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>2,166 sq ft</b><span>3 bed</span><i>$5,620,900</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="6hn" data-sqft="1393"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/6hn-480.avif 480w, images/plans/50-scollard/6hn-800.avif 800w, images/plans/50-scollard/6hn-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/6hn-480.webp 480w, images/plans/50-scollard/6hn-800.webp 800w, images/plans/50-scollard/6hn-1280.webp 1280w"><img src="images/plans/50-scollard/6hn.jpg" alt="1,393 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,393 sq ft</b><span>1 bed + den</span><i>$3,659,900</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="7hn" data-sqft="1393"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/7hn-480.avif 480w, images/plans/50-scollard/7hn-800.avif 800w, images/plans/50-scollard/7hn-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/7hn-480.webp 480w, images/plans/50-scollard/7hn-800.webp 800w, images/plans/50-scollard/7hn-1280.webp 1280w"><img src="images/plans/50-scollard/7hn.jpg" alt="1,393 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,393 sq ft</b><span>2 bed</span><i>$3,709,900</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="13-17fn" data-sqft="1306"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/13-17fn-480.avif 480w, images/plans/50-scollard/13-17fn-800.avif 800w, images/plans/50-scollard/13-17fn-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/13-17fn-480.webp 480w, images/plans/50-scollard/13-17fn-800.webp 800w, images/plans/50-scollard/13-17fn-1280.webp 1280w"><img src="images/plans/50-scollard/13-17fn.jpg" alt="1,306 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,306 sq ft</b><span>2 bed</span><i>$3,501,900</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="20-22bn" data-sqft="1293"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/20-22bn-480.avif 480w, images/plans/50-scollard/20-22bn-800.avif 800w, images/plans/50-scollard/20-22bn-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/20-22bn-480.webp 480w, images/plans/50-scollard/20-22bn-800.webp 800w, images/plans/50-scollard/20-22bn-1280.webp 1280w"><img src="images/plans/50-scollard/20-22bn.jpg" alt="1,293 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,293 sq ft</b><span>1 bed + den</span><i>$3,675,900</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="6-7jn" data-sqft="1209"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/6-7jn-480.avif 480w, images/plans/50-scollard/6-7jn-800.avif 800w, images/plans/50-scollard/6-7jn-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/6-7jn-480.webp 480w, images/plans/50-scollard/6-7jn-800.webp 800w, images/plans/50-scollard/6-7jn-1280.webp 1280w"><img src="images/plans/50-scollard/6-7jn.jpg" alt="1,209 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,209 sq ft</b><span>1 bed + den</span><i>$3,341,900</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="36ds" data-sqft="2414"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/36ds-480.avif 480w, images/plans/50-scollard/36ds-800.avif 800w, images/plans/50-scollard/36ds-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/36ds-480.webp 480w, images/plans/50-scollard/36ds-800.webp 800w, images/plans/50-scollard/36ds-1280.webp 1280w"><img src="images/plans/50-scollard/36ds.jpg" alt="2,414 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>2,414 sq ft</b><span>2 bed</span><i>$7,951,900</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="14bf" data-sqft="2620"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/14bf-480.avif 480w, images/plans/50-scollard/14bf-800.avif 800w, images/plans/50-scollard/14bf-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/14bf-480.webp 480w, images/plans/50-scollard/14bf-800.webp 800w, images/plans/50-scollard/14bf-1280.webp 1280w"><img src="images/plans/50-scollard/14bf.jpg" alt="2,620 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>2,620 sq ft</b><span>3 bed</span><i>$6,995,900</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="21bn-as" data-sqft="2649"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/21bn-as-480.avif 480w, images/plans/50-scollard/21bn-as-800.avif 800w, images/plans/50-scollard/21bn-as-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/21bn-as-480.webp 480w, images/plans/50-scollard/21bn-as-800.webp 800w, images/plans/50-scollard/21bn-as-1280.webp 1280w"><img src="images/plans/50-scollard/21bn-as.jpg" alt="2,649 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>2,649 sq ft</b><span>3 bed</span><i>$7,089,900</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="35n" data-sqft="3451" data-ph><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/35n-480.avif 480w, images/plans/50-scollard/35n-800.avif 800w, images/plans/50-scollard/35n-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/35n-480.webp 480w, images/plans/50-scollard/35n-800.webp 800w, images/plans/50-scollard/35n-1280.webp 1280w"><img src="images/plans/50-scollard/35n.jpg" alt="3,451 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>3,451 sq ft</b><span>3 bed</span><i>$12,295,900</i></div></a>
+      <a class="sc-slide" href="#floor-plans" data-plan="28n" data-sqft="5190" data-ph><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/28n-480.avif 480w, images/plans/50-scollard/28n-800.avif 800w, images/plans/50-scollard/28n-1280.avif 1280w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/plans/50-scollard/28n-480.webp 480w, images/plans/50-scollard/28n-800.webp 800w, images/plans/50-scollard/28n-1280.webp 1280w"><img src="images/plans/50-scollard/28n.jpg" alt="5,190 sq ft floor plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>5,190 sq ft</b><span>3 bed</span><i>$18,318,900</i></div></a>
+      </div>
+      <button type="button" class="sc-nav sc-prev" aria-label="Previous">&lsaquo;</button><button type="button" class="sc-nav sc-next" aria-label="Next">&rsaquo;</button>
+    </div>
+  </div>
+</section>
+<style>
+  .sc { padding: 2.5rem 3rem; }
+  .sc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .sc-box { position: relative; aspect-ratio: 4 / 3; max-height: 78vh; border-radius: 6px; overflow: hidden; background: #fff;
+            border: 1px solid var(--border); }
+  .sc-track { display: flex; height: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+              -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+  .sc-track::-webkit-scrollbar { display: none; }
+  .sc-slide { flex: 0 0 100%; height: 100%; scroll-snap-align: start; position: relative; display: block;
+              color: inherit; text-decoration: none; cursor: pointer; }
+  .sc-slide picture, .sc-slide img { display: block; width: 100%; height: 100%; }
+  .sc-photos .sc-slide img { object-fit: cover; }
+  .sc-plans .sc-slide img { object-fit: contain; padding: 3.6rem 1.5rem 6.5rem; box-sizing: border-box; }   /* clear of the label */
+  .sc-tag { position: absolute; top: 1rem; left: 1rem; z-index: 2; background: rgba(255,255,255,0.94); color: var(--navy);
+            font-size: 0.62rem; letter-spacing: 0.16em; text-transform: uppercase; padding: 0.45rem 0.75rem; border-radius: 999px;
+            pointer-events: none; }
+  .sc-photos .sc-tag { background: rgba(14,22,38,0.72); color: #fff; }
+  .sc-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 1rem 1.25rem; pointer-events: none; }
+  .sc-photos .sc-cap { color: #fff; font-size: 0.85rem; background: linear-gradient(transparent, rgba(0,0,0,0.55)); padding-top: 3rem; }
+  .sc-plans .sc-cap { background: #fff; border-top: 1px solid var(--border); }
+  .sc-cap b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 500; color: var(--navy); line-height: 1.1; }
+  .sc-cap span { display: block; font-size: 0.78rem; color: var(--muted, #6b6b6b); margin-top: 0.2rem; }
+  .sc-cap i { display: block; font-style: normal; font-weight: 600; color: var(--navy); margin-top: 0.3rem; }
+  .sc-nav { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; width: 40px; height: 40px; border-radius: 50%;
+            border: 0; background: rgba(255,255,255,0.94); color: var(--navy); font-size: 1.1rem; cursor: pointer;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15); display: grid; place-items: center; }
+  .sc-prev { left: 0.75rem; } .sc-next { right: 0.75rem; }
+  .sc-count { position: absolute; top: 1rem; right: 1rem; z-index: 2; background: rgba(14,22,38,0.72); color: #fff;
+              font-size: 0.7rem; padding: 0.35rem 0.65rem; border-radius: 999px; pointer-events: none; }
+  .sc-plans .sc-count { background: var(--navy); }
+  /* arrows stay on phones too, so people know there is more to swipe */
+  .sc-hint { position: absolute; left: 50%; bottom: 0.9rem; transform: translateX(-50%); z-index: 3; pointer-events: none;
+             background: rgba(14,22,38,0.78); color: #fff; font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase;
+             padding: 0.4rem 0.8rem; border-radius: 999px; transition: opacity 0.4s; white-space: nowrap; }
+  .sc-plans .sc-hint { bottom: 6.9rem; }
+  .sc-photos .sc-hint { bottom: auto; top: 3.4rem; left: 1rem; transform: none; }
+  .sc-box.swiped .sc-hint { opacity: 0; }
+  @media (max-width: 700px) {
+    .sc { padding: 1.25rem 1rem; }
+    .sc-grid { grid-template-columns: 1fr; gap: 1rem; }
+    .sc-photos { aspect-ratio: 4 / 3; }
+    .sc-plans { aspect-ratio: 4 / 5; }
+    .sc-nav { width: 34px; height: 34px; font-size: 1rem; }
+    .sc-prev { left: 0.4rem; } .sc-next { right: 0.4rem; }
+    .sc-plans .sc-slide img { padding: 3.4rem 0.75rem 6.5rem; }
+  }
+</style>
+<script>
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('.sc-box'), function (box) {
+    var track = box.querySelector('.sc-track'), count = box.querySelector('.sc-count');
+    // slides a filter has hidden don't count
+    function n() { return Array.prototype.filter.call(track.children, function (c) { return !c.hidden; }).length || 1; }
+    function idx() { return Math.round(track.scrollLeft / track.clientWidth); }
+    function go(i) { var k = n(); track.scrollTo({ left: ((i + k) % k) * track.clientWidth, behavior: 'smooth' }); }
+    track.addEventListener('scroll', function () {
+      count.textContent = (idx() + 1) + ' / ' + n();
+      if (idx() > 0) box.classList.add('swiped');
+    }, { passive: true });
+    // a little nudge the first time the square comes into view: it slides, so there is more
+    if ('IntersectionObserver' in window && n() > 1) {
+      var io = new IntersectionObserver(function (es) {
+        if (!es[0].isIntersecting) return;
+        io.disconnect();
+        setTimeout(function () {
+          track.scrollTo({ left: track.clientWidth * 0.18, behavior: 'smooth' });
+          setTimeout(function () { track.scrollTo({ left: 0, behavior: 'smooth' }); }, 650);
+        }, 500);
+      }, { threshold: 0.6 });
+      io.observe(box);
+    }
+    box.querySelector('.sc-prev').addEventListener('click', function () { go(idx() - 1); });
+    box.querySelector('.sc-next').addEventListener('click', function () { go(idx() + 1); });
+  });
+  document.addEventListener('click', function (e) {
+    var s = e.target.closest('.sc-plans .sc-slide'); if (!s) return;
+    var fig = document.getElementById('plan-' + s.getAttribute('data-plan'));
+    if (fig) { e.preventDefault(); fig.click(); }
+  });
+})();
+</script>
+<script>
+(function () {
+  // size buttons: show only the floor plans in that range in the plans square
+  var bar = document.querySelector('.bt-chips'); if (!bar) return;
+  function fits(k, s, ph) {
+    if (k === 'all') return true; if (k === 'ph') return ph;
+    if (k === 'lt500') return s > 0 && s < 500; if (k === '500') return s >= 500 && s < 700;
+    if (k === '700') return s >= 700 && s < 1000; return s >= 1000;
+  }
+  bar.addEventListener('click', function (e) {
+    var b = e.target.closest('.bt-chip'); if (!b) return;
+    Array.prototype.forEach.call(bar.children, function (c) { c.classList.toggle('on', c === b); });
+    var k = b.getAttribute('data-k');
+    Array.prototype.forEach.call(document.querySelectorAll('.sc-plans .sc-slide'), function (s) {
+      s.hidden = !fits(k, +s.getAttribute('data-sqft'), s.hasAttribute('data-ph'));
+    });
+    var t = document.querySelector('.sc-plans .sc-track');
+    if (t) { t.scrollLeft = 0; t.dispatchEvent(new Event('scroll')); }
+  });
+})();
+// a plan in the square opens that plan's own card (hand-built pages)
+document.addEventListener('click', function (e) {
+  var s = e.target.closest('.sc-plans .sc-slide[data-sel]'); if (!s) return;
+  e.preventDefault();
+  var c = document.querySelectorAll(s.getAttribute('data-sel'))[+s.getAttribute('data-i')]; if (c) c.click();
+});
+document.addEventListener('click', function (e) { if (e.target.closest('.sc-slide.no-link')) e.preventDefault(); });
+</script>
+<!-- bt-squares:end -->
+
 <section id="floor-plans" class="plans-sec" style="--plan-ratio: 3 / 2" data-param="beds">
   <div class="sec-eyebrow">Floor plans &amp; prices</div>
   <h2 class="sec-title">14 residences on the <em>price list</em></h2>
@@ -692,6 +869,60 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 </script>
 </section>
 
+<section>
+  <div class="overview">
+    <div>
+      <div class="sec-eyebrow">Overview</div>
+      <h2 class="sec-title">About <em>50 Scollard</em></h2>
+      <div class="cm-row"><span class="cm-time">Developer</span><span class="cm-place">Lanterra Developments</span></div>
+      <div class="cm-row"><span class="cm-time">Architect</span><span class="cm-place">Foster + Partners (Norman Foster)</span></div>
+      <div class="cm-row"><span class="cm-time">Interiors</span><span class="cm-place">Studio Munge &middot; landscape by Stoss</span></div>
+      <div class="cm-row"><span class="cm-time">Building</span><span class="cm-place">41 storeys &middot; only 64 residences</span></div>
+      <div class="cm-row"><span class="cm-time">Ceilings</span><span class="cm-place">10&rsquo;2&rdquo; &middot; floor-to-ceiling windows</span></div>
+      <div class="cm-row"><span class="cm-time">Arrival</span><span class="cm-place">Porte-coch&egrave;re off Bay St &middot; 24-hour valet &amp; concierge</span></div>
+      <div class="cm-row"><span class="cm-time">Some suites</span><span class="cm-place">Direct elevator access</span></div>
+      <div class="cm-row"><span class="cm-time">Parking</span><span class="cm-place">1 valet spot included</span></div>
+      <div class="cm-row"><span class="cm-time">Occupancy</span><span class="cm-place">Projected Q1 2026</span></div>
+      <div style="height:1.5rem"></div>
+    </div>
+    <div>
+      <h3 class="side-title">Getting around</h3>
+        <div class="cm-row"><span class="cm-time">At the door</span><span class="cm-place">Yorkville Village, Hazelton Lanes &amp; the Bloor St boutiques</span></div>
+        <div class="cm-row"><span class="cm-time">About 5 min walk</span><span class="cm-place">Bay station (Line 2)</span></div>
+        <div class="cm-row"><span class="cm-time">About 10 min walk</span><span class="cm-place">Bloor&ndash;Yonge station (Lines 1 &amp; 2)</span></div>
+        <div class="cm-row"><span class="cm-time">About 10 min walk</span><span class="cm-place">Royal Ontario Museum &amp; Royal Conservatory</span></div>
+        <div class="cm-row"><span class="cm-time">About 15 min walk</span><span class="cm-place">Queen&rsquo;s Park &amp; the University of Toronto</span></div>
+        <div class="cm-row"><span class="cm-time">About 15 min</span><span class="cm-place">Union Station by subway</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="two-col">
+    <div>
+      <div class="sec-eyebrow">What&rsquo;s included</div>
+      <h2 class="sec-title">Client <em>promotion</em></h2>
+      <ul class="inc-list">
+        <li>Special deposit structure: $25,000 on signing, then 17.5% in total</li>
+        <li>Right to lease during interim occupancy</li>
+        <li>$0 assignment fee</li>
+        <li>One valet parking spot included</li>
+      </ul>
+    </div>
+    <div>
+      <div class="dep-card">
+        <h3 class="side-title">Special deposit structure</h3>
+          <div class="dep-row"><span class="dep-when">On signing</span><span class="dep-amt">$25,000</span></div>
+          <div class="dep-row"><span class="dep-when">30 days</span><span class="dep-amt">Balance to 5%</span></div>
+          <div class="dep-row"><span class="dep-when">90 days</span><span class="dep-amt">5%</span></div>
+          <div class="dep-row"><span class="dep-when">30 days before occupancy</span><span class="dep-amt">7.5%</span></div>
+          <div class="dep-row"><span class="dep-when">Total</span><span class="dep-amt">17.5%</span></div>
+        <p class="dep-foot">Client promotion from the 50 Scollard information package, December 1, 2025. Promotions may change or end without notice.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="gallery">
   <div class="sec-eyebrow">Gallery</div>
   <h2 class="sec-title">Renderings &amp; <em>interiors</em></h2>
@@ -759,60 +990,6 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
         <source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="images/towns/50-scollard-pool-480.webp 480w, images/towns/50-scollard-pool-800.webp 800w, images/towns/50-scollard-pool-1280.webp 1280w">
         <img src="images/towns/50-scollard-pool.jpg" alt="Indoor/outdoor pool" loading="lazy" decoding="async">
       </picture><figcaption>Indoor/outdoor pool</figcaption></figure>
-  </div>
-</section>
-
-<section>
-  <div class="overview">
-    <div>
-      <div class="sec-eyebrow">Overview</div>
-      <h2 class="sec-title">About <em>50 Scollard</em></h2>
-      <div class="cm-row"><span class="cm-time">Developer</span><span class="cm-place">Lanterra Developments</span></div>
-      <div class="cm-row"><span class="cm-time">Architect</span><span class="cm-place">Foster + Partners (Norman Foster)</span></div>
-      <div class="cm-row"><span class="cm-time">Interiors</span><span class="cm-place">Studio Munge &middot; landscape by Stoss</span></div>
-      <div class="cm-row"><span class="cm-time">Building</span><span class="cm-place">41 storeys &middot; only 64 residences</span></div>
-      <div class="cm-row"><span class="cm-time">Ceilings</span><span class="cm-place">10&rsquo;2&rdquo; &middot; floor-to-ceiling windows</span></div>
-      <div class="cm-row"><span class="cm-time">Arrival</span><span class="cm-place">Porte-coch&egrave;re off Bay St &middot; 24-hour valet &amp; concierge</span></div>
-      <div class="cm-row"><span class="cm-time">Some suites</span><span class="cm-place">Direct elevator access</span></div>
-      <div class="cm-row"><span class="cm-time">Parking</span><span class="cm-place">1 valet spot included</span></div>
-      <div class="cm-row"><span class="cm-time">Occupancy</span><span class="cm-place">Projected Q1 2026</span></div>
-      <div style="height:1.5rem"></div>
-    </div>
-    <div>
-      <h3 class="side-title">Getting around</h3>
-        <div class="cm-row"><span class="cm-time">At the door</span><span class="cm-place">Yorkville Village, Hazelton Lanes &amp; the Bloor St boutiques</span></div>
-        <div class="cm-row"><span class="cm-time">About 5 min walk</span><span class="cm-place">Bay station (Line 2)</span></div>
-        <div class="cm-row"><span class="cm-time">About 10 min walk</span><span class="cm-place">Bloor&ndash;Yonge station (Lines 1 &amp; 2)</span></div>
-        <div class="cm-row"><span class="cm-time">About 10 min walk</span><span class="cm-place">Royal Ontario Museum &amp; Royal Conservatory</span></div>
-        <div class="cm-row"><span class="cm-time">About 15 min walk</span><span class="cm-place">Queen&rsquo;s Park &amp; the University of Toronto</span></div>
-        <div class="cm-row"><span class="cm-time">About 15 min</span><span class="cm-place">Union Station by subway</span></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="two-col">
-    <div>
-      <div class="sec-eyebrow">What&rsquo;s included</div>
-      <h2 class="sec-title">Client <em>promotion</em></h2>
-      <ul class="inc-list">
-        <li>Special deposit structure: $25,000 on signing, then 17.5% in total</li>
-        <li>Right to lease during interim occupancy</li>
-        <li>$0 assignment fee</li>
-        <li>One valet parking spot included</li>
-      </ul>
-    </div>
-    <div>
-      <div class="dep-card">
-        <h3 class="side-title">Special deposit structure</h3>
-          <div class="dep-row"><span class="dep-when">On signing</span><span class="dep-amt">$25,000</span></div>
-          <div class="dep-row"><span class="dep-when">30 days</span><span class="dep-amt">Balance to 5%</span></div>
-          <div class="dep-row"><span class="dep-when">90 days</span><span class="dep-amt">5%</span></div>
-          <div class="dep-row"><span class="dep-when">30 days before occupancy</span><span class="dep-amt">7.5%</span></div>
-          <div class="dep-row"><span class="dep-when">Total</span><span class="dep-amt">17.5%</span></div>
-        <p class="dep-foot">Client promotion from the 50 Scollard information package, December 1, 2025. Promotions may change or end without notice.</p>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -991,6 +1168,5 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 <script src="../js/save.js"></script>
 <script src="../js/sofia.js"></script>
 <script src="../js/protect.js"></script>
-<script src="../js/swipe-rows.js?v=1" defer></script>
 </body>
 </html>

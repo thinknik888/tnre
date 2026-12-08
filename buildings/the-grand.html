@@ -144,6 +144,43 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
+<style>
+/* bt:start: blue header, size buttons and the two squares (scripts/building_top.py) */
+.bt-head { background: #002244; color: #fff; padding: 26px 3rem 24px; }
+.bt-badge { display: inline-block; background: #c9a84c; color: #17130a; font-size: 10.5px; font-weight: 600; letter-spacing: 0.1em;
+            text-transform: uppercase; padding: 6px 10px; border-radius: 3px; margin-bottom: 12px; }
+.bt-eyebrow { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-bottom: 8px; }
+.bt-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(28px, 3.4vw, 44px); font-weight: 400; color: #fff; line-height: 1.08; margin: 0; }
+.bt-addr { font-size: 13px; color: rgba(255,255,255,0.6); margin-top: 8px; }
+.bt-desc { font-size: 13.5px; line-height: 1.6; color: rgba(255,255,255,0.72); margin: 10px 0 0; max-width: 760px; }
+.bt-facts { display: flex; flex-wrap: wrap; gap: 14px 34px; margin-top: 18px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.12); }
+.bt-fact span { display: block; font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(255,255,255,0.45); }
+.bt-fact b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 400; color: #e0c77d; margin-top: 3px; }
+.bt-head + .facts { background: #002244; border-top: 1px solid rgba(255,255,255,0.1); }
+.bt-chips { display: flex; flex-wrap: wrap; gap: 10px; padding: 0 0 18px; }
+.bt-chip { font: 500 13px/1 'Outfit', system-ui, sans-serif; color: #2b2b2b; background: #fff; border: 1px solid #e3ddd1;
+           padding: 11px 16px; border-radius: 2px; cursor: pointer; letter-spacing: 0.01em; }
+.bt-chip:hover { border-color: #c9a84c; color: #9a7b2c; }
+.bt-chip.on { background: #c9a84c; border-color: #c9a84c; color: #fff; }
+.sc .sc-slide[hidden] { display: none; }
+.sc-plans .sc-cap b, .sc-plans .sc-cap i { color: #002244; }
+.sc-plans .sc-cap span { color: #6b6b6b; }
+.sc-plans .sc-tag { color: #002244; }
+.sc-plans .sc-cap { background: #fff; }
+.sc.one .sc-grid { grid-template-columns: minmax(0, 640px); }
+.sc-slide.no-link { cursor: default; }
+@media (max-width: 700px) {
+  .bt-head { padding: 18px 1.1rem 18px; }
+  .bt-facts { gap: 12px 22px; }
+  .bt-fact b { font-size: 18px; }
+  .bt-chips { gap: 8px; padding-bottom: 14px; overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none; }
+  .bt-chips::-webkit-scrollbar { display: none; }
+  .bt-chip { white-space: nowrap; padding: 10px 13px; font-size: 12.5px; }
+  .sc.one .sc-grid { grid-template-columns: 1fr; }
+}
+.hero { display: none !important; }
+/* bt:end */
+</style>
 </head>
 <body>
 
@@ -153,19 +190,202 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 <a href="../about.html" style="font-size:0.68rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--text-muted); text-decoration:none;" onmouseover="this.style.color='#002244'" onmouseout="this.style.color='var(--text-muted)'">About</a>
   <a href="tel:6479240848" class="nav-cta">647-924-0848</a>
 </nav>
+<!-- bt-head:start -->
+<header class="bt-head">
+  <div class="bt-badge">Builder covers mortgage, property taxes &amp; maintenance fees for 3 years</div>
+  <div class="bt-eyebrow">Chestnut Hill Developments &middot; Pickering</div>
+  <h1 class="bt-title">The Grand at Universal City</h1>
+  <div class="bt-addr">1474 Bayly St, Pickering &middot; steps from Pickering GO</div>
+  <div class="bt-facts"><div class="bt-fact"><span>From</span><b>$593K</b></div><div class="bt-fact"><span>Suites</span><b>482</b></div><div class="bt-fact"><span>Storeys</span><b>37</b></div><div class="bt-fact"><span>Closing</span><b>2028</b></div><div class="bt-fact"><span>Avg $/sq ft</span><b>$1,180</b></div></div>
+</header>
+<!-- bt-head:end -->
+<!-- bt-squares:start -->
+<section class="sc" aria-label="Photos and floor plans">
+  <div class="bt-chips"><button type="button" class="bt-chip on" data-k="all">All</button><button type="button" class="bt-chip" data-k="lt500">Under 500 sq ft</button><button type="button" class="bt-chip" data-k="500">500 &ndash; 700 sq ft</button><button type="button" class="bt-chip" data-k="700">700 &ndash; 1,000 sq ft</button><button type="button" class="bt-chip" data-k="1000">1,000+ sq ft</button></div>
+  <div class="sc-grid">
+    <div class="sc-box sc-photos">
+      <div class="sc-count">1 / 10</div><div class="sc-hint">Swipe for more &rsaquo;</div>
+      <div class="sc-track">
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-exterior-600.avif 600w, ../neighbourhoods/images/the-grand-exterior-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-exterior-600.webp 600w, ../neighbourhoods/images/the-grand-exterior-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-exterior.jpg" alt="The Grand at Universal City" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-lobby-600.avif 600w, ../neighbourhoods/images/the-grand-lobby-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-lobby-600.webp 600w, ../neighbourhoods/images/the-grand-lobby-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-lobby.jpg" alt="The Grand at Universal City" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-suite-interior-600.avif 600w, ../neighbourhoods/images/the-grand-suite-interior-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-suite-interior-600.webp 600w, ../neighbourhoods/images/the-grand-suite-interior-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-suite-interior.jpg" alt="The Grand at Universal City" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-outdoor-terrace-pool-600.avif 600w, ../neighbourhoods/images/the-grand-outdoor-terrace-pool-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-outdoor-terrace-pool-600.webp 600w, ../neighbourhoods/images/the-grand-outdoor-terrace-pool-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-outdoor-terrace-pool.jpg" alt="The Grand at Universal City" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fitness-centre-600.avif 600w, ../neighbourhoods/images/the-grand-fitness-centre-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fitness-centre-600.webp 600w, ../neighbourhoods/images/the-grand-fitness-centre-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fitness-centre.jpg" alt="The Grand at Universal City" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-lounge-600.avif 600w, ../neighbourhoods/images/the-grand-lounge-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-lounge-600.webp 600w, ../neighbourhoods/images/the-grand-lounge-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-lounge.jpg" alt="The Grand at Universal City" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-party-room-600.avif 600w, ../neighbourhoods/images/the-grand-party-room-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-party-room-600.webp 600w, ../neighbourhoods/images/the-grand-party-room-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-party-room.jpg" alt="The Grand at Universal City" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-co-work-lounge-600.avif 600w, ../neighbourhoods/images/the-grand-co-work-lounge-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-co-work-lounge-600.webp 600w, ../neighbourhoods/images/the-grand-co-work-lounge-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-co-work-lounge.jpg" alt="The Grand at Universal City" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-kids-playroom-600.avif 600w, ../neighbourhoods/images/the-grand-kids-playroom-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-kids-playroom-600.webp 600w, ../neighbourhoods/images/the-grand-kids-playroom-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-kids-playroom.jpg" alt="The Grand at Universal City" loading="lazy" decoding="async"></picture></a>
+      <a class="sc-slide no-link" href="#"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-ground-floor-amenities-600.avif 600w, ../neighbourhoods/images/the-grand-ground-floor-amenities-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-ground-floor-amenities-600.webp 600w, ../neighbourhoods/images/the-grand-ground-floor-amenities-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-ground-floor-amenities.jpg" alt="The Grand at Universal City" loading="lazy" decoding="async"></picture></a>
+      </div>
+      <button type="button" class="sc-nav sc-prev" aria-label="Previous">&lsaquo;</button><button type="button" class="sc-nav sc-next" aria-label="Next">&rsaquo;</button>
+    </div>
+    <div class="sc-box sc-plans">
+      <div class="sc-tag">Floor plans &middot; tap to enlarge</div><div class="sc-count">1 / 31</div><div class="sc-hint">Swipe for more &rsaquo;</div>
+      <div class="sc-track">
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="17" data-sqft="733"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-18-600.avif 600w, ../neighbourhoods/images/the-grand-fp-18-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-18-600.webp 600w, ../neighbourhoods/images/the-grand-fp-18-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-18.jpg" alt="Suite 2F Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>733 sq ft · 2 Bedroom</b><span>The Grand &middot; 2 Bedroom</span><i>$834,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="18" data-sqft="733"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-19-600.avif 600w, ../neighbourhoods/images/the-grand-fp-19-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-19-600.webp 600w, ../neighbourhoods/images/the-grand-fp-19-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-19.jpg" alt="Suite 2G Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>733 sq ft · 2 Bedroom</b><span>The Grand &middot; 2 Bedroom</span><i>$843,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="19" data-sqft="756"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-20-600.avif 600w, ../neighbourhoods/images/the-grand-fp-20-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-20-600.webp 600w, ../neighbourhoods/images/the-grand-fp-20-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-20.jpg" alt="Suite 2H Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>756 sq ft · 2 Bedroom</b><span>The Grand &middot; 2 Bedroom</span><i>$838,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="15" data-sqft="768"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-16-600.avif 600w, ../neighbourhoods/images/the-grand-fp-16-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-16-600.webp 600w, ../neighbourhoods/images/the-grand-fp-16-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-16.jpg" alt="Suite 2A Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>768 sq ft · 2 Bedroom</b><span>The Grand &middot; 2 Bedroom</span><i>$848,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="20" data-sqft="768"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-21-600.avif 600w, ../neighbourhoods/images/the-grand-fp-21-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-21-600.webp 600w, ../neighbourhoods/images/the-grand-fp-21-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-21.jpg" alt="Suite 2K Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>768 sq ft · 2 Bedroom</b><span>The Grand &middot; 2 Bedroom</span><i>$964,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="16" data-sqft="770"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-17-600.avif 600w, ../neighbourhoods/images/the-grand-fp-17-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-17-600.webp 600w, ../neighbourhoods/images/the-grand-fp-17-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-17.jpg" alt="Suite 2C Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>770 sq ft · 2 Bedroom</b><span>The Grand &middot; 2 Bedroom</span><i>$845,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="13" data-sqft="694"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-14-600.avif 600w, ../neighbourhoods/images/the-grand-fp-14-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-14-600.webp 600w, ../neighbourhoods/images/the-grand-fp-14-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-14.jpg" alt="Suite 1Y+D Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>694 sq ft · 1 Bed + Den</b><span>The Grand &middot; 1 Bed + Den</span><i>$837,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="3" data-sqft="686"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-4-600.avif 600w, ../neighbourhoods/images/the-grand-fp-4-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-4-600.webp 600w, ../neighbourhoods/images/the-grand-fp-4-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-4.jpg" alt="Suite 1F+D Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>686 sq ft · 1 Bed + Den</b><span>The Grand &middot; 1 Bed + Den</span><i>$774,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="1" data-sqft="681"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-2-600.avif 600w, ../neighbourhoods/images/the-grand-fp-2-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-2-600.webp 600w, ../neighbourhoods/images/the-grand-fp-2-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-2.jpg" alt="Suite 1D+D Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>681 sq ft · 1 Bed + Den</b><span>The Grand &middot; 1 Bed + Den</span><i>$783,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="24" data-sqft="785"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-25-600.avif 600w, ../neighbourhoods/images/the-grand-fp-25-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-25-600.webp 600w, ../neighbourhoods/images/the-grand-fp-25-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-25.jpg" alt="Suite 2G+D Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>785 sq ft · 2 Bed + Den</b><span>The Grand &middot; 2 Bed + Den</span><i>$908,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="5" data-sqft="662"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-6-600.avif 600w, ../neighbourhoods/images/the-grand-fp-6-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-6-600.webp 600w, ../neighbourhoods/images/the-grand-fp-6-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-6.jpg" alt="Suite 1H+D Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>662 sq ft · 1 Bed + Den</b><span>The Grand &middot; 1 Bed + Den</span><i>$752,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="4" data-sqft="661"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-5-600.avif 600w, ../neighbourhoods/images/the-grand-fp-5-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-5-600.webp 600w, ../neighbourhoods/images/the-grand-fp-5-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-5.jpg" alt="Suite 1G+D Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>661 sq ft · 1 Bed + Den</b><span>The Grand &middot; 1 Bed + Den</span><i>$751,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="14" data-sqft="661"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-15-600.avif 600w, ../neighbourhoods/images/the-grand-fp-15-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-15-600.webp 600w, ../neighbourhoods/images/the-grand-fp-15-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-15.jpg" alt="Suite 1Z+D Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>661 sq ft · 1 Bed + Den</b><span>The Grand &middot; 1 Bed + Den</span><i>$747,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="23" data-sqft="805"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-24-600.avif 600w, ../neighbourhoods/images/the-grand-fp-24-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-24-600.webp 600w, ../neighbourhoods/images/the-grand-fp-24-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-24.jpg" alt="Suite 2D+D Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>805 sq ft · 2 Bed + Den</b><span>The Grand &middot; 2 Bed + Den</span><i>$882,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="6" data-sqft="655"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-7-600.avif 600w, ../neighbourhoods/images/the-grand-fp-7-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-7-600.webp 600w, ../neighbourhoods/images/the-grand-fp-7-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-7.jpg" alt="Suite 1K+D Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>655 sq ft · 1 Bed + Den</b><span>The Grand &middot; 1 Bed + Den</span><i>$759,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="9" data-sqft="651"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-10-600.avif 600w, ../neighbourhoods/images/the-grand-fp-10-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-10-600.webp 600w, ../neighbourhoods/images/the-grand-fp-10-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-10.jpg" alt="Suite 1Q+D Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>651 sq ft · 1 Bed + Den</b><span>The Grand &middot; 1 Bed + Den</span><i>$732,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="22" data-sqft="821"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-23-600.avif 600w, ../neighbourhoods/images/the-grand-fp-23-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-23-600.webp 600w, ../neighbourhoods/images/the-grand-fp-23-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-23.jpg" alt="Suite 2B+D Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>821 sq ft · 2 Bed + Den</b><span>The Grand &middot; 2 Bed + Den</span><i>$891,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="10" data-sqft="625"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-11-600.avif 600w, ../neighbourhoods/images/the-grand-fp-11-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-11-600.webp 600w, ../neighbourhoods/images/the-grand-fp-11-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-11.jpg" alt="Suite 1S+D Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>625 sq ft · 1 Bed + Den</b><span>The Grand &middot; 1 Bed + Den</span><i>$721,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="11" data-sqft="623"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-12-600.avif 600w, ../neighbourhoods/images/the-grand-fp-12-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-12-600.webp 600w, ../neighbourhoods/images/the-grand-fp-12-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-12.jpg" alt="Suite 1T+D Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>623 sq ft · 1 Bed + Den</b><span>The Grand &middot; 1 Bed + Den</span><i>$697,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="12" data-sqft="623"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-13-600.avif 600w, ../neighbourhoods/images/the-grand-fp-13-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-13-600.webp 600w, ../neighbourhoods/images/the-grand-fp-13-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-13.jpg" alt="Suite 1X+D Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>623 sq ft · 1 Bed + Den</b><span>The Grand &middot; 1 Bed + Den</span><i>$750,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="7" data-sqft="621"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-8-600.avif 600w, ../neighbourhoods/images/the-grand-fp-8-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-8-600.webp 600w, ../neighbourhoods/images/the-grand-fp-8-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-8.jpg" alt="Suite 1M+D Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>621 sq ft · 1 Bed + Den</b><span>The Grand &middot; 1 Bed + Den</span><i>$708,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="2" data-sqft="615"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-3-600.avif 600w, ../neighbourhoods/images/the-grand-fp-3-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-3-600.webp 600w, ../neighbourhoods/images/the-grand-fp-3-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-3.jpg" alt="Suite 1E+D Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>615 sq ft · 1 Bed + Den</b><span>The Grand &middot; 1 Bed + Den</span><i>$689,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="21" data-sqft="851"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-22-600.avif 600w, ../neighbourhoods/images/the-grand-fp-22-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-22-600.webp 600w, ../neighbourhoods/images/the-grand-fp-22-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-22.jpg" alt="Suite 2A+D Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>851 sq ft · 2 Bed + Den</b><span>The Grand &middot; 2 Bed + Den</span><i>$908,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="8" data-sqft="601"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-9-600.avif 600w, ../neighbourhoods/images/the-grand-fp-9-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-9-600.webp 600w, ../neighbourhoods/images/the-grand-fp-9-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-9.jpg" alt="Suite 1N+D Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>601 sq ft · 1 Bed + Den</b><span>The Grand &middot; 1 Bed + Den</span><i>$742,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="30" data-sqft="887"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-31-600.avif 600w, ../neighbourhoods/images/the-grand-fp-31-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-31-600.webp 600w, ../neighbourhoods/images/the-grand-fp-31-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-31.jpg" alt="Suite 3G Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>887 sq ft · 3 Bedroom</b><span>The Grand &middot; 3 Bedroom</span><i>$1,086,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="28" data-sqft="965"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-29-600.avif 600w, ../neighbourhoods/images/the-grand-fp-29-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-29-600.webp 600w, ../neighbourhoods/images/the-grand-fp-29-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-29.jpg" alt="Suite 3D Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>965 sq ft · 3 Bedroom</b><span>The Grand &middot; 3 Bedroom</span><i>$1,131,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="26" data-sqft="967"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-27-600.avif 600w, ../neighbourhoods/images/the-grand-fp-27-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-27-600.webp 600w, ../neighbourhoods/images/the-grand-fp-27-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-27.jpg" alt="Suite 3B Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>967 sq ft · 3 Bedroom</b><span>The Grand &middot; 3 Bedroom</span><i>$997,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="27" data-sqft="978"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-28-600.avif 600w, ../neighbourhoods/images/the-grand-fp-28-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-28-600.webp 600w, ../neighbourhoods/images/the-grand-fp-28-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-28.jpg" alt="Suite 3C Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>978 sq ft · 3 Bedroom</b><span>The Grand &middot; 3 Bedroom</span><i>$1,109,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="25" data-sqft="994"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-26-600.avif 600w, ../neighbourhoods/images/the-grand-fp-26-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-26-600.webp 600w, ../neighbourhoods/images/the-grand-fp-26-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-26.jpg" alt="Suite 3A Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>994 sq ft · 3 Bedroom</b><span>The Grand &middot; 3 Bedroom</span><i>$1,048,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="0" data-sqft="469"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-1-600.avif 600w, ../neighbourhoods/images/the-grand-fp-1-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-1-600.webp 600w, ../neighbourhoods/images/the-grand-fp-1-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-1.jpg" alt="Suite 1G Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>469 sq ft · 1 Bedroom</b><span>The Grand &middot; 1 Bedroom</span><i>$593,900</i></div></a>
+      <a class="sc-slide" href="#" data-sel=".fp-card" data-i="29" data-sqft="1026"><picture><source type="image/avif" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-30-600.avif 600w, ../neighbourhoods/images/the-grand-fp-30-1200.avif 1200w"><source type="image/webp" sizes="(max-width: 700px) 100vw, 50vw" srcset="../neighbourhoods/images/the-grand-fp-30-600.webp 600w, ../neighbourhoods/images/the-grand-fp-30-1200.webp 1200w"><img src="../neighbourhoods/images/the-grand-fp-30.jpg" alt="Suite 3E Floor Plan" loading="lazy" decoding="async"></picture><div class="sc-cap"><b>1,026 sq ft · 3 Bedroom</b><span>The Grand &middot; 3 Bedroom</span><i>$1,126,900</i></div></a>
+      </div>
+      <button type="button" class="sc-nav sc-prev" aria-label="Previous">&lsaquo;</button><button type="button" class="sc-nav sc-next" aria-label="Next">&rsaquo;</button>
+    </div>
+  </div>
+</section>
+<style>
+  .sc { padding: 2.5rem 3rem; }
+  .sc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .sc-box { position: relative; aspect-ratio: 4 / 3; max-height: 78vh; border-radius: 6px; overflow: hidden; background: #fff;
+            border: 1px solid var(--border); }
+  .sc-track { display: flex; height: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+              -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+  .sc-track::-webkit-scrollbar { display: none; }
+  .sc-slide { flex: 0 0 100%; height: 100%; scroll-snap-align: start; position: relative; display: block;
+              color: inherit; text-decoration: none; cursor: pointer; }
+  .sc-slide picture, .sc-slide img { display: block; width: 100%; height: 100%; }
+  .sc-photos .sc-slide img { object-fit: cover; }
+  .sc-plans .sc-slide img { object-fit: contain; padding: 3.6rem 1.5rem 6.5rem; box-sizing: border-box; }   /* clear of the label */
+  .sc-tag { position: absolute; top: 1rem; left: 1rem; z-index: 2; background: rgba(255,255,255,0.94); color: var(--navy);
+            font-size: 0.62rem; letter-spacing: 0.16em; text-transform: uppercase; padding: 0.45rem 0.75rem; border-radius: 999px;
+            pointer-events: none; }
+  .sc-photos .sc-tag { background: rgba(14,22,38,0.72); color: #fff; }
+  .sc-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 1rem 1.25rem; pointer-events: none; }
+  .sc-photos .sc-cap { color: #fff; font-size: 0.85rem; background: linear-gradient(transparent, rgba(0,0,0,0.55)); padding-top: 3rem; }
+  .sc-plans .sc-cap { background: #fff; border-top: 1px solid var(--border); }
+  .sc-cap b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 500; color: var(--navy); line-height: 1.1; }
+  .sc-cap span { display: block; font-size: 0.78rem; color: var(--muted, #6b6b6b); margin-top: 0.2rem; }
+  .sc-cap i { display: block; font-style: normal; font-weight: 600; color: var(--navy); margin-top: 0.3rem; }
+  .sc-nav { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; width: 40px; height: 40px; border-radius: 50%;
+            border: 0; background: rgba(255,255,255,0.94); color: var(--navy); font-size: 1.1rem; cursor: pointer;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15); display: grid; place-items: center; }
+  .sc-prev { left: 0.75rem; } .sc-next { right: 0.75rem; }
+  .sc-count { position: absolute; top: 1rem; right: 1rem; z-index: 2; background: rgba(14,22,38,0.72); color: #fff;
+              font-size: 0.7rem; padding: 0.35rem 0.65rem; border-radius: 999px; pointer-events: none; }
+  .sc-plans .sc-count { background: var(--navy); }
+  /* arrows stay on phones too, so people know there is more to swipe */
+  .sc-hint { position: absolute; left: 50%; bottom: 0.9rem; transform: translateX(-50%); z-index: 3; pointer-events: none;
+             background: rgba(14,22,38,0.78); color: #fff; font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase;
+             padding: 0.4rem 0.8rem; border-radius: 999px; transition: opacity 0.4s; white-space: nowrap; }
+  .sc-plans .sc-hint { bottom: 6.9rem; }
+  .sc-photos .sc-hint { bottom: auto; top: 3.4rem; left: 1rem; transform: none; }
+  .sc-box.swiped .sc-hint { opacity: 0; }
+  @media (max-width: 700px) {
+    .sc { padding: 1.25rem 1rem; }
+    .sc-grid { grid-template-columns: 1fr; gap: 1rem; }
+    .sc-photos { aspect-ratio: 4 / 3; }
+    .sc-plans { aspect-ratio: 4 / 5; }
+    .sc-nav { width: 34px; height: 34px; font-size: 1rem; }
+    .sc-prev { left: 0.4rem; } .sc-next { right: 0.4rem; }
+    .sc-plans .sc-slide img { padding: 3.4rem 0.75rem 6.5rem; }
+  }
+</style>
+<script>
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('.sc-box'), function (box) {
+    var track = box.querySelector('.sc-track'), count = box.querySelector('.sc-count');
+    // slides a filter has hidden don't count
+    function n() { return Array.prototype.filter.call(track.children, function (c) { return !c.hidden; }).length || 1; }
+    function idx() { return Math.round(track.scrollLeft / track.clientWidth); }
+    function go(i) { var k = n(); track.scrollTo({ left: ((i + k) % k) * track.clientWidth, behavior: 'smooth' }); }
+    track.addEventListener('scroll', function () {
+      count.textContent = (idx() + 1) + ' / ' + n();
+      if (idx() > 0) box.classList.add('swiped');
+    }, { passive: true });
+    // a little nudge the first time the square comes into view: it slides, so there is more
+    if ('IntersectionObserver' in window && n() > 1) {
+      var io = new IntersectionObserver(function (es) {
+        if (!es[0].isIntersecting) return;
+        io.disconnect();
+        setTimeout(function () {
+          track.scrollTo({ left: track.clientWidth * 0.18, behavior: 'smooth' });
+          setTimeout(function () { track.scrollTo({ left: 0, behavior: 'smooth' }); }, 650);
+        }, 500);
+      }, { threshold: 0.6 });
+      io.observe(box);
+    }
+    box.querySelector('.sc-prev').addEventListener('click', function () { go(idx() - 1); });
+    box.querySelector('.sc-next').addEventListener('click', function () { go(idx() + 1); });
+  });
+  document.addEventListener('click', function (e) {
+    var s = e.target.closest('.sc-plans .sc-slide'); if (!s) return;
+    var fig = document.getElementById('plan-' + s.getAttribute('data-plan'));
+    if (fig) { e.preventDefault(); fig.click(); }
+  });
+})();
+</script>
+<script>
+(function () {
+  // size buttons: show only the floor plans in that range in the plans square
+  var bar = document.querySelector('.bt-chips'); if (!bar) return;
+  function fits(k, s, ph) {
+    if (k === 'all') return true; if (k === 'ph') return ph;
+    if (k === 'lt500') return s > 0 && s < 500; if (k === '500') return s >= 500 && s < 700;
+    if (k === '700') return s >= 700 && s < 1000; return s >= 1000;
+  }
+  bar.addEventListener('click', function (e) {
+    var b = e.target.closest('.bt-chip'); if (!b) return;
+    Array.prototype.forEach.call(bar.children, function (c) { c.classList.toggle('on', c === b); });
+    var k = b.getAttribute('data-k');
+    Array.prototype.forEach.call(document.querySelectorAll('.sc-plans .sc-slide'), function (s) {
+      s.hidden = !fits(k, +s.getAttribute('data-sqft'), s.hasAttribute('data-ph'));
+    });
+    var t = document.querySelector('.sc-plans .sc-track');
+    if (t) { t.scrollLeft = 0; t.dispatchEvent(new Event('scroll')); }
+  });
+})();
+// a plan in the square opens that plan's own card (hand-built pages)
+document.addEventListener('click', function (e) {
+  var s = e.target.closest('.sc-plans .sc-slide[data-sel]'); if (!s) return;
+  e.preventDefault();
+  var c = document.querySelectorAll(s.getAttribute('data-sel'))[+s.getAttribute('data-i')]; if (c) c.click();
+});
+document.addEventListener('click', function (e) { if (e.target.closest('.sc-slide.no-link')) e.preventDefault(); });
+</script>
+<!-- bt-squares:end -->
+
+
+
+
+
 
 <div class="hero">
   <img src="../neighbourhoods/images/the-grand-exterior.jpg" alt="The Grand at Universal City" />
   <div class="hero-overlay"></div>
   <div class="hero-content">
     <div class="hero-eyebrow">Pickering &middot; Chestnut Hill Developments</div>
-    <h1 class="hero-title">The Grand at <em>Universal City</em></h1>
+    <div class="hero-title">The Grand at <em>Universal City</em></div>
   </div>
 </div>
 
 <div class="page-header">
   <div class="page-eyebrow">Pickering &middot; Chestnut Hill Developments</div>
-  <h1 class="page-title">The Grand at <em>Universal City</em></h1>
+  <div class="page-title">The Grand at <em>Universal City</em></div>
   <p class="page-desc">Part of Pickering&rsquo;s master-planned Universal City community, The Grand is a 37-storey tower steps from Pickering GO Station &mdash; 25 minutes to Union Station by express train. Located at 1474 Bayly St, minutes from Hwy 401 and Pickering Town Centre.</p>
   <div class="page-stats">
     <div class="stat-item"><div class="stat-val">482</div><div class="stat-lbl">Suites</div></div>
@@ -741,6 +961,5 @@ src="https://www.facebook.com/tr?id=1688055534733639&ev=PageView&noscript=1"
 <script src="../js/sofia.js"></script>
 <script src="../js/protect.js"></script>
 <script src="../js/modal-full-plan.js"></script>
-<script src="../js/swipe-rows.js?v=1" defer></script>
 </body>
 </html>
